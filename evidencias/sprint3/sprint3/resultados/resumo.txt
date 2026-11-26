@@ -1,0 +1,5 @@
+=== RESULTADO ===
+bomba_04 -> ALTO (6)
+sensor_02 -> BAIXO (0)
+sensor_03 -> MÉDIO (3)
+trator_01 -> BAIXO (2)

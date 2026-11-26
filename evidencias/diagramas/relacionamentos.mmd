@@ -1,0 +1,11 @@
+erDiagram
+ FAZENDAS ||--o{ MAQUINARIOS : id_fazenda
+ FAZENDAS ||--o{ CLIMA_OBSERVACOES : id_fazenda
+ FAZENDAS ||--o| GEOESPACIAL : id_fazenda
+ FAZENDAS ||--o| DASHBOARD : id_fazenda
+ FAZENDAS ||--o| JOBS_CLIMATICOS : id_fazenda
+ FAZENDAS ||--o| INSIGHTS_IA : id_fazenda
+ FAZENDAS ||--o| INMET : id_fazenda
+ FAZENDAS ||--o| MAPBIOMAS : id_fazenda
+ AUTH_USERS ||--o| LOGIN : usuario_id
+ AUTH_USERS o|--o{ LOGIN : aprovado_por

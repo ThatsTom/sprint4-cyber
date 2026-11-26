@@ -1,0 +1,435 @@
+[
+  {
+    "table_name": "agrishield_clima_observacoes",
+    "rls_enabled": true,
+    "force_rls": false,
+    "policies": [],
+    "grants": [
+      {
+        "role": "service_role",
+        "privilege": "INSERT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "SELECT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "UPDATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "DELETE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRUNCATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "REFERENCES"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRIGGER"
+      }
+    ]
+  },
+  {
+    "table_name": "agrishield_coordenadas_cep",
+    "rls_enabled": true,
+    "force_rls": false,
+    "policies": [],
+    "grants": [
+      {
+        "role": "service_role",
+        "privilege": "INSERT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "SELECT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "UPDATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "DELETE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRUNCATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "REFERENCES"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRIGGER"
+      }
+    ]
+  },
+  {
+    "table_name": "agrishield_dashboard",
+    "rls_enabled": true,
+    "force_rls": false,
+    "policies": [],
+    "grants": [
+      {
+        "role": "service_role",
+        "privilege": "INSERT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "SELECT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "UPDATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "DELETE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRUNCATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "REFERENCES"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRIGGER"
+      }
+    ]
+  },
+  {
+    "table_name": "agrishield_fazendas",
+    "rls_enabled": true,
+    "force_rls": false,
+    "policies": [],
+    "grants": [
+      {
+        "role": "service_role",
+        "privilege": "INSERT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "SELECT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "UPDATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "DELETE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRUNCATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "REFERENCES"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRIGGER"
+      }
+    ]
+  },
+  {
+    "table_name": "agrishield_geoespacial",
+    "rls_enabled": true,
+    "force_rls": false,
+    "policies": [],
+    "grants": [
+      {
+        "role": "service_role",
+        "privilege": "INSERT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "SELECT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "UPDATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "DELETE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRUNCATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "REFERENCES"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRIGGER"
+      }
+    ]
+  },
+  {
+    "table_name": "agrishield_inmet",
+    "rls_enabled": true,
+    "force_rls": false,
+    "policies": [],
+    "grants": [
+      {
+        "role": "service_role",
+        "privilege": "INSERT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "SELECT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "UPDATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "DELETE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRUNCATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "REFERENCES"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRIGGER"
+      }
+    ]
+  },
+  {
+    "table_name": "agrishield_insights_ia",
+    "rls_enabled": true,
+    "force_rls": false,
+    "policies": [],
+    "grants": [
+      {
+        "role": "service_role",
+        "privilege": "INSERT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "SELECT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "UPDATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "DELETE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRUNCATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "REFERENCES"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRIGGER"
+      }
+    ]
+  },
+  {
+    "table_name": "agrishield_jobs_climaticos",
+    "rls_enabled": true,
+    "force_rls": false,
+    "policies": [],
+    "grants": [
+      {
+        "role": "service_role",
+        "privilege": "INSERT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "SELECT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "UPDATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "DELETE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRUNCATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "REFERENCES"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRIGGER"
+      }
+    ]
+  },
+  {
+    "table_name": "agrishield_login",
+    "rls_enabled": true,
+    "force_rls": false,
+    "policies": [],
+    "grants": [
+      {
+        "role": "service_role",
+        "privilege": "INSERT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "SELECT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "UPDATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "DELETE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRUNCATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "REFERENCES"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRIGGER"
+      }
+    ]
+  },
+  {
+    "table_name": "agrishield_mapbiomas",
+    "rls_enabled": true,
+    "force_rls": false,
+    "policies": [],
+    "grants": [
+      {
+        "role": "service_role",
+        "privilege": "INSERT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "SELECT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "UPDATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "DELETE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRUNCATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "REFERENCES"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRIGGER"
+      }
+    ]
+  },
+  {
+    "table_name": "agrishield_maquinarios",
+    "rls_enabled": true,
+    "force_rls": false,
+    "policies": [],
+    "grants": [
+      {
+        "role": "service_role",
+        "privilege": "INSERT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "SELECT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "UPDATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "DELETE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRUNCATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "REFERENCES"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRIGGER"
+      }
+    ]
+  },
+  {
+    "table_name": "agrishield_parametros_score",
+    "rls_enabled": true,
+    "force_rls": false,
+    "policies": [],
+    "grants": [
+      {
+        "role": "service_role",
+        "privilege": "INSERT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "SELECT"
+      },
+      {
+        "role": "service_role",
+        "privilege": "UPDATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "DELETE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRUNCATE"
+      },
+      {
+        "role": "service_role",
+        "privilege": "REFERENCES"
+      },
+      {
+        "role": "service_role",
+        "privilege": "TRIGGER"
+      }
+    ]
+  }
+]
+

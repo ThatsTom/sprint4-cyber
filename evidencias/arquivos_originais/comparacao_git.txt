@@ -1,0 +1,137 @@
+﻿ .env.example                                       |   22 +-
+ .gitignore                                         |    1 +
+ .vercelignore                                      |    5 +
+ GITHUB.md                                          |   74 +-
+ README.md                                          | 1090 ++--
+ backend/app/autenticacao.py                        |   88 +
+ backend/app/main.py                                |  614 ++-
+ backend/app/maquinarios.py                         |  437 ++
+ backend/app/servico_avaliacao_exposicao.py         |   29 +-
+ backend/app/servico_explicacao_hidrica_ia.py       |  251 +
+ backend/app/servico_explicacao_perigo_ia.py        |  294 ++
+ backend/app/servico_insights_ia.py                 |   68 +-
+ backend/app/servicos_externos.py                   |  537 +-
+ backend/autenticacao_earth_engine.py               |  122 +
+ backend/etl/etapa1_cadastro_fazendas.py            |    7 +
+ backend/etl/etapa3_engenharia_variaveis.py         |   18 +-
+ backend/etl/etapa4_dados_geoespaciais.py           |    8 +-
+ backend/exposicao/comparacao_score.py              |    2 +-
+ backend/exposicao/composicao_score.py              |    6 +-
+ backend/exposicao/score_exposicao.py               |    2 +-
+ backend/mapbiomas/cliente.py                       |   10 +-
+ backend/persistencia/login.py                      |  166 +
+ backend/persistencia/maquinarios.py                |  131 +
+ backend/persistencia/supabase_rest.py              |   17 +
+ backend/requirements.txt                           |    1 +
+ backend/tests/test_api_auth.py                     |   96 +
+ backend/tests/test_api_exposicao_v1.py             |   89 +
+ backend/tests/test_arquivamento.py                 |  116 +
+ backend/tests/test_autenticacao.py                 |   77 +
+ backend/tests/test_autenticacao_earth_engine.py    |  226 +
+ backend/tests/test_exposicao_score_exposicao.py    |    2 +-
+ .../tests/test_integracao_geoespacial_cadastro.py  |   92 +
+ backend/tests/test_maquinarios.py                  |  241 +
+ backend/tests/test_open_meteo.py                   |    3 +
+ backend/tests/test_persistencia_login.py           |   48 +
+ .../tests/test_servico_explicacao_hidrica_ia.py    |  189 +
+ backend/tests/test_servico_explicacao_perigo_ia.py |  140 +
+ backend/tests/test_viacep.py                       |  551 ++
+ docs/EARTH_ENGINE_VERCEL.md                        |   95 +
+ docs/docs_cadastro.png                             |  Bin 88378 -> 105748 bytes
+ docs/docs_clientes.png                             |  Bin 100587 -> 105611 bytes
+ docs/docs_dashboard.png                            |  Bin 226571 -> 140064 bytes
+ docs/screenshots/01-visao-geral.png                |  Bin 0 -> 140064 bytes
+ docs/screenshots/02-clientes-apolices.png          |  Bin 0 -> 105611 bytes
+ docs/screenshots/03-maquinarios.png                |  Bin 0 -> 87631 bytes
+ docs/screenshots/04-cadastro-fazenda.png           |  Bin 0 -> 105748 bytes
+ docs/screenshots/05-riscos-score.png               |  Bin 0 -> 123790 bytes
+ docs/screenshots/06-insights.png                   |  Bin 0 -> 217392 bytes
+ docs/screenshots/07-insights-briefing.png          |  Bin 0 -> 225649 bytes
+ docs/screenshots/08-insights-mobile.png            |  Bin 0 -> 70044 bytes
+ docs/screenshots/09-operacoes-territorio.png       |  Bin 0 -> 595384 bytes
+ docs/screenshots/10-exposicao-maquinario.png       |  Bin 0 -> 152817 bytes
+ docs/screenshots/11-login.png                      |  Bin 0 -> 636085 bytes
+ docs/screenshots/README.md                         |   50 +
+ docs/screenshots/capture-entry.jsx                 |   92 +
+ docs/screenshots/capture.cjs                       |  133 +
+ frontend/.env.example                              |   10 +
+ frontend/.env.production.example                   |    5 +-
+ frontend/index.html                                |    4 +-
+ frontend/package-lock.json                         |  108 +
+ frontend/package.json                              |    1 +
+ frontend/src/App.jsx                               |   88 +-
+ frontend/src/api/core.js                           |   46 +-
+ frontend/src/api/core.test.js                      |   47 +
+ frontend/src/api/exposicao.test.js                 |    1 +
+ frontend/src/api/exposicao.ts                      |    6 +-
+ frontend/src/api/maquinarios.js                    |   39 +
+ frontend/src/api/maquinarios.test.js               |   58 +
+ frontend/src/api/parametrosScore.test.js           |   12 +-
+ frontend/src/api/parametrosScore.ts                |    6 +-
+ frontend/src/auth/AccessStatusPage.jsx             |   30 +
+ frontend/src/auth/AuthGate.jsx                     |   28 +
+ frontend/src/auth/AuthPage.jsx                     |  221 +
+ frontend/src/auth/AuthPage.test.jsx                |  108 +
+ frontend/src/auth/AuthProvider.jsx                 |  184 +
+ frontend/src/auth/supabase.js                      |   22 +
+ frontend/src/components/DetalhePerigo.jsx          |   12 +-
+ frontend/src/components/DetalhePerigo.test.jsx     |   15 +
+ frontend/src/components/ExplicacaoCalculoIA.jsx    |   85 +
+ .../src/components/ExplicacaoCalculoIA.test.jsx    |   73 +
+ frontend/src/components/ExplicacaoHidricaIA.jsx    |  102 +
+ .../src/components/ExplicacaoHidricaIA.test.jsx    |  156 +
+ frontend/src/components/ExplicacaoPerigoIA.jsx     |   68 +
+ .../src/components/ExplicacaoPerigoIA.test.jsx     |   76 +
+ frontend/src/components/ExposicaoMaquinario.jsx    |   34 +-
+ .../src/components/ExposicaoMaquinario.test.jsx    |   20 +-
+ frontend/src/components/FazendaSearch.jsx          |   14 +-
+ frontend/src/components/FazendaSearch.test.jsx     |   24 +
+ frontend/src/components/LocationPickerMap.jsx      |  199 +
+ frontend/src/components/LocationPickerMap.test.jsx |  266 +
+ frontend/src/components/RiscosScore.jsx            |    4 +-
+ frontend/src/components/RiscosScore.test.jsx       |    4 +-
+ frontend/src/content/conceitos.js                  |    8 +-
+ frontend/src/content/parametrosScore.js            |    2 +-
+ frontend/src/demoData.js                           |    6 +-
+ frontend/src/layout/Sidebar.jsx                    |   61 +-
+ frontend/src/layout/Sidebar.test.jsx               |   15 +
+ frontend/src/main.jsx                              |    7 +-
+ frontend/src/pages/AlertasPage.jsx                 |   10 +-
+ frontend/src/pages/CadastroPage.jsx                |  781 ++-
+ frontend/src/pages/CadastroPage.test.jsx           |  815 +++
+ frontend/src/pages/ClientesPage.jsx                |   35 +-
+ frontend/src/pages/DadosFontesPage.jsx             |  260 +-
+ frontend/src/pages/DashboardPage.jsx               |  222 +-
+ frontend/src/pages/DashboardPage.test.jsx          |   79 +
+ frontend/src/pages/GerenciarAcessosPage.jsx        |   98 +
+ frontend/src/pages/InsightsPage.jsx                |  337 +-
+ frontend/src/pages/InsightsPage.test.jsx           |   89 +-
+ frontend/src/pages/MaquinariosPage.jsx             |  439 ++
+ frontend/src/pages/MaquinariosPage.test.jsx        |  121 +
+ frontend/src/pages/OperacoesPage.jsx               |    2 +-
+ frontend/src/pages/PerfilPage.jsx                  |   61 +
+ frontend/src/pages/RelatoriosPage.jsx              |    2 +-
+ frontend/src/pages/insightsCalculations.js         |  304 ++
+ frontend/src/pages/insightsCalculations.test.js    |   91 +
+ frontend/src/styles.css                            | 1963 ++++++-
+ frontend/src/test/fixtureExposicao.js              |    4 +-
+ frontend/vercel.json                               |    7 +
+ frontend/vite.config.js                            |   31 +-
+ maquinarios_exemplo_importacao.csv                 |   11 +
+ output/insights-production-mobile.png              |  Bin 0 -> 70044 bytes
+ package-lock.json                                  | 5390 ++++++++++++++++++++
+ package.json                                       |   13 +
+ requirements.txt                                   |    1 +
+ sobre_o_projeto/BACKEND.md                         |  454 ++
+ sobre_o_projeto/FRONTEND.md                        |  411 ++
+ sobre_o_projeto/INSIGHTS_E_LLM.md                  |  459 ++
+ sobre_o_projeto/README.md                          |   51 +
+ sobre_o_projeto/SOBRE_O_PROJETO.txt                | 1365 +++++
+ supabase/config.toml                               |   15 +
+ .../20260928174643_add_agrishield_machinery.sql    |  175 +
+ .../20261028210032_remove_legacy_branding.sql      |   18 +
+ supabase/schema.sql                                |  198 +-
+ supabase/templates/confirmation.html               |   34 +
+ supabase/templates/magic_link.html                 |   38 +
+ vercel.json                                        |    2 +-
+ 136 files changed, 21678 insertions(+), 1223 deletions(-)

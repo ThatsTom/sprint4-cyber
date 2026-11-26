@@ -1,0 +1,51 @@
+[
+  {
+    "table_name": "public.agrishield_clima_observacoes",
+    "exact_rows": 504
+  },
+  {
+    "table_name": "public.agrishield_coordenadas_cep",
+    "exact_rows": 5
+  },
+  {
+    "table_name": "public.agrishield_dashboard",
+    "exact_rows": 14
+  },
+  {
+    "table_name": "public.agrishield_fazendas",
+    "exact_rows": 17
+  },
+  {
+    "table_name": "public.agrishield_geoespacial",
+    "exact_rows": 17
+  },
+  {
+    "table_name": "public.agrishield_inmet",
+    "exact_rows": 0
+  },
+  {
+    "table_name": "public.agrishield_insights_ia",
+    "exact_rows": 12
+  },
+  {
+    "table_name": "public.agrishield_jobs_climaticos",
+    "exact_rows": 4
+  },
+  {
+    "table_name": "public.agrishield_login",
+    "exact_rows": 7
+  },
+  {
+    "table_name": "public.agrishield_mapbiomas",
+    "exact_rows": 0
+  },
+  {
+    "table_name": "public.agrishield_maquinarios",
+    "exact_rows": 10
+  },
+  {
+    "table_name": "public.agrishield_parametros_score",
+    "exact_rows": 22
+  }
+]
+

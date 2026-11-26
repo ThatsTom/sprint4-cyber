@@ -1,0 +1,99 @@
+[
+  {
+    "event_object_schema": "public",
+    "event_object_table": "agrishield_clima_observacoes",
+    "trigger_name": "agrishield_clima_updated_at",
+    "event_manipulation": "UPDATE",
+    "action_timing": "BEFORE",
+    "action_statement": "EXECUTE FUNCTION agrishield_private.set_updated_at()"
+  },
+  {
+    "event_object_schema": "public",
+    "event_object_table": "agrishield_coordenadas_cep",
+    "trigger_name": "agrishield_coordenadas_updated_at",
+    "event_manipulation": "UPDATE",
+    "action_timing": "BEFORE",
+    "action_statement": "EXECUTE FUNCTION agrishield_private.set_updated_at()"
+  },
+  {
+    "event_object_schema": "public",
+    "event_object_table": "agrishield_dashboard",
+    "trigger_name": "agrishield_dashboard_updated_at",
+    "event_manipulation": "UPDATE",
+    "action_timing": "BEFORE",
+    "action_statement": "EXECUTE FUNCTION agrishield_private.set_updated_at()"
+  },
+  {
+    "event_object_schema": "public",
+    "event_object_table": "agrishield_fazendas",
+    "trigger_name": "agrishield_fazendas_updated_at",
+    "event_manipulation": "UPDATE",
+    "action_timing": "BEFORE",
+    "action_statement": "EXECUTE FUNCTION agrishield_private.set_updated_at()"
+  },
+  {
+    "event_object_schema": "public",
+    "event_object_table": "agrishield_geoespacial",
+    "trigger_name": "agrishield_geoespacial_updated_at",
+    "event_manipulation": "UPDATE",
+    "action_timing": "BEFORE",
+    "action_statement": "EXECUTE FUNCTION agrishield_private.set_updated_at()"
+  },
+  {
+    "event_object_schema": "public",
+    "event_object_table": "agrishield_inmet",
+    "trigger_name": "agrishield_inmet_updated_at",
+    "event_manipulation": "UPDATE",
+    "action_timing": "BEFORE",
+    "action_statement": "EXECUTE FUNCTION agrishield_private.set_updated_at()"
+  },
+  {
+    "event_object_schema": "public",
+    "event_object_table": "agrishield_insights_ia",
+    "trigger_name": "agrishield_insights_ia_updated_at",
+    "event_manipulation": "UPDATE",
+    "action_timing": "BEFORE",
+    "action_statement": "EXECUTE FUNCTION agrishield_private.set_updated_at()"
+  },
+  {
+    "event_object_schema": "public",
+    "event_object_table": "agrishield_jobs_climaticos",
+    "trigger_name": "agrishield_jobs_updated_at",
+    "event_manipulation": "UPDATE",
+    "action_timing": "BEFORE",
+    "action_statement": "EXECUTE FUNCTION agrishield_private.set_updated_at()"
+  },
+  {
+    "event_object_schema": "public",
+    "event_object_table": "agrishield_login",
+    "trigger_name": "agrishield_login_updated_at",
+    "event_manipulation": "UPDATE",
+    "action_timing": "BEFORE",
+    "action_statement": "EXECUTE FUNCTION agrishield_private.set_updated_at()"
+  },
+  {
+    "event_object_schema": "public",
+    "event_object_table": "agrishield_mapbiomas",
+    "trigger_name": "agrishield_mapbiomas_updated_at",
+    "event_manipulation": "UPDATE",
+    "action_timing": "BEFORE",
+    "action_statement": "EXECUTE FUNCTION agrishield_private.set_updated_at()"
+  },
+  {
+    "event_object_schema": "public",
+    "event_object_table": "agrishield_maquinarios",
+    "trigger_name": "agrishield_maquinarios_updated_at",
+    "event_manipulation": "UPDATE",
+    "action_timing": "BEFORE",
+    "action_statement": "EXECUTE FUNCTION agrishield_private.set_updated_at()"
+  },
+  {
+    "event_object_schema": "public",
+    "event_object_table": "agrishield_parametros_score",
+    "trigger_name": "agrishield_parametros_updated_at",
+    "event_manipulation": "UPDATE",
+    "action_timing": "BEFORE",
+    "action_statement": "EXECUTE FUNCTION agrishield_private.set_updated_at()"
+  }
+]
+

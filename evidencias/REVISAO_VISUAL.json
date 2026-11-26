@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "data_revisao": "2026-11-26",
+  "fuso": "America/Sao_Paulo",
+  "natureza": "Verificacao de layout e integridade dos documentos. Nao representa teste funcional da aplicacao ou registro historico de apresentacao.",
+  "status": "aprovado",
+  "arquivos_revisados": {
+    "DOCUMENTO_FINAL.md": {
+      "sha256": "0ca2ec0ab4bc94cf4a5f51abd518621415fc94c8e7eee59078d95c98629218c2",
+      "tamanho_bytes": 45216
+    },
+    "DOCUMENTO_FINAL.docx": {
+      "sha256": "afeee77960b0c5e8c84a7687171377b431fb83f90d94c9e64e30e0f9624687b4",
+      "tamanho_bytes": 576070
+    },
+    "DOCUMENTO_FINAL.pdf": {
+      "sha256": "c4c46006579eda43d29513130b29a9d7b72883dcf0f982a86051e9b105ff0203",
+      "tamanho_bytes": 743579
+    },
+    "DOCUMENTO_FINAL.html": {
+      "sha256": "f91b027be8e7b1ff3f9bb93a1c83e9b9cae48d3dcc0b7e1a6cc977ca0787f10f",
+      "tamanho_bytes": 838085
+    },
+    "ferramentas/gerar_documentos.py": {
+      "sha256": "884190583f073ab46c336686349834373c54774250c3b2be7c8dadf50bfbecb4",
+      "tamanho_bytes": 28486
+    },
+    "ferramentas/requirements-documentos.txt": {
+      "sha256": "52b1a395e70ece736ea6809a94d13ab441aa22bb7d5f794d7f58f873e44d0427",
+      "tamanho_bytes": 112
+    },
+    "evidencias/diagramas/arquitetura.png": {
+      "sha256": "40f882f7b5a8aa1c1b697d76b4992962e19bc0f65c68b428e7c9faa27bdc0d4d",
+      "tamanho_bytes": 69292
+    }
+  },
+  "formatos": {
+    "pdf": {
+      "paginas": 18,
+      "pngs_gerados": 18,
+      "paginas_inspecionadas_visualmente": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "legendas": {
+        "1": {
+          "pagina": 3,
+          "imagem_na_mesma_pagina": true
+        },
+        "2": {
+          "pagina": 5,
+          "imagem_na_mesma_pagina": true
+        },
+        "3": {
+          "pagina": 9,
+          "imagem_na_mesma_pagina": true
+        },
+        "4": {
+          "pagina": 10,
+          "imagem_na_mesma_pagina": true
+        },
+        "5": {
+          "pagina": 11,
+          "imagem_na_mesma_pagina": true
+        },
+        "6": {
+          "pagina": 16,
+          "imagem_na_mesma_pagina": true
+        }
+      },
+      "caracteres_fora_pagina": 0,
+      "resultado": "sem cortes, sobreposicoes ou legendas separadas identificados"
+    },
+    "word_render": {
+      "paginas": 18,
+      "pngs_gerados": 18,
+      "paginas_inspecionadas_visualmente": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "legendas": {
+        "1": {
+          "pagina": 3,
+          "imagem_na_mesma_pagina": true
+        },
+        "2": {
+          "pagina": 5,
+          "imagem_na_mesma_pagina": true
+        },
+        "3": {
+          "pagina": 9,
+          "imagem_na_mesma_pagina": true
+        },
+        "4": {
+          "pagina": 10,
+          "imagem_na_mesma_pagina": true
+        },
+        "5": {
+          "pagina": 10,
+          "imagem_na_mesma_pagina": true
+        },
+        "6": {
+          "pagina": 15,
+          "imagem_na_mesma_pagina": true
+        }
+      },
+      "caracteres_fora_pagina": 0,
+      "resultado": "sem cortes, sobreposicoes ou legendas separadas identificados"
+    }
+  },
+  "ferramentas": {
+    "python": "3.12.14",
+    "Pillow": "13.0.0",
+    "ReportLab": "4.4.9",
+    "pdfplumber": "0.11.9",
+    "Poppler": "26.07.0",
+    "LibreOffice": "26.8.3.1",
+    "renderizador_docx": "render_docx.py com caminho explicito para uma copia local independente do LibreOffice"
+  },
+  "procedencia_renderer_word": {
+    "fonte_oficial": "https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64.msi",
+    "sha256_msi": "0e6918c273eabbdbbd800ee0dacbbf130a14c13c2e4cec861b06dd59e015bf94",
+    "verificacao": "SHA-256 do download coincide com Digest SHA-256 retornado pelo servidor oficial; extracao administrativa em pasta QA sem instalacao desktop",
+    "incluido_no_pacote": false
+  },
+  "controles_de_layout": [
+    "PDF: imagem e legenda agrupadas por KeepTogether; titulo 4.2 acompanha a primeira imagem.",
+    "Word: seis paragrafos de imagem com keepNext/keepLines; legendas com keepLines.",
+    "HTML: seis conjuntos figure/figcaption com prevencao de quebra na impressao.",
+    "Tabelas com larguras por funcao, cabecalhos repetidos, bordas e linhas sem altura fixa.",
+    "Capa com quebras de linha, cinco integrantes e respectivos RMs; identificacao AgriShield Sprint 4 e data 26/11/2026.",
+    "Capturas, diagrama de relacionamentos e grafico de distribuicao preservados.",
+    "Diagrama de arquitetura com subtitulo Interface, processamento e persistencia; componentes e fluxos mantidos."
+  ],
+  "verificacoes_estruturais": {
+    "docx_zip_integro": true,
+    "docx_xml_valido": true,
+    "docx_estilo_title_presente": true,
+    "docx_imagens_com_keepNext": 6,
+    "html_figures_com_legenda": 6
+  },
+  "limites": [
+    "O DOCX foi renderizado por LibreOffice; outros motores podem repaginar.",
+    "PNGs e PDF intermediario de renderizacao do Word nao integram o pacote.",
+    "Laudo vinculado aos hashes registrados; regeneracoes ou edicoes requerem nova verificacao de layout."
+  ],
+  "pendencias_visuais": []
+}

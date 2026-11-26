@@ -1,0 +1,13 @@
+{
+  "data_documental": "2026-11-25",
+  "timezone": "America/Sao_Paulo",
+  "capturado_em_utc": "2026-11-25T08:48:00.722+00:00",
+  "project_id": "xqlbzrqoqmgjdwpehecd",
+  "project_name": "Projeto Comercial",
+  "scope": "Somente objetos agrishield/agrieshield e agregados do aplicativo; ambiente compartilhado",
+  "method": "Consultas SELECT via conector Supabase, sem alteração de banco, coleta ou execução de novos testes",
+  "temporal_limit": "Fotografia do estado existente na data da documentação; não comprova estado na apresentação à SOMPO",
+  "row_counts": "COUNT(*) exato; estimativas list_tables não utilizadas",
+  "privacy": "Sem emails, nomes, telefones, endereços completos, credenciais ou textos de briefing na extração do banco"
+}
+

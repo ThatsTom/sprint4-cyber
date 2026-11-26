@@ -1,0 +1,5 @@
+﻿equipamento,timestamp,temperatura,umidade,score,nivel,regras
+bomba_04,2026-08-29T18:49:44.802568+00:00,53.0,25.7,6,ALTO,temperatura_alta; umidade_baixa; repeticao
+sensor_02,2026-08-29T18:49:44.802539+00:00,23.7,64.6,0,BAIXO,
+sensor_03,2026-08-29T18:49:44.802549+00:00,26.9,,3,MÉDIO,dados_incompletos
+trator_01,2026-08-29T18:49:44.802544+00:00,40.2,46.8,2,BAIXO,temperatura_alta

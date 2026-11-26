@@ -1,0 +1,30 @@
+{
+  "data_documental": "2026-11-26",
+  "origem": "Acervo original da Sprint 4; cópia de preservação sprint_4_CYBER_ORIGINAL_preservado.zip",
+  "sha256_backup": "66d8d43b3fc21cb1d9c66e80b5cc1a29530e012812cd9bae23fc53b243965b99",
+  "metodo": "CRC e comparação byte a byte com o acervo original; verificação documental e estrutural",
+  "backup_incluido_no_pacote_final": false,
+  "arquivos": [
+    {
+      "arquivo": "evidencias/arquivos_originais/frontend-local.stdout.log",
+      "bytes": 259,
+      "sha256": "6016e9dc1a48ee8fdff07a51f17ae2e37dd857e894c799437073ebc394d7a529",
+      "origem_interna_backup": "sprint_4_CYBER/evidencias/arquivos_originais/frontend-local.stdout.log",
+      "relacao_com_codigo_versionado": "log local recebido; nao integra a arvore Git exportada"
+    },
+    {
+      "arquivo": "evidencias/arquivos_originais/frontend-local.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origem_interna_backup": "sprint_4_CYBER/evidencias/arquivos_originais/frontend-local.stderr.log",
+      "relacao_com_codigo_versionado": "log local recebido; nao integra a arvore Git exportada"
+    },
+    {
+      "arquivo": "evidencias/arquivos_originais/maquinarios_exemplo_importacao.csv",
+      "bytes": 1233,
+      "sha256": "e6555091d13e8b6714bf5bb71970173d740016f2b156906f682a64b20a35b382",
+      "origem_interna_backup": "sprint_4_CYBER/evidencias/arquivos_originais/maquinarios_exemplo_importacao.csv",
+      "relacao_com_codigo_versionado": "CSV recebido; valores tabulares iguais ao exemplo versionado, bytes/terminadores de linha distintos"
+    }
+  ]
+}

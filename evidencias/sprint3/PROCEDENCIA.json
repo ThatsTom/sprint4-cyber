@@ -1,0 +1,164 @@
+{
+  "tipo": "Procedência da Sprint 3 e verificação documental e estrutural; sem testes funcionais",
+  "repositorio": "https://github.com/ThatsTom/sprint3-cyber",
+  "revisao": "23744adc5487a1314ab9cc36d4915affb6a54db2",
+  "tree_sha": "96a3db332cf140fd59863d19256cf3d65cb01c38",
+  "url_permanente": "https://github.com/ThatsTom/sprint3-cyber/tree/23744adc5487a1314ab9cc36d4915affb6a54db2",
+  "data_autoria_commit_utc": "2026-09-01T12:18:12Z",
+  "data_commit_utc": "2026-09-01T12:18:12Z",
+  "data_commit_sao_paulo": "2026-09-01T09:18:12-03:00",
+  "mensagem": "att readme",
+  "data_consulta": "2026-11-26",
+  "fuso_data_consulta": "America/Sao_Paulo",
+  "data_entrega_academica": null,
+  "nota_data_entrega": "Nao documentada; a data do commit nao e tomada como data academica",
+  "identificacao_sprint3": "Entrega acadêmica da Sprint 3 da equipe; repositório ThatsTom/sprint3-cyber",
+  "preservacao": {
+    "metodo": "git -c core.autocrlf=false -c core.eol=lf archive da revisao exata; extracao sem conversao EOL; verificacao SHA1 bruto de cabecalho Git blob e conteudo",
+    "arquivo": "sprint3_23744adc.zip",
+    "prefixo_zip": "sprint3/",
+    "sha256_zip": "fe56d3763f1135a3cb0d85f17fe47a53e8857af77754aca32a9ca79a38a9db29",
+    "arquivos_originais": 23,
+    "manifesto": "MANIFESTO_ORIGINAIS_SHA256.csv",
+    "sha256_manifesto": "3cf6ef7cefdfbaba5a894fcd29e714e01fb8fba2377847d5c23ab7b95fe345b1",
+    "blobs_git_conferidos": true,
+    "originais_modificados": false,
+    "exclusoes_da_arvore_versionada": [],
+    "credencial_real_identificada": false,
+    "chave_no_config": "Valor publico local demonstrativo sprint3-local-key, sem credencial de producao",
+    "verificacao_blobs": "SHA1 dos bytes ASCII blob + espaco + tamanho + NUL + bytes originais, sem filtros Git ou conversao de fim de linha, para todos os 23 arquivos"
+  },
+  "cenario_demo_esperado": {
+    "leituras": 7,
+    "equipamentos": 5,
+    "fonte": [
+      "README.md",
+      "VALIDACAO.md",
+      "iot_simulator.py::cenarios_demo"
+    ],
+    "resultados": [
+      {
+        "equipamento": "sensor_02",
+        "score": 4,
+        "nivel": "MÉDIO"
+      },
+      {
+        "equipamento": "sensor_03",
+        "score": 0,
+        "nivel": "BAIXO"
+      },
+      {
+        "equipamento": "sensor_04",
+        "score": 5,
+        "nivel": "MÉDIO"
+      },
+      {
+        "equipamento": "sensor_05",
+        "score": 7,
+        "nivel": "ALTO"
+      },
+      {
+        "equipamento": "trator_01",
+        "score": 6,
+        "nivel": "ALTO"
+      }
+    ],
+    "execucao_adicional": false
+  },
+  "conjunto_salvo": {
+    "natureza": "Simulacao IoT; nao e medicao fisica comprovada",
+    "leituras": 30,
+    "equipamentos": 4,
+    "timestamp_minimo": "2026-08-29T18:49:44.802380+00:00",
+    "timestamp_maximo": "2026-08-29T18:49:44.802568+00:00",
+    "resultados": [
+      {
+        "equipamento": "bomba_04",
+        "leituras_jsonl": 9,
+        "score": 6,
+        "nivel": "ALTO",
+        "json_csv_txt_concordam": true,
+        "ultima_entrada_corresponde": true,
+        "soma_pontos_regras": 6
+      },
+      {
+        "equipamento": "sensor_02",
+        "leituras_jsonl": 5,
+        "score": 0,
+        "nivel": "BAIXO",
+        "json_csv_txt_concordam": true,
+        "ultima_entrada_corresponde": true,
+        "soma_pontos_regras": 0
+      },
+      {
+        "equipamento": "sensor_03",
+        "leituras_jsonl": 7,
+        "score": 3,
+        "nivel": "MÉDIO",
+        "json_csv_txt_concordam": true,
+        "ultima_entrada_corresponde": true,
+        "soma_pontos_regras": 3
+      },
+      {
+        "equipamento": "trator_01",
+        "leituras_jsonl": 9,
+        "score": 2,
+        "nivel": "BAIXO",
+        "json_csv_txt_concordam": true,
+        "ultima_entrada_corresponde": true,
+        "soma_pontos_regras": 2
+      }
+    ],
+    "distribuicao": {
+      "BAIXO": 2,
+      "MÉDIO": 1,
+      "ALTO": 1
+    },
+    "comando_historico": "Nao documentado por log de execucao",
+    "pipeline_reexecutado": false
+  },
+  "testes": {
+    "metodos_motor": 7,
+    "metodos_servidor": 5,
+    "total_metodos": 12,
+    "log_historico_sucesso_localizado": false,
+    "execucao_adicional": false
+  },
+  "docx_original": {
+    "metodo": "Leitura textual de word/document.xml sem modificar arquivo",
+    "campos_aluno_turma_data": "Campos em branco no relatório histórico original",
+    "secao_9_1": "Valores esperados de demonstracao, nao log de execucao"
+  },
+  "comparacao_git": {
+    "repositorio_final": "https://github.com/ThatsTom/agrishield",
+    "revisao_final": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d",
+    "data_commit_final_utc": "2026-10-28T21:21:22Z",
+    "historicos_completos_consultados": true,
+    "comando": "git merge-base a88d79239f43a9f7acad8a089f18ae2b3066ec0d 23744adc5487a1314ab9cc36d4915affb6a54db2",
+    "codigo_saida_merge_base": 1,
+    "ancestral_comum": null,
+    "raiz_sprint3": "a13275d3b7a933932e6f9ade72e4cedea834b702",
+    "raiz_agrishield": "b73487b46f8b700a71017e916e7b9eee65c8e3cb",
+    "criterio": "Conteudo arquitetura e funcionalidades entre historicos independentes",
+    "sha256_zip_final_original": "e82b52e5902b5c5f423b9e9b9e0f34252b78694bfa1f96cdcfc5a060165babfa",
+    "sha256_git_archive_final_consulta": "e82b52e5902b5c5f423b9e9b9e0f34252b78694bfa1f96cdcfc5a060165babfa",
+    "zip_final_preservado": true,
+    "integracao_modulo_iot_localizada": false,
+    "escopo_busca_iot": [
+      "backend/",
+      "frontend/src/",
+      "api/"
+    ],
+    "termos_busca_iot": [
+      "IoT",
+      "iot_simulator",
+      "server_iot",
+      "dados_iot",
+      "X-API-Key",
+      "MQTT",
+      "mqtt"
+    ],
+    "vinculo_apresentacao_sompo_comprovado": false
+  },
+  "auto_referencia": "Sem hash deste indice; manifesto de originais cobre somente a arvore historica, manifesto geral cobre os indices"
+}

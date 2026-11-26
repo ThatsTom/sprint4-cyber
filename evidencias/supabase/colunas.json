@@ -1,0 +1,1573 @@
+[
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 1,
+    "column_name": "id_fazenda",
+    "data_type": "bigint",
+    "udt_name": "int8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 2,
+    "column_name": "data",
+    "data_type": "date",
+    "udt_name": "date",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 3,
+    "column_name": "origem_dados",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 4,
+    "column_name": "ano",
+    "data_type": "smallint",
+    "udt_name": "int2",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 5,
+    "column_name": "mes",
+    "data_type": "smallint",
+    "udt_name": "int2",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 6,
+    "column_name": "dia",
+    "data_type": "smallint",
+    "udt_name": "int2",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 7,
+    "column_name": "temp_media_c",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 8,
+    "column_name": "temp_maxima_c",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 9,
+    "column_name": "temp_minima_c",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 10,
+    "column_name": "precipitacao_mm",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 11,
+    "column_name": "umidade_relativa_pct",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 12,
+    "column_name": "radiacao_solar_mj",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 13,
+    "column_name": "vento_ms",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 14,
+    "column_name": "dias_sem_chuva_consecutivos",
+    "data_type": "integer",
+    "udt_name": "int4",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 15,
+    "column_name": "faixa_dias_sem_chuva",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 16,
+    "column_name": "nivel_risco_agroclimatico",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 17,
+    "column_name": "chuva_acumulada_7d",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 18,
+    "column_name": "chuva_acumulada_3d",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 19,
+    "column_name": "umidade_media_3d",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 20,
+    "column_name": "solo_encharcado",
+    "data_type": "boolean",
+    "udt_name": "bool",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 21,
+    "column_name": "condicao_operacional",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 22,
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "ordinal_position": 23,
+    "column_name": "updated_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_coordenadas_cep",
+    "ordinal_position": 1,
+    "column_name": "cep",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_coordenadas_cep",
+    "ordinal_position": 2,
+    "column_name": "logradouro",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "''::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_coordenadas_cep",
+    "ordinal_position": 3,
+    "column_name": "bairro",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "''::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_coordenadas_cep",
+    "ordinal_position": 4,
+    "column_name": "cidade",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "''::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_coordenadas_cep",
+    "ordinal_position": 5,
+    "column_name": "uf",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_coordenadas_cep",
+    "ordinal_position": 6,
+    "column_name": "latitude",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_coordenadas_cep",
+    "ordinal_position": 7,
+    "column_name": "longitude",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_coordenadas_cep",
+    "ordinal_position": 8,
+    "column_name": "fonte",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "'base_estatica_demo'::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_coordenadas_cep",
+    "ordinal_position": 9,
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_coordenadas_cep",
+    "ordinal_position": 10,
+    "column_name": "updated_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_dashboard",
+    "ordinal_position": 1,
+    "column_name": "id_fazenda",
+    "data_type": "bigint",
+    "udt_name": "int8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_dashboard",
+    "ordinal_position": 2,
+    "column_name": "data_referencia",
+    "data_type": "date",
+    "udt_name": "date",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_dashboard",
+    "ordinal_position": 3,
+    "column_name": "score",
+    "data_type": "smallint",
+    "udt_name": "int2",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_dashboard",
+    "ordinal_position": 4,
+    "column_name": "condicao_atual",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_dashboard",
+    "ordinal_position": 5,
+    "column_name": "origem_dados",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_dashboard",
+    "ordinal_position": 6,
+    "column_name": "distribuicao_30d",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "is_nullable": "NO",
+    "column_default": "'{}'::jsonb"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_dashboard",
+    "ordinal_position": 7,
+    "column_name": "metricas_dia",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "is_nullable": "NO",
+    "column_default": "'{}'::jsonb"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_dashboard",
+    "ordinal_position": 8,
+    "column_name": "fatores_risco",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "is_nullable": "NO",
+    "column_default": "'[]'::jsonb"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_dashboard",
+    "ordinal_position": 9,
+    "column_name": "resumo",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "is_nullable": "NO",
+    "column_default": "'{}'::jsonb"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_dashboard",
+    "ordinal_position": 10,
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_dashboard",
+    "ordinal_position": 11,
+    "column_name": "updated_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 1,
+    "column_name": "id_fazenda",
+    "data_type": "bigint",
+    "udt_name": "int8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 2,
+    "column_name": "nome_fazenda",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 3,
+    "column_name": "numero_apolice",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 4,
+    "column_name": "apolices",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "is_nullable": "NO",
+    "column_default": "'[]'::jsonb"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 5,
+    "column_name": "arquivada",
+    "data_type": "boolean",
+    "udt_name": "bool",
+    "is_nullable": "NO",
+    "column_default": "false"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 6,
+    "column_name": "cep",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 7,
+    "column_name": "logradouro",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "''::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 8,
+    "column_name": "numero_km",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "''::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 9,
+    "column_name": "complemento",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "''::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 10,
+    "column_name": "bairro",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "''::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 11,
+    "column_name": "cidade",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "''::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 12,
+    "column_name": "uf",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "''::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 13,
+    "column_name": "referencia_acesso",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "''::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 14,
+    "column_name": "tipo_operacao",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "'campo'::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 15,
+    "column_name": "proximidade_agua",
+    "data_type": "boolean",
+    "udt_name": "bool",
+    "is_nullable": "NO",
+    "column_default": "false"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 16,
+    "column_name": "latitude",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 17,
+    "column_name": "longitude",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 18,
+    "column_name": "area_ha",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 19,
+    "column_name": "poligono",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 20,
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_fazendas",
+    "ordinal_position": 21,
+    "column_name": "updated_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 1,
+    "column_name": "id_fazenda",
+    "data_type": "bigint",
+    "udt_name": "int8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 2,
+    "column_name": "status",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 3,
+    "column_name": "latitude_referencia",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 4,
+    "column_name": "longitude_referencia",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 5,
+    "column_name": "area_ha_referencia",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 6,
+    "column_name": "raio_equivalente_m",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 7,
+    "column_name": "metodo_geometria",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 8,
+    "column_name": "raio_analise_m",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 9,
+    "column_name": "limiar_drenagem_km2",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 10,
+    "column_name": "raio_busca_drenagem_m",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 11,
+    "column_name": "declividade_media_graus",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 12,
+    "column_name": "posicao_topografica_relativa_m",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 13,
+    "column_name": "distancia_drenagem_m",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 14,
+    "column_name": "area_drenagem_montante_km2",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 15,
+    "column_name": "schema_version",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 16,
+    "column_name": "algorithm_version",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 17,
+    "column_name": "fontes_json",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "is_nullable": "NO",
+    "column_default": "'[]'::jsonb"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 18,
+    "column_name": "qualidade_json",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "is_nullable": "NO",
+    "column_default": "'{}'::jsonb"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 19,
+    "column_name": "erros_json",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "is_nullable": "NO",
+    "column_default": "'[]'::jsonb"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 20,
+    "column_name": "cache_chave",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 21,
+    "column_name": "input_fingerprint",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 22,
+    "column_name": "calculado_em_utc",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 23,
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_geoespacial",
+    "ordinal_position": 24,
+    "column_name": "updated_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_inmet",
+    "ordinal_position": 1,
+    "column_name": "id_fazenda",
+    "data_type": "bigint",
+    "udt_name": "int8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_inmet",
+    "ordinal_position": 2,
+    "column_name": "resultado",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_inmet",
+    "ordinal_position": 3,
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_inmet",
+    "ordinal_position": 4,
+    "column_name": "updated_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_insights_ia",
+    "ordinal_position": 1,
+    "column_name": "id_fazenda",
+    "data_type": "bigint",
+    "udt_name": "int8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_insights_ia",
+    "ordinal_position": 2,
+    "column_name": "contexto_hash",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_insights_ia",
+    "ordinal_position": 3,
+    "column_name": "modelo",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_insights_ia",
+    "ordinal_position": 4,
+    "column_name": "insight",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_insights_ia",
+    "ordinal_position": 5,
+    "column_name": "uso",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "is_nullable": "NO",
+    "column_default": "'{}'::jsonb"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_insights_ia",
+    "ordinal_position": 6,
+    "column_name": "gerado_em",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_insights_ia",
+    "ordinal_position": 7,
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_insights_ia",
+    "ordinal_position": 8,
+    "column_name": "updated_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_jobs_climaticos",
+    "ordinal_position": 1,
+    "column_name": "id_fazenda",
+    "data_type": "bigint",
+    "udt_name": "int8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_jobs_climaticos",
+    "ordinal_position": 2,
+    "column_name": "job_id",
+    "data_type": "uuid",
+    "udt_name": "uuid",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_jobs_climaticos",
+    "ordinal_position": 3,
+    "column_name": "status",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_jobs_climaticos",
+    "ordinal_position": 4,
+    "column_name": "progresso",
+    "data_type": "smallint",
+    "udt_name": "int2",
+    "is_nullable": "NO",
+    "column_default": "0"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_jobs_climaticos",
+    "ordinal_position": 5,
+    "column_name": "mensagem",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "''::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_jobs_climaticos",
+    "ordinal_position": 6,
+    "column_name": "score_preview",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_jobs_climaticos",
+    "ordinal_position": 7,
+    "column_name": "dados",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "is_nullable": "NO",
+    "column_default": "'{}'::jsonb"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_jobs_climaticos",
+    "ordinal_position": 8,
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_jobs_climaticos",
+    "ordinal_position": 9,
+    "column_name": "updated_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_login",
+    "ordinal_position": 1,
+    "column_name": "usuario_id",
+    "data_type": "uuid",
+    "udt_name": "uuid",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_login",
+    "ordinal_position": 2,
+    "column_name": "email",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_login",
+    "ordinal_position": 3,
+    "column_name": "nome_completo",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_login",
+    "ordinal_position": 4,
+    "column_name": "funcao",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "'Consultor'::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_login",
+    "ordinal_position": 5,
+    "column_name": "telefone",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "''::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_login",
+    "ordinal_position": 6,
+    "column_name": "papel",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "'usuario'::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_login",
+    "ordinal_position": 7,
+    "column_name": "status_acesso",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "'pendente'::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_login",
+    "ordinal_position": 8,
+    "column_name": "email_confirmado_em",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_login",
+    "ordinal_position": 9,
+    "column_name": "ultimo_acesso_em",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_login",
+    "ordinal_position": 10,
+    "column_name": "aprovado_por",
+    "data_type": "uuid",
+    "udt_name": "uuid",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_login",
+    "ordinal_position": 11,
+    "column_name": "aprovado_em",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_login",
+    "ordinal_position": 12,
+    "column_name": "motivo_rejeicao",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "''::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_login",
+    "ordinal_position": 13,
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_login",
+    "ordinal_position": 14,
+    "column_name": "updated_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_mapbiomas",
+    "ordinal_position": 1,
+    "column_name": "id_fazenda",
+    "data_type": "bigint",
+    "udt_name": "int8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_mapbiomas",
+    "ordinal_position": 2,
+    "column_name": "resultado",
+    "data_type": "jsonb",
+    "udt_name": "jsonb",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_mapbiomas",
+    "ordinal_position": 3,
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_mapbiomas",
+    "ordinal_position": 4,
+    "column_name": "updated_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 1,
+    "column_name": "id_maquinario",
+    "data_type": "bigint",
+    "udt_name": "int8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 2,
+    "column_name": "id_fazenda",
+    "data_type": "bigint",
+    "udt_name": "int8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 3,
+    "column_name": "tipo_equipamento",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 4,
+    "column_name": "marca",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 5,
+    "column_name": "marca_outro",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 6,
+    "column_name": "modelo",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 7,
+    "column_name": "ano_fabricacao",
+    "data_type": "smallint",
+    "udt_name": "int2",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 8,
+    "column_name": "chassi",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 9,
+    "column_name": "apelido",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 10,
+    "column_name": "horimetro_atual",
+    "data_type": "numeric",
+    "udt_name": "numeric",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 11,
+    "column_name": "hodometro_atual",
+    "data_type": "numeric",
+    "udt_name": "numeric",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 12,
+    "column_name": "media_horas_dia",
+    "data_type": "numeric",
+    "udt_name": "numeric",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 13,
+    "column_name": "possui_seguro",
+    "data_type": "boolean",
+    "udt_name": "bool",
+    "is_nullable": "NO",
+    "column_default": "false"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 14,
+    "column_name": "seguradora",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 15,
+    "column_name": "seguradora_outro",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 16,
+    "column_name": "vencimento_apolice",
+    "data_type": "date",
+    "udt_name": "date",
+    "is_nullable": "YES",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 17,
+    "column_name": "origem_cadastro",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": "'manual'::text"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 18,
+    "column_name": "ativo",
+    "data_type": "boolean",
+    "udt_name": "bool",
+    "is_nullable": "NO",
+    "column_default": "true"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 19,
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_maquinarios",
+    "ordinal_position": 20,
+    "column_name": "updated_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_parametros_score",
+    "ordinal_position": 1,
+    "column_name": "grupo",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_parametros_score",
+    "ordinal_position": 2,
+    "column_name": "indicador",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_parametros_score",
+    "ordinal_position": 3,
+    "column_name": "parametro",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_parametros_score",
+    "ordinal_position": 4,
+    "column_name": "valor_atual",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_parametros_score",
+    "ordinal_position": 5,
+    "column_name": "valor_padrao",
+    "data_type": "double precision",
+    "udt_name": "float8",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_parametros_score",
+    "ordinal_position": 6,
+    "column_name": "tipo",
+    "data_type": "text",
+    "udt_name": "text",
+    "is_nullable": "NO",
+    "column_default": null
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_parametros_score",
+    "ordinal_position": 7,
+    "column_name": "atualizado_em",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_parametros_score",
+    "ordinal_position": 8,
+    "column_name": "created_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  },
+  {
+    "table_schema": "public",
+    "table_name": "agrishield_parametros_score",
+    "ordinal_position": 9,
+    "column_name": "updated_at",
+    "data_type": "timestamp with time zone",
+    "udt_name": "timestamptz",
+    "is_nullable": "NO",
+    "column_default": "now()"
+  }
+]
+

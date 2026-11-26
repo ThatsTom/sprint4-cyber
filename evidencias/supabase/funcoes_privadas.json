@@ -1,0 +1,12 @@
+[
+  {
+    "schema_name": "agrishield_private",
+    "function_name": "set_updated_at",
+    "security_definer": false,
+    "settings": [
+      "search_path=\"\""
+    ],
+    "definition": "CREATE OR REPLACE FUNCTION agrishield_private.set_updated_at()\n RETURNS trigger\n LANGUAGE plpgsql\n SET search_path TO ''\nAS $function$\nbegin\n  new.updated_at = now();\n  return new;\nend;\n$function$\n"
+  }
+]
+

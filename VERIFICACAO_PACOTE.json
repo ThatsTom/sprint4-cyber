@@ -1,0 +1,4345 @@
+{
+  "data_documental": "2026-11-26",
+  "timezone_documental": "America/Sao_Paulo",
+  "verificado_em_utc": "2026-11-26T14:04:56.961245+00:00",
+  "modo": "final",
+  "natureza": "Verificação documental e estrutural; sem execução de testes funcionais",
+  "status": "ok",
+  "resumo": {
+    "verificacoes": 131,
+    "ok": 131,
+    "erro": 0,
+    "pendente": 0,
+    "arquivos_manifestados": 369,
+    "referencias_historicas_com_desvio": 13
+  },
+  "checks": [
+    {
+      "verificacao": "arquivos:obrigatorios",
+      "status": "ok",
+      "detalhe": {
+        "ausentes_ou_vazios": []
+      }
+    },
+    {
+      "verificacao": "pacote:exclusoes_e_segredos",
+      "status": "ok",
+      "detalhe": {
+        "arquivos_varridos": 371,
+        "sem_ocorrencias": true,
+        "limite": "nomes e padrões não substituem auditoria exaustiva",
+        "chave_demo_sprint3": "config.py preserva exemplo público, sem credencial real fornecida"
+      }
+    },
+    {
+      "verificacao": "csv:MANIFESTO_SHA256.csv",
+      "status": "ok",
+      "detalhe": {
+        "linhas_de_dados": 370
+      }
+    },
+    {
+      "verificacao": "csv:codigo_fonte/agrishield/backend/data/base_coordenadas_cep.csv",
+      "status": "ok",
+      "detalhe": {
+        "linhas_de_dados": 5
+      }
+    },
+    {
+      "verificacao": "csv:codigo_fonte/agrishield/backend/data/fazendas.csv",
+      "status": "ok",
+      "detalhe": {
+        "linhas_de_dados": 16
+      }
+    },
+    {
+      "verificacao": "csv:codigo_fonte/agrishield/backend/data/fazendas_geoespaciais.csv",
+      "status": "ok",
+      "detalhe": {
+        "linhas_de_dados": 18
+      }
+    },
+    {
+      "verificacao": "csv:codigo_fonte/agrishield/backend/data/parametros_score.csv",
+      "status": "ok",
+      "detalhe": {
+        "linhas_de_dados": 22
+      }
+    },
+    {
+      "verificacao": "json:codigo_fonte/agrishield/backend/validacao/cenarios_multiregionais.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "png:codigo_fonte/agrishield/docs/docs_cadastro.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:codigo_fonte/agrishield/docs/docs_clientes.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:codigo_fonte/agrishield/docs/docs_dashboard.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:codigo_fonte/agrishield/docs/screenshots/01-visao-geral.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:codigo_fonte/agrishield/docs/screenshots/02-clientes-apolices.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:codigo_fonte/agrishield/docs/screenshots/03-maquinarios.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:codigo_fonte/agrishield/docs/screenshots/04-cadastro-fazenda.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:codigo_fonte/agrishield/docs/screenshots/05-riscos-score.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:codigo_fonte/agrishield/docs/screenshots/06-insights.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:codigo_fonte/agrishield/docs/screenshots/07-insights-briefing.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:codigo_fonte/agrishield/docs/screenshots/08-insights-mobile.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          390,
+          844
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:codigo_fonte/agrishield/docs/screenshots/09-operacoes-territorio.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:codigo_fonte/agrishield/docs/screenshots/10-exposicao-maquinario.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:codigo_fonte/agrishield/docs/screenshots/11-login.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "json:codigo_fonte/agrishield/frontend/package-lock.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "json:codigo_fonte/agrishield/frontend/package.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "json:codigo_fonte/agrishield/frontend/vercel.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "csv:codigo_fonte/agrishield/maquinarios_exemplo_importacao.csv",
+      "status": "ok",
+      "detalhe": {
+        "linhas_de_dados": 10
+      }
+    },
+    {
+      "verificacao": "png:codigo_fonte/agrishield/output/insights-production-mobile.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          390,
+          844
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "json:codigo_fonte/agrishield/package-lock.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "json:codigo_fonte/agrishield/package.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "json:codigo_fonte/agrishield/vercel.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "json:evidencias/PROCEDENCIA_ARQUIVOS_RECEBIDOS.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "json:evidencias/REVISAO_VISUAL.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "csv:evidencias/arquivos_originais/fazendas.csv",
+      "status": "ok",
+      "detalhe": {
+        "linhas_de_dados": 16
+      }
+    },
+    {
+      "verificacao": "csv:evidencias/arquivos_originais/fazendas_geoespaciais.csv",
+      "status": "ok",
+      "detalhe": {
+        "linhas_de_dados": 18
+      }
+    },
+    {
+      "verificacao": "csv:evidencias/arquivos_originais/maquinarios_exemplo_importacao.csv",
+      "status": "ok",
+      "detalhe": {
+        "linhas_de_dados": 10
+      }
+    },
+    {
+      "verificacao": "csv:evidencias/arquivos_originais/parametros_score.csv",
+      "status": "ok",
+      "detalhe": {
+        "linhas_de_dados": 22
+      }
+    },
+    {
+      "verificacao": "png:evidencias/diagramas/arquitetura.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1600,
+          790
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:evidencias/diagramas/distribuicao_dashboard.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1500,
+          670
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:evidencias/diagramas/relacionamentos.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1600,
+          1010
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:evidencias/imagens/01-visao-geral.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:evidencias/imagens/02-clientes-apolices.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:evidencias/imagens/03-maquinarios.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:evidencias/imagens/04-cadastro-fazenda.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:evidencias/imagens/05-riscos-score.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:evidencias/imagens/06-insights.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:evidencias/imagens/07-insights-briefing.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:evidencias/imagens/08-insights-mobile.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          390,
+          844
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:evidencias/imagens/09-operacoes-territorio.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:evidencias/imagens/10-exposicao-maquinario.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "png:evidencias/imagens/11-login.png",
+      "status": "ok",
+      "detalhe": {
+        "dimensoes": [
+          1512,
+          1080
+        ],
+        "metodo": "assinatura/chunks/CRC/descompressão; revisão visual separada"
+      }
+    },
+    {
+      "verificacao": "csv:evidencias/sprint3/MANIFESTO_ORIGINAIS_SHA256.csv",
+      "status": "ok",
+      "detalhe": {
+        "linhas_de_dados": 23
+      }
+    },
+    {
+      "verificacao": "json:evidencias/sprint3/PROCEDENCIA.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "csv:evidencias/sprint3/sprint3/resultados/resultado_risco.csv",
+      "status": "ok",
+      "detalhe": {
+        "linhas_de_dados": 4
+      }
+    },
+    {
+      "verificacao": "json:evidencias/sprint3/sprint3/resultados/resultado_risco.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "json:evidencias/supabase/amostras_sem_dados_pessoais.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "json:evidencias/supabase/colunas.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "json:evidencias/supabase/contagens_exatas.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "json:evidencias/supabase/funcoes_privadas.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "json:evidencias/supabase/gatilhos.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "json:evidencias/supabase/indicadores_agregados.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "json:evidencias/supabase/procedencia.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "json:evidencias/supabase/restricoes.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "json:evidencias/supabase/seguranca_rls_permissoes.json",
+      "status": "ok",
+      "detalhe": "JSON válido sem constantes não padronizadas"
+    },
+    {
+      "verificacao": "copia_fiel:evidencias/imagens/01-visao-geral.png",
+      "status": "ok",
+      "detalhe": {
+        "sha256": "7d1a9fd7bb492996d70ae81164298bab1739dfe3f32e17a316757d048bf17e38",
+        "origem": "codigo_fonte/agrishield/docs/screenshots/01-visao-geral.png"
+      }
+    },
+    {
+      "verificacao": "copia_fiel:evidencias/imagens/02-clientes-apolices.png",
+      "status": "ok",
+      "detalhe": {
+        "sha256": "a3f99905aa8bf5cbf0333e8ccaa9aba95f74b36e618edb9a0fee4cd015fae437",
+        "origem": "codigo_fonte/agrishield/docs/screenshots/02-clientes-apolices.png"
+      }
+    },
+    {
+      "verificacao": "copia_fiel:evidencias/imagens/03-maquinarios.png",
+      "status": "ok",
+      "detalhe": {
+        "sha256": "3e31694519c011ef87e290b51267f4b0294806f85fac31e644a7f9f96cef6704",
+        "origem": "codigo_fonte/agrishield/docs/screenshots/03-maquinarios.png"
+      }
+    },
+    {
+      "verificacao": "copia_fiel:evidencias/imagens/04-cadastro-fazenda.png",
+      "status": "ok",
+      "detalhe": {
+        "sha256": "a1beb0ad5318445959e7e6c0c780ac2f5234c8988fbc333489093bc81fc274d6",
+        "origem": "codigo_fonte/agrishield/docs/screenshots/04-cadastro-fazenda.png"
+      }
+    },
+    {
+      "verificacao": "copia_fiel:evidencias/imagens/05-riscos-score.png",
+      "status": "ok",
+      "detalhe": {
+        "sha256": "6cfe78216190d71a3ac5ce31fb2f492b4bb3c7c2d855de5e0626f9d3067ed12b",
+        "origem": "codigo_fonte/agrishield/docs/screenshots/05-riscos-score.png"
+      }
+    },
+    {
+      "verificacao": "copia_fiel:evidencias/imagens/06-insights.png",
+      "status": "ok",
+      "detalhe": {
+        "sha256": "88bf6c2d7a389239ea34f86dca7ff841cdd1d26f1747f94ba35fb296f96319f3",
+        "origem": "codigo_fonte/agrishield/docs/screenshots/06-insights.png"
+      }
+    },
+    {
+      "verificacao": "copia_fiel:evidencias/imagens/07-insights-briefing.png",
+      "status": "ok",
+      "detalhe": {
+        "sha256": "04dec7c12bcb8cbf4ba48b7c0646d0996e5cb5bd4649db13814cf7da7bb5ff2c",
+        "origem": "codigo_fonte/agrishield/docs/screenshots/07-insights-briefing.png"
+      }
+    },
+    {
+      "verificacao": "copia_fiel:evidencias/imagens/08-insights-mobile.png",
+      "status": "ok",
+      "detalhe": {
+        "sha256": "6cffbf1f125154ae55e2b374af7f1b9517e02261af308748ac4b1b9ce41679de",
+        "origem": "codigo_fonte/agrishield/docs/screenshots/08-insights-mobile.png"
+      }
+    },
+    {
+      "verificacao": "copia_fiel:evidencias/imagens/09-operacoes-territorio.png",
+      "status": "ok",
+      "detalhe": {
+        "sha256": "3c4762c9d29d01ea05e62ea8b77cf74a2e10d304d003d9a79c25e3d3317d48d6",
+        "origem": "codigo_fonte/agrishield/docs/screenshots/09-operacoes-territorio.png"
+      }
+    },
+    {
+      "verificacao": "copia_fiel:evidencias/imagens/10-exposicao-maquinario.png",
+      "status": "ok",
+      "detalhe": {
+        "sha256": "9abafbfae5a939f9dc9e62882242577f01029c856f1989a08b0445640cd26b5f",
+        "origem": "codigo_fonte/agrishield/docs/screenshots/10-exposicao-maquinario.png"
+      }
+    },
+    {
+      "verificacao": "copia_fiel:evidencias/imagens/11-login.png",
+      "status": "ok",
+      "detalhe": {
+        "sha256": "25553a182a109cf68a0118903e8ddbaab8be85206992b6c02e486b3c323ca4ad",
+        "origem": "codigo_fonte/agrishield/docs/screenshots/11-login.png"
+      }
+    },
+    {
+      "verificacao": "copia_fiel:evidencias/arquivos_originais/relatorio_agrishield_exemplo.pdf",
+      "status": "ok",
+      "detalhe": {
+        "sha256": "dbfbde0a4c2c5bfb3400596c2a40d2395d3e9882d21c85e9dbe1f2d1c67acf6b",
+        "origem": "codigo_fonte/agrishield/output/pdf/relatorio_agrishield_exemplo.pdf"
+      }
+    },
+    {
+      "verificacao": "copia_fiel:evidencias/arquivos_originais/fazendas.csv",
+      "status": "ok",
+      "detalhe": {
+        "sha256": "15c647694ba5a3de8022240bb264f1e4e59b2364cf30e46027ff592fc2998440",
+        "origem": "codigo_fonte/agrishield/backend/data/fazendas.csv"
+      }
+    },
+    {
+      "verificacao": "copia_fiel:evidencias/arquivos_originais/fazendas_geoespaciais.csv",
+      "status": "ok",
+      "detalhe": {
+        "sha256": "61eb2c817f6995167614d2db184307cc19526a4895f29ffd70045532a8425109",
+        "origem": "codigo_fonte/agrishield/backend/data/fazendas_geoespaciais.csv"
+      }
+    },
+    {
+      "verificacao": "copia_fiel:evidencias/arquivos_originais/parametros_score.csv",
+      "status": "ok",
+      "detalhe": {
+        "sha256": "896fafe58bab4820538e47342b135222f4a7647469fb15f54799ee06ca6929d8",
+        "origem": "codigo_fonte/agrishield/backend/data/parametros_score.csv"
+      }
+    },
+    {
+      "verificacao": "copia_fiel:evidencias/arquivos_originais/procedencia_screenshots.md",
+      "status": "ok",
+      "detalhe": {
+        "sha256": "12d0f065ce3ae589b61b033ddae5009b6faf5a1ad207e7f5f5d941ddb0428f18",
+        "origem": "codigo_fonte/agrishield/docs/screenshots/README.md"
+      }
+    },
+    {
+      "verificacao": "evidencias:arquivos_recebidos_preservados",
+      "status": "ok",
+      "detalhe": {
+        "procedencia": "evidencias/PROCEDENCIA_ARQUIVOS_RECEBIDOS.json",
+        "arquivos": 3,
+        "hashes_brutos": "conferidos contra registro da comparação byte a byte com o backup original recebido",
+        "csv_importacao": "conteúdo tabular igual; bytes/terminadores de linha preservados separadamente",
+        "logs": "recebidos; não integram a árvore Git exportada"
+      }
+    },
+    {
+      "verificacao": "codigo:dois_snapshots_presentes",
+      "status": "ok",
+      "detalhe": {
+        "zips": [
+          "codigo_fonte/agrishield_a88d792.zip",
+          "evidencias/sprint3/sprint3_23744adc.zip"
+        ]
+      }
+    },
+    {
+      "verificacao": "zip:codigo_fonte/agrishield_a88d792.zip",
+      "status": "ok",
+      "detalhe": {
+        "arquivos": 283,
+        "crc": "válido em todos os membros",
+        "sha256_zip": "e82b52e5902b5c5f423b9e9b9e0f34252b78694bfa1f96cdcfc5a060165babfa",
+        "caminhos_e_padroes_segredos": "sem ocorrências"
+      }
+    },
+    {
+      "verificacao": "zip:evidencias/sprint3/sprint3_23744adc.zip",
+      "status": "ok",
+      "detalhe": {
+        "arquivos": 23,
+        "crc": "válido em todos os membros",
+        "sha256_zip": "fe56d3763f1135a3cb0d85f17fe47a53e8857af77754aca32a9ca79a38a9db29",
+        "caminhos_e_padroes_segredos": "sem ocorrências"
+      }
+    },
+    {
+      "verificacao": "codigo:arvore_final_vs_zip",
+      "status": "ok",
+      "detalhe": {
+        "arquivos_identicos": 283,
+        "sem_extras_ou_ausencias": true
+      }
+    },
+    {
+      "verificacao": "sprint3:arvore_vs_zip",
+      "status": "ok",
+      "detalhe": {
+        "arquivos_identicos": 23,
+        "sem_extras_ou_ausencias": true
+      }
+    },
+    {
+      "verificacao": "sprint3:manifesto_originais",
+      "status": "ok",
+      "detalhe": {
+        "arquivos": 23,
+        "sha256_bytes_git_blob_sha_e_urls": "coerentes",
+        "revisao": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+      }
+    },
+    {
+      "verificacao": "sprint3:consistencia_dados_e_resultados",
+      "status": "ok",
+      "detalhe": {
+        "leituras_simuladas": 30,
+        "equipamentos_analisados": 4,
+        "leituras_por_equipamento": {
+          "bomba_04": 9,
+          "sensor_02": 5,
+          "sensor_03": 7,
+          "trator_01": 9
+        },
+        "resultados": {
+          "bomba_04": {
+            "score": 6,
+            "nivel": "ALTO"
+          },
+          "sensor_02": {
+            "score": 0,
+            "nivel": "BAIXO"
+          },
+          "sensor_03": {
+            "score": 3,
+            "nivel": "MÉDIO"
+          },
+          "trator_01": {
+            "score": 2,
+            "nivel": "BAIXO"
+          }
+        },
+        "demo_distinto": {
+          "leituras": 7,
+          "equipamentos": 5
+        },
+        "metodo": "comparação de arquivos, pontos já registrados e últimas leituras; sem importar/executar regras da aplicação"
+      }
+    },
+    {
+      "verificacao": "docx:DOCUMENTO_FINAL.docx",
+      "status": "ok",
+      "detalhe": {
+        "xml_crc_relacionamentos": "válidos",
+        "historico_preservado": false,
+        "imagens_incorporadas": 6,
+        "integrantes_rms_exigidos": 5
+      }
+    },
+    {
+      "verificacao": "pdf:DOCUMENTO_FINAL.pdf",
+      "status": "ok",
+      "detalhe": {
+        "header_e_eof": true,
+        "paginas_regex": 18,
+        "page_counts_regex": [
+          18
+        ],
+        "limite": "estrutura; revisão visual em registro separado"
+      }
+    },
+    {
+      "verificacao": "pdf:codigo_fonte/agrishield/output/pdf/relatorio_agrishield_exemplo.pdf",
+      "status": "ok",
+      "detalhe": {
+        "header_e_eof": true,
+        "paginas_regex": 1,
+        "page_counts_regex": [
+          1
+        ],
+        "limite": "estrutura; revisão visual em registro separado"
+      }
+    },
+    {
+      "verificacao": "pdf:evidencias/arquivos_originais/relatorio_agrishield_exemplo.pdf",
+      "status": "ok",
+      "detalhe": {
+        "header_e_eof": true,
+        "paginas_regex": 1,
+        "page_counts_regex": [
+          1
+        ],
+        "limite": "estrutura; revisão visual em registro separado"
+      }
+    },
+    {
+      "verificacao": "docx:evidencias/sprint3/sprint3/RELATORIO_SPRINT3.docx",
+      "status": "ok",
+      "detalhe": {
+        "xml_crc_relacionamentos": "válidos",
+        "historico_preservado": true,
+        "imagens_incorporadas": 0,
+        "integrantes_rms_exigidos": 0
+      }
+    },
+    {
+      "verificacao": "links_historicos:codigo_fonte/agrishield/GITHUB.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {},
+        "contexto": "histórico congelado; desvios no índice",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_historicos:codigo_fonte/agrishield/INSTALACAO_DO_ZERO.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {},
+        "contexto": "histórico congelado; desvios no índice",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_historicos:codigo_fonte/agrishield/README.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "externo": 5,
+          "local": 55
+        },
+        "contexto": "histórico congelado; desvios no índice",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_historicos:codigo_fonte/agrishield/docs/EARTH_ENGINE_VERCEL.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "local": 2,
+          "externo": 5
+        },
+        "contexto": "histórico congelado; desvios no índice",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_historicos:codigo_fonte/agrishield/docs/NASA_POWER.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {},
+        "contexto": "histórico congelado; desvios no índice",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_historicos:codigo_fonte/agrishield/docs/PORTFOLIO_AVANCADO.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {},
+        "contexto": "histórico congelado; desvios no índice",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_historicos:codigo_fonte/agrishield/docs/screenshots/README.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "local": 13
+        },
+        "contexto": "histórico congelado; desvios no índice",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_historicos:codigo_fonte/agrishield/frontend/index.html",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "embutido": 1,
+          "vite_runtime": 1
+        },
+        "contexto": "histórico congelado; desvios no índice",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_historicos:codigo_fonte/agrishield/sobre_o_projeto/BACKEND.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "local": 32
+        },
+        "contexto": "histórico congelado; desvios no índice",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_historicos:codigo_fonte/agrishield/sobre_o_projeto/FRONTEND.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "local": 34
+        },
+        "contexto": "histórico congelado; desvios no índice",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_historicos:codigo_fonte/agrishield/sobre_o_projeto/INSIGHTS_E_LLM.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "externo": 1,
+          "local": 10
+        },
+        "contexto": "histórico congelado; desvios no índice",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_historicos:codigo_fonte/agrishield/sobre_o_projeto/README.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "local": 6
+        },
+        "contexto": "histórico congelado; desvios no índice",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_historicos:codigo_fonte/agrishield/supabase/templates/confirmation.html",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "template_runtime": 3
+        },
+        "contexto": "histórico congelado; desvios no índice",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_historicos:codigo_fonte/agrishield/supabase/templates/magic_link.html",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "externo": 1
+        },
+        "contexto": "histórico congelado; desvios no índice",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_historicos:evidencias/arquivos_originais/procedencia_screenshots.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "erro": 13
+        },
+        "contexto": "histórico congelado; desvios no índice",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_historicos:evidencias/sprint3/sprint3/README.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {},
+        "contexto": "histórico congelado; desvios no índice",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_historicos:evidencias/sprint3/sprint3/RELATORIO.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {},
+        "contexto": "histórico congelado; desvios no índice",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_historicos:evidencias/sprint3/sprint3/VALIDACAO.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {},
+        "contexto": "histórico congelado; desvios no índice",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_historicos:indice_procedencia",
+      "status": "ok",
+      "detalhe": {
+        "ocorrencias": [
+          {
+            "arquivo": "evidencias/arquivos_originais/procedencia_screenshots.md",
+            "linha": 9,
+            "referencia_original": "capture.cjs",
+            "motivo": "arquivo ou pasta ausente",
+            "destino_resolvido": "evidencias/arquivos_originais/capture.cjs",
+            "classificacao": "referência histórica preservada",
+            "localizacao_atual_disponivel": "codigo_fonte/agrishield/docs/screenshots/capture.cjs",
+            "fonte_sha_do_documento": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md"
+          },
+          {
+            "arquivo": "evidencias/arquivos_originais/procedencia_screenshots.md",
+            "linha": 9,
+            "referencia_original": "capture-entry.jsx",
+            "motivo": "arquivo ou pasta ausente",
+            "destino_resolvido": "evidencias/arquivos_originais/capture-entry.jsx",
+            "classificacao": "referência histórica preservada",
+            "localizacao_atual_disponivel": "codigo_fonte/agrishield/docs/screenshots/capture-entry.jsx",
+            "fonte_sha_do_documento": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md"
+          },
+          {
+            "arquivo": "evidencias/arquivos_originais/procedencia_screenshots.md",
+            "linha": 20,
+            "referencia_original": "01-visao-geral.png",
+            "motivo": "arquivo ou pasta ausente",
+            "destino_resolvido": "evidencias/arquivos_originais/01-visao-geral.png",
+            "classificacao": "referência histórica preservada",
+            "localizacao_atual_disponivel": "codigo_fonte/agrishield/docs/screenshots/01-visao-geral.png",
+            "fonte_sha_do_documento": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md"
+          },
+          {
+            "arquivo": "evidencias/arquivos_originais/procedencia_screenshots.md",
+            "linha": 21,
+            "referencia_original": "02-clientes-apolices.png",
+            "motivo": "arquivo ou pasta ausente",
+            "destino_resolvido": "evidencias/arquivos_originais/02-clientes-apolices.png",
+            "classificacao": "referência histórica preservada",
+            "localizacao_atual_disponivel": "codigo_fonte/agrishield/docs/screenshots/02-clientes-apolices.png",
+            "fonte_sha_do_documento": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md"
+          },
+          {
+            "arquivo": "evidencias/arquivos_originais/procedencia_screenshots.md",
+            "linha": 22,
+            "referencia_original": "03-maquinarios.png",
+            "motivo": "arquivo ou pasta ausente",
+            "destino_resolvido": "evidencias/arquivos_originais/03-maquinarios.png",
+            "classificacao": "referência histórica preservada",
+            "localizacao_atual_disponivel": "codigo_fonte/agrishield/docs/screenshots/03-maquinarios.png",
+            "fonte_sha_do_documento": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md"
+          },
+          {
+            "arquivo": "evidencias/arquivos_originais/procedencia_screenshots.md",
+            "linha": 23,
+            "referencia_original": "04-cadastro-fazenda.png",
+            "motivo": "arquivo ou pasta ausente",
+            "destino_resolvido": "evidencias/arquivos_originais/04-cadastro-fazenda.png",
+            "classificacao": "referência histórica preservada",
+            "localizacao_atual_disponivel": "codigo_fonte/agrishield/docs/screenshots/04-cadastro-fazenda.png",
+            "fonte_sha_do_documento": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md"
+          },
+          {
+            "arquivo": "evidencias/arquivos_originais/procedencia_screenshots.md",
+            "linha": 24,
+            "referencia_original": "05-riscos-score.png",
+            "motivo": "arquivo ou pasta ausente",
+            "destino_resolvido": "evidencias/arquivos_originais/05-riscos-score.png",
+            "classificacao": "referência histórica preservada",
+            "localizacao_atual_disponivel": "codigo_fonte/agrishield/docs/screenshots/05-riscos-score.png",
+            "fonte_sha_do_documento": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md"
+          },
+          {
+            "arquivo": "evidencias/arquivos_originais/procedencia_screenshots.md",
+            "linha": 25,
+            "referencia_original": "06-insights.png",
+            "motivo": "arquivo ou pasta ausente",
+            "destino_resolvido": "evidencias/arquivos_originais/06-insights.png",
+            "classificacao": "referência histórica preservada",
+            "localizacao_atual_disponivel": "codigo_fonte/agrishield/docs/screenshots/06-insights.png",
+            "fonte_sha_do_documento": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md"
+          },
+          {
+            "arquivo": "evidencias/arquivos_originais/procedencia_screenshots.md",
+            "linha": 26,
+            "referencia_original": "07-insights-briefing.png",
+            "motivo": "arquivo ou pasta ausente",
+            "destino_resolvido": "evidencias/arquivos_originais/07-insights-briefing.png",
+            "classificacao": "referência histórica preservada",
+            "localizacao_atual_disponivel": "codigo_fonte/agrishield/docs/screenshots/07-insights-briefing.png",
+            "fonte_sha_do_documento": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md"
+          },
+          {
+            "arquivo": "evidencias/arquivos_originais/procedencia_screenshots.md",
+            "linha": 27,
+            "referencia_original": "08-insights-mobile.png",
+            "motivo": "arquivo ou pasta ausente",
+            "destino_resolvido": "evidencias/arquivos_originais/08-insights-mobile.png",
+            "classificacao": "referência histórica preservada",
+            "localizacao_atual_disponivel": "codigo_fonte/agrishield/docs/screenshots/08-insights-mobile.png",
+            "fonte_sha_do_documento": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md"
+          },
+          {
+            "arquivo": "evidencias/arquivos_originais/procedencia_screenshots.md",
+            "linha": 28,
+            "referencia_original": "09-operacoes-territorio.png",
+            "motivo": "arquivo ou pasta ausente",
+            "destino_resolvido": "evidencias/arquivos_originais/09-operacoes-territorio.png",
+            "classificacao": "referência histórica preservada",
+            "localizacao_atual_disponivel": "codigo_fonte/agrishield/docs/screenshots/09-operacoes-territorio.png",
+            "fonte_sha_do_documento": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md"
+          },
+          {
+            "arquivo": "evidencias/arquivos_originais/procedencia_screenshots.md",
+            "linha": 29,
+            "referencia_original": "10-exposicao-maquinario.png",
+            "motivo": "arquivo ou pasta ausente",
+            "destino_resolvido": "evidencias/arquivos_originais/10-exposicao-maquinario.png",
+            "classificacao": "referência histórica preservada",
+            "localizacao_atual_disponivel": "codigo_fonte/agrishield/docs/screenshots/10-exposicao-maquinario.png",
+            "fonte_sha_do_documento": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md"
+          },
+          {
+            "arquivo": "evidencias/arquivos_originais/procedencia_screenshots.md",
+            "linha": 30,
+            "referencia_original": "11-login.png",
+            "motivo": "arquivo ou pasta ausente",
+            "destino_resolvido": "evidencias/arquivos_originais/11-login.png",
+            "classificacao": "referência histórica preservada",
+            "localizacao_atual_disponivel": "codigo_fonte/agrishield/docs/screenshots/11-login.png",
+            "fonte_sha_do_documento": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md"
+          }
+        ],
+        "quantidade": 13,
+        "indice": "evidencias/REFERENCIAS_HISTORICAS.md",
+        "criterio": "desvios preservados e mapeados; não tratados como links originalmente válidos"
+      }
+    },
+    {
+      "verificacao": "links_historicos:referencias_runtime",
+      "status": "ok",
+      "detalhe": {
+        "ocorrencias": [
+          {
+            "arquivo": "codigo_fonte/agrishield/frontend/index.html",
+            "referencia": "/src/main.jsx",
+            "contexto": "URL absoluta resolvida pelo root frontend do Vite; fonte presente",
+            "fonte_local": "codigo_fonte/agrishield/frontend/src/main.jsx",
+            "fonte_sha_do_documento": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/frontend/index.html"
+          },
+          {
+            "arquivo": "codigo_fonte/agrishield/supabase/templates/confirmation.html",
+            "referencia": "{{ .ConfirmationURL }}",
+            "contexto": "Placeholder de URL substituído pelo Supabase ao gerar o email; não é caminho de arquivo",
+            "fonte_local": null,
+            "fonte_sha_do_documento": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/supabase/templates/confirmation.html"
+          },
+          {
+            "arquivo": "codigo_fonte/agrishield/supabase/templates/confirmation.html",
+            "referencia": "{{ .ConfirmationURL }}",
+            "contexto": "Placeholder de URL substituído pelo Supabase ao gerar o email; não é caminho de arquivo",
+            "fonte_local": null,
+            "fonte_sha_do_documento": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/supabase/templates/confirmation.html"
+          },
+          {
+            "arquivo": "codigo_fonte/agrishield/supabase/templates/confirmation.html",
+            "referencia": "{{ .ConfirmationURL }}",
+            "contexto": "Placeholder de URL substituído pelo Supabase ao gerar o email; não é caminho de arquivo",
+            "fonte_local": null,
+            "fonte_sha_do_documento": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/supabase/templates/confirmation.html"
+          }
+        ],
+        "quantidade": 4,
+        "criterio": "root Vite e placeholder Supabase, sem classificar como arquivos ausentes"
+      }
+    },
+    {
+      "verificacao": "links_atuais:CHECKLIST_ENTREGA.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "local": 2
+        },
+        "contexto": "caminhos reais da entrega",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_atuais:DOCUMENTO_FINAL.html",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "github_sha": 33,
+          "embutido": 6,
+          "local": 12,
+          "externo": 2
+        },
+        "contexto": "caminhos reais da entrega",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_atuais:DOCUMENTO_FINAL.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "github_sha": 33,
+          "local": 18,
+          "externo": 2
+        },
+        "contexto": "caminhos reais da entrega",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_atuais:README.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "local": 19,
+          "gerado_ao_final": 2,
+          "github_sha": 2
+        },
+        "contexto": "caminhos reais da entrega",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_atuais:anexos/ENUNCIADO_SPRINT4.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {},
+        "contexto": "caminhos reais da entrega",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_atuais:anexos/EVOLUCAO_E_EVIDENCIAS.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "github_sha": 33,
+          "local": 30
+        },
+        "contexto": "caminhos reais da entrega",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_atuais:anexos/HISTORICO_APRESENTACAO.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "github_sha": 2,
+          "local": 9
+        },
+        "contexto": "caminhos reais da entrega",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_atuais:anexos/MAPEAMENTO_SUPABASE.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "local": 9,
+          "github_sha": 1,
+          "externo": 1
+        },
+        "contexto": "caminhos reais da entrega",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_atuais:anexos/SEGURANCA_E_RASTREABILIDADE.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "local": 35,
+          "github_sha": 3
+        },
+        "contexto": "caminhos reais da entrega",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_atuais:codigo_fonte/README.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "local": 6,
+          "github_sha": 1
+        },
+        "contexto": "caminhos reais da entrega",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_atuais:evidencias/PROCEDENCIA_CAPTURAS.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "local": 17,
+          "github_sha": 1
+        },
+        "contexto": "caminhos reais da entrega",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_atuais:evidencias/README.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "local": 9,
+          "gerado_ao_final": 1
+        },
+        "contexto": "caminhos reais da entrega",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_atuais:evidencias/REFERENCIAS_HISTORICAS.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "local": 32,
+          "github_sha": 13
+        },
+        "contexto": "caminhos reais da entrega",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links_atuais:evidencias/sprint3/README.md",
+      "status": "ok",
+      "detalhe": {
+        "contagens": {
+          "externo": 1,
+          "github_sha": 17,
+          "local": 21
+        },
+        "contexto": "caminhos reais da entrega",
+        "github_sha": "conferido contra snapshots locais; demais externos sem reconsulta de disponibilidade"
+      }
+    },
+    {
+      "verificacao": "links:github_sha_vs_snapshots",
+      "status": "ok",
+      "detalhe": {
+        "referencias_conferidas": 172,
+        "urls_distintas": 42,
+        "metodo": "path e âncora/linha comparados às árvores preservadas; sem inferir disponibilidade externa",
+        "referencias": [
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/tree/23744adc5487a1314ab9cc36d4915affb6a54db2",
+            "arquivo_preservado": "evidencias/sprint3/sprint3",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/iot_simulator.py#L14",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/iot_simulator.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/README.md#L138",
+            "arquivo_preservado": "codigo_fonte/agrishield/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L55",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/main.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/main.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/storage.py#L16",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/storage.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/persistencia/clima.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/persistencia/clima.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/supabase/schema.sql",
+            "arquivo_preservado": "codigo_fonte/agrishield/supabase/schema.sql",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L21",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/maquinarios.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/maquinarios.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/exposicao/score_exposicao.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/exposicao/score_exposicao.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/risk_engine.py#L35",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/etl/etapa3_engenharia_variaveis.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/etl/etapa3_engenharia_variaveis.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/exposicao/politica.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/exposicao/politica.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/risk_engine.py#L18",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/README.md#L181",
+            "arquivo_preservado": "codigo_fonte/agrishield/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/exposicao/score_exposicao.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/exposicao/score_exposicao.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L25",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/maquinarios.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/maquinarios.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L55",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/autenticacao.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/autenticacao.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/main.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/main.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L87",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/risk_engine.py#L118",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/persistencia/clima.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/persistencia/clima.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/reporting.py",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/reporting.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/relatorio_pdf.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/relatorio_pdf.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/main.py#L46",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/main.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/RELATORIO.md",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/RELATORIO.md",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/frontend/src/App.jsx",
+            "arquivo_preservado": "codigo_fonte/agrishield/frontend/src/App.jsx",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/risk_engine.py",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/servico_insights_ia.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/servico_insights_ia.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/tree/a88d79239f43a9f7acad8a089f18ae2b3066ec0d",
+            "arquivo_preservado": "codigo_fonte/agrishield",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/tree/23744adc5487a1314ab9cc36d4915affb6a54db2",
+            "arquivo_preservado": "evidencias/sprint3/sprint3",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/iot_simulator.py#L14",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/iot_simulator.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/README.md#L138",
+            "arquivo_preservado": "codigo_fonte/agrishield/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L55",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/main.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/main.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/storage.py#L16",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/storage.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/persistencia/clima.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/persistencia/clima.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/supabase/schema.sql",
+            "arquivo_preservado": "codigo_fonte/agrishield/supabase/schema.sql",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L21",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/maquinarios.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/maquinarios.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/exposicao/score_exposicao.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/exposicao/score_exposicao.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/risk_engine.py#L35",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/etl/etapa3_engenharia_variaveis.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/etl/etapa3_engenharia_variaveis.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/exposicao/politica.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/exposicao/politica.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/risk_engine.py#L18",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/README.md#L181",
+            "arquivo_preservado": "codigo_fonte/agrishield/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/exposicao/score_exposicao.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/exposicao/score_exposicao.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L25",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/maquinarios.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/maquinarios.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L55",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/autenticacao.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/autenticacao.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/main.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/main.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L87",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/risk_engine.py#L118",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/persistencia/clima.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/persistencia/clima.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/reporting.py",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/reporting.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/relatorio_pdf.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/relatorio_pdf.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/main.py#L46",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/main.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/RELATORIO.md",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/RELATORIO.md",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/frontend/src/App.jsx",
+            "arquivo_preservado": "codigo_fonte/agrishield/frontend/src/App.jsx",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/risk_engine.py",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/servico_insights_ia.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/servico_insights_ia.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/tree/a88d79239f43a9f7acad8a089f18ae2b3066ec0d",
+            "arquivo_preservado": "codigo_fonte/agrishield",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/tree/23744adc5487a1314ab9cc36d4915affb6a54db2",
+            "arquivo_preservado": "evidencias/sprint3/sprint3",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/iot_simulator.py#L14",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/iot_simulator.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/README.md#L138",
+            "arquivo_preservado": "codigo_fonte/agrishield/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L55",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/main.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/main.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/storage.py#L16",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/storage.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/persistencia/clima.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/persistencia/clima.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/supabase/schema.sql",
+            "arquivo_preservado": "codigo_fonte/agrishield/supabase/schema.sql",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L21",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/maquinarios.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/maquinarios.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/exposicao/score_exposicao.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/exposicao/score_exposicao.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/risk_engine.py#L35",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/etl/etapa3_engenharia_variaveis.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/etl/etapa3_engenharia_variaveis.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/exposicao/politica.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/exposicao/politica.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/risk_engine.py#L18",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/README.md#L181",
+            "arquivo_preservado": "codigo_fonte/agrishield/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/exposicao/score_exposicao.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/exposicao/score_exposicao.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L25",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/maquinarios.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/maquinarios.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L55",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/autenticacao.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/autenticacao.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/main.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/main.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L87",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/risk_engine.py#L118",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/persistencia/clima.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/persistencia/clima.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/reporting.py",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/reporting.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/relatorio_pdf.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/relatorio_pdf.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/main.py#L46",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/main.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/RELATORIO.md",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/RELATORIO.md",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/frontend/src/App.jsx",
+            "arquivo_preservado": "codigo_fonte/agrishield/frontend/src/App.jsx",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/risk_engine.py",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/servico_insights_ia.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/servico_insights_ia.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/tree/a88d79239f43a9f7acad8a089f18ae2b3066ec0d",
+            "arquivo_preservado": "codigo_fonte/agrishield",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/tree/a88d79239f43a9f7acad8a089f18ae2b3066ec0d",
+            "arquivo_preservado": "codigo_fonte/agrishield",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/tree/23744adc5487a1314ab9cc36d4915affb6a54db2",
+            "arquivo_preservado": "evidencias/sprint3/sprint3",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/tree/23744adc5487a1314ab9cc36d4915affb6a54db2",
+            "arquivo_preservado": "evidencias/sprint3/sprint3",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/tree/a88d79239f43a9f7acad8a089f18ae2b3066ec0d",
+            "arquivo_preservado": "codigo_fonte/agrishield",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/iot_simulator.py#L14",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/iot_simulator.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/README.md#L138",
+            "arquivo_preservado": "codigo_fonte/agrishield/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L55",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/main.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/main.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/storage.py#L16",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/storage.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/persistencia/clima.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/persistencia/clima.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/supabase/schema.sql",
+            "arquivo_preservado": "codigo_fonte/agrishield/supabase/schema.sql",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L21",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/maquinarios.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/maquinarios.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/exposicao/score_exposicao.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/exposicao/score_exposicao.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/risk_engine.py#L35",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/etl/etapa3_engenharia_variaveis.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/etl/etapa3_engenharia_variaveis.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/exposicao/politica.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/exposicao/politica.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/risk_engine.py#L18",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/README.md#L181",
+            "arquivo_preservado": "codigo_fonte/agrishield/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/exposicao/score_exposicao.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/exposicao/score_exposicao.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L25",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/maquinarios.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/maquinarios.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L55",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/autenticacao.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/autenticacao.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/main.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/main.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py#L87",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/risk_engine.py#L118",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/persistencia/clima.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/persistencia/clima.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/reporting.py",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/reporting.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/relatorio_pdf.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/relatorio_pdf.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/main.py#L46",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/main.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/RELATORIO.md",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/RELATORIO.md",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/frontend/src/App.jsx",
+            "arquivo_preservado": "codigo_fonte/agrishield/frontend/src/App.jsx",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/risk_engine.py",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/backend/app/servico_insights_ia.py",
+            "arquivo_preservado": "codigo_fonte/agrishield/backend/app/servico_insights_ia.py",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/tree/23744adc5487a1314ab9cc36d4915affb6a54db2",
+            "arquivo_preservado": "evidencias/sprint3/sprint3",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/tree/a88d79239f43a9f7acad8a089f18ae2b3066ec0d",
+            "arquivo_preservado": "codigo_fonte/agrishield",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/tree/a88d79239f43a9f7acad8a089f18ae2b3066ec0d",
+            "arquivo_preservado": "codigo_fonte/agrishield",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/tree/a88d79239f43a9f7acad8a089f18ae2b3066ec0d",
+            "arquivo_preservado": "codigo_fonte/agrishield",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/risk_engine.py",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/tree/a88d79239f43a9f7acad8a089f18ae2b3066ec0d",
+            "arquivo_preservado": "codigo_fonte/agrishield",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md",
+            "arquivo_preservado": "codigo_fonte/agrishield/docs/screenshots/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md",
+            "arquivo_preservado": "codigo_fonte/agrishield/docs/screenshots/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md",
+            "arquivo_preservado": "codigo_fonte/agrishield/docs/screenshots/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md",
+            "arquivo_preservado": "codigo_fonte/agrishield/docs/screenshots/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md",
+            "arquivo_preservado": "codigo_fonte/agrishield/docs/screenshots/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md",
+            "arquivo_preservado": "codigo_fonte/agrishield/docs/screenshots/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md",
+            "arquivo_preservado": "codigo_fonte/agrishield/docs/screenshots/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md",
+            "arquivo_preservado": "codigo_fonte/agrishield/docs/screenshots/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md",
+            "arquivo_preservado": "codigo_fonte/agrishield/docs/screenshots/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md",
+            "arquivo_preservado": "codigo_fonte/agrishield/docs/screenshots/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md",
+            "arquivo_preservado": "codigo_fonte/agrishield/docs/screenshots/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md",
+            "arquivo_preservado": "codigo_fonte/agrishield/docs/screenshots/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md",
+            "arquivo_preservado": "codigo_fonte/agrishield/docs/screenshots/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/agrishield/blob/a88d79239f43a9f7acad8a089f18ae2b3066ec0d/docs/screenshots/README.md",
+            "arquivo_preservado": "codigo_fonte/agrishield/docs/screenshots/README.md",
+            "sha": "a88d79239f43a9f7acad8a089f18ae2b3066ec0d"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/tree/23744adc5487a1314ab9cc36d4915affb6a54db2",
+            "arquivo_preservado": "evidencias/sprint3/sprint3",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/README.md",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/README.md",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/RELATORIO.md",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/RELATORIO.md",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/RELATORIO_SPRINT3.docx",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/RELATORIO_SPRINT3.docx",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/VALIDACAO.md",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/VALIDACAO.md",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/iot_simulator.py",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/iot_simulator.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/server_iot.py",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/server_iot.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/storage.py",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/storage.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/risk_engine.py",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/reporting.py",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/reporting.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/main.py",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/main.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/data/dados_iot.jsonl",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/data/dados_iot.jsonl",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/resultados/resultado_risco.json",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/resultados/resultado_risco.json",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/resultados/resultado_risco.csv",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/resultados/resultado_risco.csv",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/resultados/resumo.txt",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/resultados/resumo.txt",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/tests/test_risk_engine.py",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/tests/test_risk_engine.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          },
+          {
+            "url": "https://github.com/ThatsTom/sprint3-cyber/blob/23744adc5487a1314ab9cc36d4915affb6a54db2/tests/test_server_validation.py",
+            "arquivo_preservado": "evidencias/sprint3/sprint3/tests/test_server_validation.py",
+            "sha": "23744adc5487a1314ab9cc36d4915affb6a54db2"
+          }
+        ]
+      }
+    },
+    {
+      "verificacao": "documentos:redacao_documentos",
+      "status": "ok",
+      "detalhe": {
+        "arquivos_conferidos": 15,
+        "resultado": "Consistência de redação e estrutura",
+        "escopo": "documentação autoral e índices; originais históricos e enunciado preservados"
+      }
+    },
+    {
+      "verificacao": "metricas:snapshot_supabase",
+      "status": "ok",
+      "detalhe": {
+        "tabelas": 12,
+        "contagens": {
+          "agrishield_fazendas": 17,
+          "agrishield_maquinarios": 10,
+          "agrishield_clima_observacoes": 504,
+          "agrishield_dashboard": 14,
+          "agrishield_jobs_climaticos": 4,
+          "agrishield_insights_ia": 12,
+          "agrishield_login": 7,
+          "agrishield_inmet": 0,
+          "agrishield_mapbiomas": 0
+        },
+        "dashboard_classes": {
+          "ATENÇÃO": 7,
+          "IDEAIS": 1,
+          "RESTRIÇÃO": 6
+        },
+        "denominadores_distintos": "observações diárias, resumos/fazenda, cadastro, últimos jobs, perfis",
+        "snapshot": "25/11/2026; sem nova consulta remota"
+      }
+    },
+    {
+      "verificacao": "metricas:csvs_locais_e_log_vazio",
+      "status": "ok",
+      "detalhe": {
+        "linhas": {
+          "fazendas.csv": 16,
+          "fazendas_geoespaciais.csv": 18,
+          "parametros_score.csv": 22,
+          "maquinarios_exemplo_importacao.csv": 10
+        },
+        "geoespacial_status": {
+          "sucesso": 16,
+          "erro": 2
+        },
+        "stderr_vazio_preservado": true,
+        "limite": "não somar bases locais/remotas"
+      }
+    },
+    {
+      "verificacao": "documentos:revisao_visual",
+      "status": "ok",
+      "detalhe": {
+        "arquivo": "evidencias/REVISAO_VISUAL.json",
+        "sha256_registro": "1909495216a6f773accf17ce93a61a9f99429771b326fc771985fdbab6fefaa4",
+        "hashes_finais_presentes": {
+          "DOCUMENTO_FINAL.md": "0ca2ec0ab4bc94cf4a5f51abd518621415fc94c8e7eee59078d95c98629218c2",
+          "DOCUMENTO_FINAL.docx": "afeee77960b0c5e8c84a7687171377b431fb83f90d94c9e64e30e0f9624687b4",
+          "DOCUMENTO_FINAL.pdf": "c4c46006579eda43d29513130b29a9d7b72883dcf0f982a86051e9b105ff0203",
+          "DOCUMENTO_FINAL.html": "f91b027be8e7b1ff3f9bb93a1c83e9b9cae48d3dcc0b7e1a6cc977ca0787f10f"
+        },
+        "registro": {
+          "schema_version": 1,
+          "data_revisao": "2026-11-26",
+          "fuso": "America/Sao_Paulo",
+          "natureza": "Verificacao de layout e integridade dos documentos. Nao representa teste funcional da aplicacao ou registro historico de apresentacao.",
+          "status": "aprovado",
+          "arquivos_revisados": {
+            "DOCUMENTO_FINAL.md": {
+              "sha256": "0ca2ec0ab4bc94cf4a5f51abd518621415fc94c8e7eee59078d95c98629218c2",
+              "tamanho_bytes": 45216
+            },
+            "DOCUMENTO_FINAL.docx": {
+              "sha256": "afeee77960b0c5e8c84a7687171377b431fb83f90d94c9e64e30e0f9624687b4",
+              "tamanho_bytes": 576070
+            },
+            "DOCUMENTO_FINAL.pdf": {
+              "sha256": "c4c46006579eda43d29513130b29a9d7b72883dcf0f982a86051e9b105ff0203",
+              "tamanho_bytes": 743579
+            },
+            "DOCUMENTO_FINAL.html": {
+              "sha256": "f91b027be8e7b1ff3f9bb93a1c83e9b9cae48d3dcc0b7e1a6cc977ca0787f10f",
+              "tamanho_bytes": 838085
+            },
+            "ferramentas/gerar_documentos.py": {
+              "sha256": "884190583f073ab46c336686349834373c54774250c3b2be7c8dadf50bfbecb4",
+              "tamanho_bytes": 28486
+            },
+            "ferramentas/requirements-documentos.txt": {
+              "sha256": "52b1a395e70ece736ea6809a94d13ab441aa22bb7d5f794d7f58f873e44d0427",
+              "tamanho_bytes": 112
+            },
+            "evidencias/diagramas/arquitetura.png": {
+              "sha256": "40f882f7b5a8aa1c1b697d76b4992962e19bc0f65c68b428e7c9faa27bdc0d4d",
+              "tamanho_bytes": 69292
+            }
+          },
+          "formatos": {
+            "pdf": {
+              "paginas": 18,
+              "pngs_gerados": 18,
+              "paginas_inspecionadas_visualmente": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18
+              ],
+              "legendas": {
+                "1": {
+                  "pagina": 3,
+                  "imagem_na_mesma_pagina": true
+                },
+                "2": {
+                  "pagina": 5,
+                  "imagem_na_mesma_pagina": true
+                },
+                "3": {
+                  "pagina": 9,
+                  "imagem_na_mesma_pagina": true
+                },
+                "4": {
+                  "pagina": 10,
+                  "imagem_na_mesma_pagina": true
+                },
+                "5": {
+                  "pagina": 11,
+                  "imagem_na_mesma_pagina": true
+                },
+                "6": {
+                  "pagina": 16,
+                  "imagem_na_mesma_pagina": true
+                }
+              },
+              "caracteres_fora_pagina": 0,
+              "resultado": "sem cortes, sobreposicoes ou legendas separadas identificados"
+            },
+            "word_render": {
+              "paginas": 18,
+              "pngs_gerados": 18,
+              "paginas_inspecionadas_visualmente": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18
+              ],
+              "legendas": {
+                "1": {
+                  "pagina": 3,
+                  "imagem_na_mesma_pagina": true
+                },
+                "2": {
+                  "pagina": 5,
+                  "imagem_na_mesma_pagina": true
+                },
+                "3": {
+                  "pagina": 9,
+                  "imagem_na_mesma_pagina": true
+                },
+                "4": {
+                  "pagina": 10,
+                  "imagem_na_mesma_pagina": true
+                },
+                "5": {
+                  "pagina": 10,
+                  "imagem_na_mesma_pagina": true
+                },
+                "6": {
+                  "pagina": 15,
+                  "imagem_na_mesma_pagina": true
+                }
+              },
+              "caracteres_fora_pagina": 0,
+              "resultado": "sem cortes, sobreposicoes ou legendas separadas identificados"
+            }
+          },
+          "ferramentas": {
+            "python": "3.12.14",
+            "Pillow": "13.0.0",
+            "ReportLab": "4.4.9",
+            "pdfplumber": "0.11.9",
+            "Poppler": "26.07.0",
+            "LibreOffice": "26.8.3.1",
+            "renderizador_docx": "render_docx.py com caminho explicito para uma copia local independente do LibreOffice"
+          },
+          "procedencia_renderer_word": {
+            "fonte_oficial": "https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64.msi",
+            "sha256_msi": "0e6918c273eabbdbbd800ee0dacbbf130a14c13c2e4cec861b06dd59e015bf94",
+            "verificacao": "SHA-256 do download coincide com Digest SHA-256 retornado pelo servidor oficial; extracao administrativa em pasta QA sem instalacao desktop",
+            "incluido_no_pacote": false
+          },
+          "controles_de_layout": [
+            "PDF: imagem e legenda agrupadas por KeepTogether; titulo 4.2 acompanha a primeira imagem.",
+            "Word: seis paragrafos de imagem com keepNext/keepLines; legendas com keepLines.",
+            "HTML: seis conjuntos figure/figcaption com prevencao de quebra na impressao.",
+            "Tabelas com larguras por funcao, cabecalhos repetidos, bordas e linhas sem altura fixa.",
+            "Capa com quebras de linha, cinco integrantes e respectivos RMs; identificacao AgriShield Sprint 4 e data 26/11/2026.",
+            "Capturas, diagrama de relacionamentos e grafico de distribuicao preservados.",
+            "Diagrama de arquitetura com subtitulo Interface, processamento e persistencia; componentes e fluxos mantidos."
+          ],
+          "verificacoes_estruturais": {
+            "docx_zip_integro": true,
+            "docx_xml_valido": true,
+            "docx_estilo_title_presente": true,
+            "docx_imagens_com_keepNext": 6,
+            "html_figures_com_legenda": 6
+          },
+          "limites": [
+            "O DOCX foi renderizado por LibreOffice; outros motores podem repaginar.",
+            "PNGs e PDF intermediario de renderizacao do Word nao integram o pacote.",
+            "Laudo vinculado aos hashes registrados; regeneracoes ou edicoes requerem nova verificacao de layout."
+          ],
+          "pendencias_visuais": []
+        }
+      }
+    }
+  ],
+  "inventario_arquivos": [
+    {
+      "arquivo": "anexos/ENUNCIADO_SPRINT4.md",
+      "bytes": 4728,
+      "sha256": "83c17bbe1619b2a7f791bc8d51efd3833c002b8203090f4cfc33f64758e5e269"
+    },
+    {
+      "arquivo": "anexos/EVOLUCAO_E_EVIDENCIAS.md",
+      "bytes": 20900,
+      "sha256": "81e11c46a37e171d9fe186dded413094f93c6e0f07b758f754732b9e171928ac"
+    },
+    {
+      "arquivo": "anexos/HISTORICO_APRESENTACAO.md",
+      "bytes": 4851,
+      "sha256": "ca8435de52349e8be41800c3e4ab741c5aabe52761028c139d0275a994e9b2c7"
+    },
+    {
+      "arquivo": "anexos/MAPEAMENTO_SUPABASE.md",
+      "bytes": 17935,
+      "sha256": "5b5313c9375fe6629eede8f0f181dee6c8283bf30b463566b0d18fe89c6b5621"
+    },
+    {
+      "arquivo": "anexos/SEGURANCA_E_RASTREABILIDADE.md",
+      "bytes": 20054,
+      "sha256": "1ed81256b81206d12d906a86f5e72aec7293fcdd83bcda599ebf8f72440ea497"
+    },
+    {
+      "arquivo": "CHECKLIST_ENTREGA.md",
+      "bytes": 2734,
+      "sha256": "8d6c468d9379dd1defdd23b6d17feeb4a8da0c5294e2fc2ed7d70618f1f2e919"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/.env.example",
+      "bytes": 1822,
+      "sha256": "228f37c16a5792abc329795dfa9f71abd07e87f708cec14ba40a4b1d88a0a663"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/.gitignore",
+      "bytes": 616,
+      "sha256": "b24a79e929fbaeef1021a3a6e5e2bbe3816869ed42eecae39fca78d5367b5fe7"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/.python-version",
+      "bytes": 6,
+      "sha256": "a7b9da5e355ce2ea4508cc53756849f44c960d87a38e5a76d0c734d7512c5371"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/.vercelignore",
+      "bytes": 254,
+      "sha256": "8192220c8218535d18322173616c4b9c4cc102175322608d501be6e32395ca63"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/00_instalar_pre_requisitos.bat",
+      "bytes": 2815,
+      "sha256": "0d57409ae3238bf465720470bda94dd72be3e5d2c90b10cecec5516d5188f892"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/01_instalar_dependencias.bat",
+      "bytes": 4677,
+      "sha256": "102b0d9fabdcb13ca3505b15dd599ce70602bf20a359e93b4ab7302604a4ed17"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/02_iniciar_projeto.bat",
+      "bytes": 1201,
+      "sha256": "8cd98d43f7751f774929945c854950f0e4a5a53e1320020e8536194ef08f62dc"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/03_executar_etl_completo.bat",
+      "bytes": 989,
+      "sha256": "d9d179b8d277fb2c1d89b4052fe8634d36a452a97e28bbe05085a5c5779d69b6"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/04_verificar_instalacao.bat",
+      "bytes": 1927,
+      "sha256": "be67acc91ff1af740eae2397b9716a86ea281154d4d27091566d59c6ec1725a9"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/05_reinstalar_backend.bat",
+      "bytes": 591,
+      "sha256": "78262765847d63799ec4665649e1155a0699eeff1d1bce3b7f1ef7092e348249"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/06_reinstalar_frontend.bat",
+      "bytes": 1229,
+      "sha256": "9f7247fa2d6c3aa47c002a97589a05412703ae229b5a1fbc6e56018b52c4b702"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/07_abrir_github.bat",
+      "bytes": 46,
+      "sha256": "11244988605152b3f527cea9579de75823c3dac8b5da726e5893ea8038ec61fa"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/08_testar_nasa_power.bat",
+      "bytes": 1134,
+      "sha256": "99b14ecf2cf4efc4c917f88b0fffa8346dad6ef10c49808d3d76d004ce1e1bd2"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/api/index.py",
+      "bytes": 99,
+      "sha256": "cc6fc99eb22e2f0612beacae215a34ed79561381495dc9206b7e56dbd35cff32"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/app/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/app/autenticacao.py",
+      "bytes": 2898,
+      "sha256": "90737e471062754069c97371b59ead0204f9c7a7a163330a38029d51faeff77d"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/app/fabrica_servico_avaliacao_exposicao.py",
+      "bytes": 1329,
+      "sha256": "20ee47336b04bb679188262ec2ca2cab1e907e6d625bf073b8fede82dada3558"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/app/main.py",
+      "bytes": 66564,
+      "sha256": "857625ab30c40098b351d77bc6c16a34c61867085ef2072cc7e3e43c51133a8a"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/app/maquinarios.py",
+      "bytes": 15876,
+      "sha256": "6de2da3992388c5498750adeeb1430efd644b722ac20d6a6608470343cac52ed"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/app/provedor_contexto_territorial_persistido.py",
+      "bytes": 14494,
+      "sha256": "eb83bd53df86977c582fa2163eff9195f54e8d03354b71d372052fbfe22bba99"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/app/provedor_pesos_perigos_persistido.py",
+      "bytes": 755,
+      "sha256": "4424ca518c0a4b3d56d48112bd32cdcc675890c4e70b0c2b754c512a05b9bbe4"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/app/relatorio_pdf.py",
+      "bytes": 8203,
+      "sha256": "73bd7dd232c77633459274c91213e310e1808573860c46d0526e1add6bd498a5"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/app/servico_avaliacao_exposicao.py",
+      "bytes": 20923,
+      "sha256": "a466c5b3a9acde1dcdb272384023f0860d93bbd79e32d48d752432d37ccac53b"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/app/servico_explicacao_hidrica_ia.py",
+      "bytes": 11893,
+      "sha256": "e00356bb368f80827686d3ebc45051d36800285aac6583a5b45cc65f79ba5aec"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/app/servico_explicacao_perigo_ia.py",
+      "bytes": 18376,
+      "sha256": "313016be4198399889e3d44a67805ca503a615c6abd77402f43f1c37cb20beeb"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/app/servico_hidrico_v2_experimental.py",
+      "bytes": 11344,
+      "sha256": "7146713513cb51678ff6c71cc17c8a5c12dfbe0257864b353033f4796b4e0081"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/app/servico_insights_ia.py",
+      "bytes": 9402,
+      "sha256": "7ea35cc2fbe7b1a7eeee476d7dd12adc7c7869d756a66028f04c5017c57c5538"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/app/servico_parametros_score.py",
+      "bytes": 13263,
+      "sha256": "f82aabc18d7e39d2b18d622127f093d0e1c8615b426b4277a6cadd60199971b8"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/app/servicos_externos.py",
+      "bytes": 37386,
+      "sha256": "0e94952a1f9a0387d7adfca671f487c1236bad2edc6a71cce9bf02ec4993ab9c"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/autenticacao_earth_engine.py",
+      "bytes": 4871,
+      "sha256": "66e2c941575dbb492ff6ef33995a504d90dc00e3bc134ce57ff994486989a851"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/data/base_coordenadas_cep.csv",
+      "bytes": 539,
+      "sha256": "18a073496832668219d50f445e11c26f18f8a2883e0710ffd6e7883ee6a2ce28"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/data/fazendas.csv",
+      "bytes": 2377,
+      "sha256": "15c647694ba5a3de8022240bb264f1e4e59b2364cf30e46027ff592fc2998440"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/data/fazendas_geoespaciais.csv",
+      "bytes": 18623,
+      "sha256": "61eb2c817f6995167614d2db184307cc19526a4895f29ffd70045532a8425109"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/data/parametros_score.csv",
+      "bytes": 1920,
+      "sha256": "896fafe58bab4820538e47342b135222f4a7647469fb15f54799ee06ca6929d8"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/etl/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/etl/etapa1_cadastro_fazendas.py",
+      "bytes": 16913,
+      "sha256": "f2fbdbe60345214bc144d34a5384a14151d07fa4be11ee9db2887d60b1f7047b"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/etl/etapa2_coleta_nasa_power.py",
+      "bytes": 5731,
+      "sha256": "7cfe50adce00a00ec38c0f82f2b847d62bb028ead8609c769e5e14877335eaac"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/etl/etapa3_engenharia_variaveis.py",
+      "bytes": 12211,
+      "sha256": "152912a812049e3ee87c4d6871be9f20f99a40087b2a00a4cc25d7bbcdff1898"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/etl/etapa4_dados_geoespaciais.py",
+      "bytes": 19791,
+      "sha256": "1a1f0b36ccb8f7642e3ef3b31c3161b98c33bf76b9efefcd98a3e2e2bc474a14"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/etl/repositorio_fazendas_geoespaciais.py",
+      "bytes": 10380,
+      "sha256": "a0f6e7e480c4e7cc13a4dfb8ccc1f42ce95023d942d7ee5c2ff71463e0037a04"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/etl/repositorio_parametros_score.py",
+      "bytes": 10547,
+      "sha256": "cab183e3a2aadf03031c33ac1a0c0bcad097bce8ee527d35508de95a8632070b"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/__init__.py",
+      "bytes": 14371,
+      "sha256": "a17bdb467bd8ff8d20ac247ae8078f167164a4a0ed7a0d970f194b8db4603b68"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/agregacao_perigos.py",
+      "bytes": 15938,
+      "sha256": "ea63088fcc4882c072003e3499fb185447c1284f3dfc39f2de56d1f4e927077e"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/apresentacao_exposicao.py",
+      "bytes": 36500,
+      "sha256": "6b09eeae98aced5822139ab84090661cb0df92172ca52b901487e1f37c82ff21"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/avaliacao_exposicao.py",
+      "bytes": 12978,
+      "sha256": "75501f21c8ecbf5f90a3c51f88060bb4180422a0109ee7d55ea514b96b3c7f9e"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/clientes/__init__.py",
+      "bytes": 1109,
+      "sha256": "9ef048d9b976fbc9af086188c4f535acd303dc46ddea1dd9c9078b822288c16f"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/clientes/nasa_power_historico.py",
+      "bytes": 13614,
+      "sha256": "75e1a619dfa661bc3f639c26025fcb9c135949a918d80afdcd3ea8e56a8043db"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/clientes/open_meteo_historico.py",
+      "bytes": 16464,
+      "sha256": "b77c279485f2df5f7c0d3def44119fcb256d692e98ef5c98c256f0a65105f934"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/comparacao_score.py",
+      "bytes": 15857,
+      "sha256": "206a0dde552bbf14d95c43791eae6c8fe8527da6226d699624c98ce7b8b9a06a"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/composicao_score.py",
+      "bytes": 4642,
+      "sha256": "f4ca225e0f9b605f743afff7c73526cb5168caaacf3e4b9729a4696fb236a75d"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/exposicao_hidrica.py",
+      "bytes": 15162,
+      "sha256": "7f49f946ea067492c3aa7fb2e40514dd755dff7f7e2171642ea1eb2c1bcaa788"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/features_diarias.py",
+      "bytes": 7250,
+      "sha256": "beed907214374bbe936f0d392b9a2bcf39e78df6e6d841583faa37240ec885e3"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/features_historicas.py",
+      "bytes": 16924,
+      "sha256": "d4360afaa5a1947fd59d53737a44f7cfd5a0fb922f364611f96e88f174709e2b"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/hidrico_v2_experimental.py",
+      "bytes": 15654,
+      "sha256": "867e6f638e9fcf759fcacce7d257a0739dad3881d7019345975f567163ab7919"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/modelos.py",
+      "bytes": 18995,
+      "sha256": "db5c6f6a3ed22686172621939310bb69f4760d63022af1594e06b90ab9c05a9d"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/perigo_instabilidade.py",
+      "bytes": 17147,
+      "sha256": "1a3bd239b1d42d5624a9134505b978931bea80f8c4b70401e233e9a5d9141ac9"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/perigo_propagacao_fogo.py",
+      "bytes": 19989,
+      "sha256": "54e58c1e71484f5125a4561fdd1d12ab0f9fbe60e85eb7f516a4803d1d8253c6"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/perigo_tempestade.py",
+      "bytes": 17901,
+      "sha256": "843cd38deb67e5601e5f2cad8336a2f1fe0e8567b34d4c9e842cbe392515cea3"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/perigo_trafegabilidade.py",
+      "bytes": 12332,
+      "sha256": "511683e374bb8b411c27147e1b08a54c0549d949c87bb742fd15f0ae64a93029"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/perigos_hidricos.py",
+      "bytes": 13097,
+      "sha256": "2ec60635b4b7b67ca8f604ba3fe412034a67f3d45e7ce27b05801931226c343c"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/politica.py",
+      "bytes": 24355,
+      "sha256": "f16e6738a58b05f06720514d19d73016fea390b6cfec35c6b8d864de2f25a2c5"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/score_exposicao.py",
+      "bytes": 16881,
+      "sha256": "89f36e92ad6a18c69bd1db7df45445b67e0831d437dfca7369973677ec96b3ff"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/exposicao/validacao_integrada.py",
+      "bytes": 18253,
+      "sha256": "49130c9ce4590d83720eb6c51d109acb09471a0531b96845767590c1dcc2eb4c"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/iniciar_backend.bat",
+      "bytes": 310,
+      "sha256": "3c54dd8b6eadf0295ba87edb0ddb4960a830bcdb827c1bebce89a13ef3b67ebe"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/inmet/__init__.py",
+      "bytes": 1021,
+      "sha256": "2e780cb2992a863edf54592e57bade816a0725731df8079efd9a81c52402f362"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/inmet/cliente.py",
+      "bytes": 2753,
+      "sha256": "a6f56628412407815b97fa035c3babd30fcc8e0ee528b9103db6d9e440960d40"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/inmet/normalizacao.py",
+      "bytes": 12362,
+      "sha256": "23e56820b84b8a4de4418a97dfcb3fcc64c1e7eb4b9895da10c1812c4b427016"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/inmet/repositorio.py",
+      "bytes": 1568,
+      "sha256": "34f87f1c21e17933327c10d53db9a8dbc86596ca503c2657e21650e8595bfc90"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/inmet/servico.py",
+      "bytes": 5183,
+      "sha256": "2e7e70b7661c73a9a16bdeadfab6e3a0331efc99af0aac92793f1b1bc50f3456"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/mapbiomas/__init__.py",
+      "bytes": 1330,
+      "sha256": "eb042ac593a1687ed4e6c6d569f87a8986a9ba03ceeea2df490624b532dc359f"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/mapbiomas/cliente.py",
+      "bytes": 5893,
+      "sha256": "bb95d908c993f077febf1087c06fc663f9df9442b7cdceb7cd0e6567ecc4f8ef"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/mapbiomas/legenda.py",
+      "bytes": 3736,
+      "sha256": "c731333a1fd6842808c46f83abd7376162f35f81c3bc30c283e72d1a2445392a"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/mapbiomas/repositorio.py",
+      "bytes": 1653,
+      "sha256": "32b19d6ff0a8f8e6eef018c4a4d97f9ee77e88551c6040ddf88e64618169e9e8"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/mapbiomas/servico.py",
+      "bytes": 12356,
+      "sha256": "8da9909305ec1653d5503606cf0bb24167a73af6ee533ab964cb4adcdc30a67a"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/persistencia/__init__.py",
+      "bytes": 312,
+      "sha256": "111a5390c98af7951aa06027458a2f6a85e1d2bcaf1ab8f9fcf588170a1d0cf9"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/persistencia/clima.py",
+      "bytes": 5545,
+      "sha256": "e23b6307144f403ee6276f635ed34d70ab5d686ed1caf5ed1b5fcd1226e8360d"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/persistencia/insights_ia.py",
+      "bytes": 1662,
+      "sha256": "d14a05fc823d5bb144ad586f543cb927dbb715e25be533609b3d38ceb742cd49"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/persistencia/login.py",
+      "bytes": 4800,
+      "sha256": "c9ad32646f4418bed3c84023c3100ee631599b8bb93162ea043a5abf287059ab"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/persistencia/maquinarios.py",
+      "bytes": 3860,
+      "sha256": "df96f8e89108a1d0ba2a264041ebcf979d248a1b26320d77419c868d1b6fa631"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/persistencia/repositorio_json.py",
+      "bytes": 1284,
+      "sha256": "dfcadf86809a16aad542c951e5e4f53c087a39fa0ddf508d7a6885763595bd5b"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/persistencia/supabase_rest.py",
+      "bytes": 6908,
+      "sha256": "1b72315ea6ad6f4a40d2deb9907216e93c063f1511c3a8f3f9f2a7d13cea8506"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/requirements.txt",
+      "bytes": 200,
+      "sha256": "be2f707ef6c65e63c57be4616c87d66c13339916c235240c89748e54bd791d1f"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/risco/__init__.py",
+      "bytes": 1203,
+      "sha256": "ba2af6ded9935e082d2c1f3d7036e6d9cffd4a3c6f7a07d0fc6f0e7bfc0d7339"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/risco/agregador.py",
+      "bytes": 9627,
+      "sha256": "7cba1530b9a4fb8dcf3661950571e3fbe2a04e028e7f8b6126ad4cb3753508d2"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/risco/features.py",
+      "bytes": 19816,
+      "sha256": "8fdbba140497bc70fd17a6c0787a798f93c6c572264db1de644746760b6d3f72"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/risco/modelos.py",
+      "bytes": 10879,
+      "sha256": "55f62c12679eb4741584c5cf05fc9de37ac3eb01341ad6f0d8c4aef2f3afddb4"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/risco/normalizacao.py",
+      "bytes": 22213,
+      "sha256": "420d225113a52cd542b1a7f0bff919e5253753c8f4abe770d776ce260d9f9c69"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/run_api.py",
+      "bytes": 121,
+      "sha256": "258447ca83c47cab288dd0d114b42c45213c7270bdc6fa6f430a9297d2196081"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/scripts/__init__.py",
+      "bytes": 61,
+      "sha256": "829bf8c56199657fe81db66057d942b9de3f596de5aa4d9eb5472d978f1b3514"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/scripts/comparacao_final_hidrico_v2.py",
+      "bytes": 43706,
+      "sha256": "27bce678416236c5e0600c9bb331161c46c85fe01ca19a76b363afe93d33d9fb"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/scripts/diagnostico_calibracao.py",
+      "bytes": 44454,
+      "sha256": "53d574986971b4d07d36b5326d973089192eea084ec33914b8a6d39b3944d626"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/scripts/executar_validacao_multiregional.py",
+      "bytes": 2978,
+      "sha256": "d8a90332b6589d6e33889880320cd5c7b24dc4a7ec024aba99fb3a083a1c183b"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/scripts/prototipo_hidrico_v2.py",
+      "bytes": 10142,
+      "sha256": "0514ea89e49e50bd3604f2a91e95d351ff5ebb7eb0dafee31833ab3dc782c99b"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/scripts/simulacao_hidrico_v2.py",
+      "bytes": 54151,
+      "sha256": "ca4c8f933c11db2ab30666152473b3c9f3b3ee12e34c551d2f5ff6d164e5b9eb"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/scripts/testar_nasa_power.py",
+      "bytes": 2272,
+      "sha256": "39af40bbaabd85665bf872e809f64824a64762f00bd817f30762f924f6e758a3"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/scripts/verificar_contexto_exposicao.py",
+      "bytes": 1382,
+      "sha256": "ddbf6e4f6aa95aa9c3a0f4787804c198dadf26d9fa7675aeee4d7cda87e484b7"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_api_auth.py",
+      "bytes": 3608,
+      "sha256": "8b03bf23b2e179aa583738facfac108b247d9e626ec6e28568c62b95b7695e06"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_api_exposicao_v1.py",
+      "bytes": 20979,
+      "sha256": "16a35267bc7382812220145e8db09e44073c70a30ea5dc075f899a88d1d5c684"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_api_hidrico_v2_experimental.py",
+      "bytes": 5966,
+      "sha256": "1687e6ba4eaed65380b7ff03d93c87ecfe233a1388aa1926b9046ef42b402b47"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_api_insights_ia.py",
+      "bytes": 3682,
+      "sha256": "32e343d70159072b3e0b2276ec41f31b3c44f84d7b4b054bbf7ce87d025e1ec3"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_api_parametros_score.py",
+      "bytes": 9714,
+      "sha256": "81455ef2727907994fe7a9ac1c245f986481652db445cf12339f45accf65f88a"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_arquivamento.py",
+      "bytes": 4831,
+      "sha256": "0247a53b566a508de1e087de428fc49454c2843b5d76a30354750e7535c3bd29"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_autenticacao.py",
+      "bytes": 2925,
+      "sha256": "5329f2d02b272cb904c6327b89291319225f24566cd61a9b26dd6ee9c69cb03d"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_autenticacao_earth_engine.py",
+      "bytes": 10463,
+      "sha256": "d7932cfbd3acb6c8c06a1b2f87015831897a5ef00dd2ba3c64c4e7c45ff247d5"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_diagnostico_calibracao.py",
+      "bytes": 10517,
+      "sha256": "32f38a5b0c4314512b081e63d5160ae80ecb8e7ebf2d2ad41366bbc8819f5d8f"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_equivalencia_parametros_modelo_padrao.py",
+      "bytes": 6922,
+      "sha256": "d880b234f2530c0547b101f22a82f89ab1a9a5d2a9201ecfde524c2f6cbcc157"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_etapa4_dados_geoespaciais.py",
+      "bytes": 9987,
+      "sha256": "d767d8ecb76173fb5360128610443f55017bd229f57c7705ac40484003cc1a7a"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_etapa4_dados_geoespaciais_integracao.py",
+      "bytes": 2961,
+      "sha256": "1874de65173f65ca5056da88cc6157ea598ac6ce79dcea32203c431d3de64df0"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_agregacao_perigos.py",
+      "bytes": 16262,
+      "sha256": "db04856e05fb99c1291030ca0588047bea9fe800881b4b10fb7fbc1a3b04aaef"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_apresentacao_exposicao.py",
+      "bytes": 32108,
+      "sha256": "92600d6b295373ad8d3ed8335bfb48fbc93115d60c7b3fb268184ff2f633906e"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_avaliacao_exposicao.py",
+      "bytes": 16449,
+      "sha256": "46276499514582017e90369d946393c4d1814e228afc4f10a0061f6777399300"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_comparacao_score.py",
+      "bytes": 15792,
+      "sha256": "034deb133496bd85dc03fd7dca6328dcf8d70a6d9d42a6723aea3ea462b90cc1"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_composicao_score.py",
+      "bytes": 7068,
+      "sha256": "f3b13acd7157a72556fe6fd360114a434a6f17f83d51c73ec8b39bf46eea98d6"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_features.py",
+      "bytes": 20255,
+      "sha256": "12fba7e29f43f80acff7b43f6c54f3cb0baa105380105c1406606845c22c7281"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_features_diarias.py",
+      "bytes": 14172,
+      "sha256": "47d254cffd60d075348aa1438936547897e2ace57e14bad59245bb01d9078c0d"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_hidrica_oficial.py",
+      "bytes": 6132,
+      "sha256": "7ada406522392676893c51fddf554033885e321384f26c99fa5618896f47220e"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_modelos.py",
+      "bytes": 18587,
+      "sha256": "6b139d2cf57a79798f75feb39b791ae91a130e0595b6209d770ac13b6a8af6dc"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_nasa.py",
+      "bytes": 25030,
+      "sha256": "0cadb4b7105b61819edfce592b29514fd098be62c036dce445a0cdccb8c591d8"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_open_meteo.py",
+      "bytes": 25603,
+      "sha256": "e9fa749b50d6479978a41539b228397e050c94a98a778a6272a917fdda824bef"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_perigo_instabilidade.py",
+      "bytes": 22776,
+      "sha256": "4bbec383e691d52f62c38e345119349df3499fa8c449305f78648df79f175d32"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_perigo_propagacao_fogo.py",
+      "bytes": 21919,
+      "sha256": "5eb21c4020e1fc6ef4dd27503c24f5a379464512f3e8b101d1bef314d390e141"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_perigo_tempestade.py",
+      "bytes": 19849,
+      "sha256": "fefecddcb9d2c9af9569f00c3c6e051c5aaf82cc53463ce2db6642fc7587b598"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_perigo_trafegabilidade.py",
+      "bytes": 22346,
+      "sha256": "ac2fade4c5576ffa8d150a800ca879e1d2cece7db2f3376c27728bcc40692692"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_perigos_hidricos.py",
+      "bytes": 18153,
+      "sha256": "031f3b77e74df07f852421e06919c5a29df04e9310c122aa590f2e2644fd39bd"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_politica.py",
+      "bytes": 11369,
+      "sha256": "c22f64c36aed4205cea553d9a6e8db8d12d688436f845d71a79d872232c65634"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_score_exposicao.py",
+      "bytes": 17273,
+      "sha256": "8622f839e1e21eda70da0e49ca7e3e697a2de5fd474af505659a0cfdf7c8b47e"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_exposicao_validacao_integrada.py",
+      "bytes": 26465,
+      "sha256": "5d0998f21853531118ee1317a54e8b000f8139da97f71610a09a44db3e9787e6"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_hidrico_v2_experimental.py",
+      "bytes": 9999,
+      "sha256": "a3c0926ddedb1787ccc399aace25f4cfca8434c81c7bc96f68f5dcbfc49fceee"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_inmet.py",
+      "bytes": 12805,
+      "sha256": "a519c8cedf23e0c75f393aa2d79cb292affc24da7c1ed3a52ddf7d523b7a4c16"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_inmet_integracao.py",
+      "bytes": 1450,
+      "sha256": "1c26629653a02dba62b684c3a037e150593feb78652dc3a1716d2300268a2acc"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_integracao_geoespacial_cadastro.py",
+      "bytes": 31262,
+      "sha256": "fdc49b19abf8cc51d29e09fbe12fa52b6fdf479cd2113c972371654a0a219628"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_mapbiomas.py",
+      "bytes": 15847,
+      "sha256": "72331ee738605c8653ceb0c8a7f8e336b3c2bd3d63cbbeb610596b80177e92f2"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_mapbiomas_integracao.py",
+      "bytes": 3158,
+      "sha256": "b32f0d401273b0d5f5557262e02cb3af8d06e76ca88bf64982f38ccc0589757e"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_maquinarios.py",
+      "bytes": 8674,
+      "sha256": "9a8c5d234c70d50c0b5ea8bb71bb513686929a726c1414964e77717683f3bd1a"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_open_meteo.py",
+      "bytes": 15671,
+      "sha256": "0fd1fd6fd53534efdd0601dd27d2be631df97fdb92ff70cc3580f922ab1becad"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_persistencia_insights_ia.py",
+      "bytes": 1537,
+      "sha256": "036fb4c178655c9e203f00ce465d77efc6685c740399f6164586f52a5a8e4a10"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_persistencia_login.py",
+      "bytes": 1792,
+      "sha256": "534d58b8f80af111fa5a4ce000ab72978fe01fdfa5806688b2b6bd6071d670f0"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_persistencia_supabase.py",
+      "bytes": 3433,
+      "sha256": "04f0a4178dd3243cd524c576165a31fbd1b49de52f5074cb61f0d79f10b633d2"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_portfolio_features.py",
+      "bytes": 4907,
+      "sha256": "9c44e37cc8478e6d32844c6bdd8d887326192cc47d5694eabe3e3cc228d55019"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_provedor_contexto_territorial_persistido.py",
+      "bytes": 13824,
+      "sha256": "53ec85f90da24d3033c364fc84c3cf741505d578222d7a1b2af66f7fc8037673"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_provedor_pesos_perigos_persistido.py",
+      "bytes": 3759,
+      "sha256": "18eacc3945d8510563c6f962476ca307526c867c5f155df8886dfefc4ad10565"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_repositorio_parametros_score.py",
+      "bytes": 10921,
+      "sha256": "23089c4ee894d76e3c606960210aa46304b3e704ea4bbd3ffac92b0570386fb5"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_risco_agregador.py",
+      "bytes": 11102,
+      "sha256": "d89c3c6ffd96feb1a2ee839fd1b67d27e12b6b99adb22bdb01efa90abb4dcd58"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_risco_features.py",
+      "bytes": 16110,
+      "sha256": "5867add98bf5777f5bbffffff9df316b982d2210e6dcb6c122abab45a40d76f3"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_risco_modelos.py",
+      "bytes": 4138,
+      "sha256": "4f7119fb237544bd465bd7fb33dd1ae7620302d64848c771d3e1ecb5cac81093"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_risco_normalizacao.py",
+      "bytes": 19073,
+      "sha256": "15ce62ae05dda46e89373634e344e7e8cddf53bbfc474f1ee8e8fe9a176b1d78"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_servico_avaliacao_exposicao.py",
+      "bytes": 22288,
+      "sha256": "dd7e7f4e54b75b9ca15e952d5ea9c4fe948ac9bbb7d7370d7e87d03a391adf5c"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_servico_explicacao_hidrica_ia.py",
+      "bytes": 9743,
+      "sha256": "0010216a4cd593be2f7cebb79511a3877f5c8d9c18c71efaf8c4f50f318faba4"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_servico_explicacao_perigo_ia.py",
+      "bytes": 9337,
+      "sha256": "da7d9ce6f78266e29a18efbfba52cac63ad11d8bfecbcd72d62ce6c60e60595b"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_servico_insights_ia.py",
+      "bytes": 4394,
+      "sha256": "c1f120bd31d03bd3ac60e1c0f083ee7d148a17aaf880960208b6eb9ecdb258ca"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_servico_parametros_score.py",
+      "bytes": 15770,
+      "sha256": "4abe94c079d8a15438fffb2b96005625cb16a7f90bf186480b87f12570f602aa"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_simulacao_hidrico_v2.py",
+      "bytes": 4804,
+      "sha256": "dfc5f7e96ad84805c9448c990bfea434e3277d7c6039f3d874765e85287bc6cc"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_trafegabilidade_nao_regride_outros_perigos.py",
+      "bytes": 6055,
+      "sha256": "69701d91a4bc2c0cff7bee5ceca16a22412d0064a1814d95ba75b99e1ae07b9a"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_validacao_multiregional.py",
+      "bytes": 29046,
+      "sha256": "9896eeec42bb8468df8c890159988625ba3edc1ba6710032602d7216df810171"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/tests/test_viacep.py",
+      "bytes": 22952,
+      "sha256": "1fe1ad99e4f2cc03911ffb88c778e46693e767d1b24c65a886eb0ab44bba90c3"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/validacao/__init__.py",
+      "bytes": 522,
+      "sha256": "09c7d037998f67af13e66b052ae22065d8dff1ff9d1d64f3b16381e32178203d"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/validacao/cenarios_multiregionais.json",
+      "bytes": 3136,
+      "sha256": "6c61d38670fb04e61573860382edc4fa5935af38b23032b75b671b334a77bfdd"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/validacao/executor.py",
+      "bytes": 29666,
+      "sha256": "4d0ab78ac7780540abdfb580430f1e035abbb90c48faa87f5aec39c2a7662c19"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/validacao/modelos.py",
+      "bytes": 2940,
+      "sha256": "99fbdb902ba859a51f9b436c948b1b72411850326e206d58b705dcac3f9d16f8"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/backend/validacao/relatorio.py",
+      "bytes": 11621,
+      "sha256": "40e1a1f44440ec22c5e7650e5c681773127ca50dc7501e3052f606972ae9e191"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/docs_cadastro.png",
+      "bytes": 105748,
+      "sha256": "a1beb0ad5318445959e7e6c0c780ac2f5234c8988fbc333489093bc81fc274d6"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/docs_clientes.png",
+      "bytes": 105611,
+      "sha256": "a3f99905aa8bf5cbf0333e8ccaa9aba95f74b36e618edb9a0fee4cd015fae437"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/docs_dashboard.png",
+      "bytes": 140064,
+      "sha256": "7d1a9fd7bb492996d70ae81164298bab1739dfe3f32e17a316757d048bf17e38"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/EARTH_ENGINE_VERCEL.md",
+      "bytes": 6619,
+      "sha256": "267c02c45fad474caf9aad200b9e6aad92197e09f955f64a7c4a73c072b85776"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/NASA_POWER.md",
+      "bytes": 1236,
+      "sha256": "1192a8129affe575357745cd511f00c5fe40b189a155f76bb809e417faa95b38"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/PORTFOLIO_AVANCADO.md",
+      "bytes": 1862,
+      "sha256": "56c02bcee3fc2777d2c78b1dcc1ff7989b6a8263c6028ad79cd0b9bd0c0301b2"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/screenshots/01-visao-geral.png",
+      "bytes": 140064,
+      "sha256": "7d1a9fd7bb492996d70ae81164298bab1739dfe3f32e17a316757d048bf17e38"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/screenshots/02-clientes-apolices.png",
+      "bytes": 105611,
+      "sha256": "a3f99905aa8bf5cbf0333e8ccaa9aba95f74b36e618edb9a0fee4cd015fae437"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/screenshots/03-maquinarios.png",
+      "bytes": 87631,
+      "sha256": "3e31694519c011ef87e290b51267f4b0294806f85fac31e644a7f9f96cef6704"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/screenshots/04-cadastro-fazenda.png",
+      "bytes": 105748,
+      "sha256": "a1beb0ad5318445959e7e6c0c780ac2f5234c8988fbc333489093bc81fc274d6"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/screenshots/05-riscos-score.png",
+      "bytes": 123790,
+      "sha256": "6cfe78216190d71a3ac5ce31fb2f492b4bb3c7c2d855de5e0626f9d3067ed12b"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/screenshots/06-insights.png",
+      "bytes": 217392,
+      "sha256": "88bf6c2d7a389239ea34f86dca7ff841cdd1d26f1747f94ba35fb296f96319f3"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/screenshots/07-insights-briefing.png",
+      "bytes": 225649,
+      "sha256": "04dec7c12bcb8cbf4ba48b7c0646d0996e5cb5bd4649db13814cf7da7bb5ff2c"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/screenshots/08-insights-mobile.png",
+      "bytes": 70044,
+      "sha256": "6cffbf1f125154ae55e2b374af7f1b9517e02261af308748ac4b1b9ce41679de"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/screenshots/09-operacoes-territorio.png",
+      "bytes": 595384,
+      "sha256": "3c4762c9d29d01ea05e62ea8b77cf74a2e10d304d003d9a79c25e3d3317d48d6"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/screenshots/10-exposicao-maquinario.png",
+      "bytes": 152817,
+      "sha256": "9abafbfae5a939f9dc9e62882242577f01029c856f1989a08b0445640cd26b5f"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/screenshots/11-login.png",
+      "bytes": 636085,
+      "sha256": "25553a182a109cf68a0118903e8ddbaab8be85206992b6c02e486b3c323ca4ad"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/screenshots/capture-entry.jsx",
+      "bytes": 7882,
+      "sha256": "5fc1a61c40286b67f5165aaadbdd78d2544819c098fb27c8e1880add2750ffa1"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/screenshots/capture.cjs",
+      "bytes": 8253,
+      "sha256": "2ea1e43ea58e858192c6a9ba98d721e3a0429d16d3fc68d497c8499e321f641c"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/docs/screenshots/README.md",
+      "bytes": 4559,
+      "sha256": "12d0f065ce3ae589b61b033ddae5009b6faf5a1ad207e7f5f5d941ddb0428f18"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/.env.example",
+      "bytes": 590,
+      "sha256": "7ded28cbc6da77c37a2c6f35ebfa5447e97ce80e770c6d180564da2faca3afdc"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/.env.production.example",
+      "bytes": 224,
+      "sha256": "97583543ba4e3a4e6df94f364a2cec577b38117fee2980e0dfc1d3d394888a2c"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/.gitignore",
+      "bytes": 57,
+      "sha256": "08cb46e6beba7e2f2a30b8dfd2fa9ebe3b95f6ce61bc3d16b6c0395d3341c4fa"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/.npmrc",
+      "bytes": 25,
+      "sha256": "4b86f5f917232873bbf42e48812de3a2869a739df361ffa4a3b117a9f4ff65aa"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/.vercelignore",
+      "bytes": 106,
+      "sha256": "60837902618d9fd0d87656bebaadb9917458c7810a003e65c2841a6dc3fae939"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/index.html",
+      "bytes": 699,
+      "sha256": "815e6ad778f8f3691597dacba7d962bc72f29cd13aba04fc2d46883a754b5844"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/iniciar_frontend.bat",
+      "bytes": 242,
+      "sha256": "a73d243cb92b99c6a09163e1c80fae64d3a88933e6d73862f315ca71ce386a16"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/package-lock.json",
+      "bytes": 116430,
+      "sha256": "9a151c52ce3a5070da2899ed0c813add3cc6429444a41f09e44bc522110e4ff5"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/package.json",
+      "bytes": 711,
+      "sha256": "4e0bcc5a10045522a394fd347c84f1a79e0dcf62b992dc3d14a52549d5e65d46"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/api/core.js",
+      "bytes": 1921,
+      "sha256": "59bd72e960a55defb83b24e4993dc07ed1154a4c5d7084774041e5dc69fba03f"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/api/core.test.js",
+      "bytes": 1594,
+      "sha256": "75f4c220d06c4dff87d2012dc669f081cf3068e2b4e5c1cab64c1089dc23e3dd"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/api/exposicao.test.js",
+      "bytes": 2606,
+      "sha256": "427552e667d0903f370b780f94d226b7db79effa839fc4fed1167bf97012bc61"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/api/exposicao.ts",
+      "bytes": 2291,
+      "sha256": "464dcb32a5fb7c3b88597a79ba75af390a7a2d482a2c8020cf00d59eda7e21a4"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/api/maquinarios.js",
+      "bytes": 1221,
+      "sha256": "1adb3ae62e9fa6d8fcb8f4bb7c242c66af57be794dae49987dcb81a02590923a"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/api/maquinarios.test.js",
+      "bytes": 1902,
+      "sha256": "02f9d14010952a1bc19d2e6b77bb65032f89e0ffe05ba4b0f8354657270a47bd"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/api/parametrosScore.test.js",
+      "bytes": 3657,
+      "sha256": "ab007d2fe7120efebb3b163dd1e6f0cae686a94ea70fc1121fb6eb7721f6db1e"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/api/parametrosScore.ts",
+      "bytes": 1952,
+      "sha256": "516a965bf5fd2c12be9ee51ff755f9b902cda4ac02ae1d3129987c2050263b15"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/App.jsx",
+      "bytes": 10992,
+      "sha256": "86f6eafab3026729d0902c8fdc8d15a156bb031831a74094e23d5164af79724e"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/auth/AccessStatusPage.jsx",
+      "bytes": 1740,
+      "sha256": "f06fe9772c48f1fa09d66150a0efcad95e2054fefb74031f25d7a5146ee09201"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/auth/AuthGate.jsx",
+      "bytes": 1572,
+      "sha256": "72b444491764230f1bffe6e7b0cc53a150e3ba36adf05c1df4a693be427520e1"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/auth/AuthPage.jsx",
+      "bytes": 11550,
+      "sha256": "9f2fb259cba646be4d650a13fb84d4933cb5bd54fe74eefe21353795a533dda6"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/auth/AuthPage.test.jsx",
+      "bytes": 3779,
+      "sha256": "ebac3aaeaa657ba6006f6805db531602e6b5fd5424be9e05365289b0bda38999"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/auth/AuthProvider.jsx",
+      "bytes": 5958,
+      "sha256": "f5110068cb602ce2c8a5c8f4f30038779b94798eec1a4457962b1d11a261bdc6"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/auth/supabase.js",
+      "bytes": 664,
+      "sha256": "96bd472e3e744378425810157df76b05848158e660449d4d2b38e0789d1399a4"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/cadastro/fazenda.js",
+      "bytes": 2659,
+      "sha256": "90c6448cfca78ab70ce68fabed868f0234e38e63cf40aa842305877c94e84a1f"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/cadastro/fazenda.test.js",
+      "bytes": 2296,
+      "sha256": "321d1d980f2231acf21290f393a24525f5e55e3a606f39009cb8ad0b427c685c"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/cadastro/statusGeoespacial.js",
+      "bytes": 923,
+      "sha256": "6f74712aaa12b4c0e0b163e10e1971346e9fa6f08cca13e713651a3e53f306b6"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/cadastro/statusGeoespacial.test.js",
+      "bytes": 829,
+      "sha256": "596ff17baee77dd5d383a1864fc4baee92edccdad6f9d4b5d47261afc813360b"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/ConceptHelp.jsx",
+      "bytes": 3456,
+      "sha256": "fa390a03e281fd41c4bbeb4494c932988cb7258edd2b673d7a449b888831d473"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/ConceptHelp.test.jsx",
+      "bytes": 2852,
+      "sha256": "0ae402a934e3f62bfbd79678a86fc4d0322a6ed17b37128250f05baef754bc45"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/DetalhePerigo.jsx",
+      "bytes": 15994,
+      "sha256": "c4810646591e47916ec3c260d2da3f9d9d587c93adca1a4c09f7d81a88c548ad"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/DetalhePerigo.test.jsx",
+      "bytes": 9779,
+      "sha256": "cde12eeda2c743279b386cc09ed09beb87c062499932c8ae6673ffa8617e972a"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/ExplicacaoCalculoIA.jsx",
+      "bytes": 3276,
+      "sha256": "8043cfdcb3fc4499e3c8c55f90ed29a7cb3b75462d5c7aa73922b1bdbf58bec3"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/ExplicacaoCalculoIA.test.jsx",
+      "bytes": 4298,
+      "sha256": "19a9f62df3bdcff093fbfafab58b3b5df1589f39b977072387506197deae55d6"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/ExplicacaoHidricaIA.jsx",
+      "bytes": 7988,
+      "sha256": "402711fd0bf85ecd506a0f7877eceb4bc740ea22c8eade85a623e18ba2e407f5"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/ExplicacaoHidricaIA.test.jsx",
+      "bytes": 8466,
+      "sha256": "d0601d966d3496435a8c07ba39c6a193b420435682401e136a7d6251c18a5533"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/ExplicacaoPerigoIA.jsx",
+      "bytes": 3610,
+      "sha256": "909334361f10a530b29a882571b286f6f0b0e534e66bcfc6f483358bfd33ebd2"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/ExplicacaoPerigoIA.test.jsx",
+      "bytes": 4508,
+      "sha256": "d961a6654844769f671240161995cea2c34f9603636ee6f99cbda5aa082db075"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/ExposicaoMaquinario.jsx",
+      "bytes": 38850,
+      "sha256": "48203d2a525e1e2479cbac3f124c07ffa9c2992445049f105df14afe7a1919db"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/ExposicaoMaquinario.test.jsx",
+      "bytes": 19627,
+      "sha256": "9f240646ede4518ab03b154fd4d49177b353f72d0c5d1c92c91a5714746f3b99"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/FazendaSearch.jsx",
+      "bytes": 7313,
+      "sha256": "a578073aeb12462b1b8aad80f0a5875e5986f516232d97fa035ce571b2145adc"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/FazendaSearch.test.jsx",
+      "bytes": 3556,
+      "sha256": "77dd78ab57585e9261eaf5ed205d0213db734949335b588659c87c394421795b"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/GeoAnalysisMap.jsx",
+      "bytes": 5972,
+      "sha256": "22671df5eb143fd19a4c688d1c5626c07c7c0e89b8036df04c521a0004d16f98"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/GeoAnalysisMap.test.jsx",
+      "bytes": 1555,
+      "sha256": "52431a8eec2064d4b5875a5e0cb39ee172105d30462a83f45b833746bfb26fd9"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/LocationPickerMap.jsx",
+      "bytes": 6347,
+      "sha256": "00f2ea9904ec6daebf99f7504598b81ab3e8ec06c06a5965c6939e17aba6530d"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/LocationPickerMap.test.jsx",
+      "bytes": 7169,
+      "sha256": "cf2a7856db42e702417d125b945b9f730fe68fa4bde6b482b27e4d71abba4a75"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/RiscosScore.jsx",
+      "bytes": 17686,
+      "sha256": "bdb01388f9b1754e57b96442411451da298dfbc1153317ccbdc719d51d7ace38"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/components/RiscosScore.test.jsx",
+      "bytes": 20712,
+      "sha256": "63e3f660dd07122e6c3f8ca0c6636b22ec1b90da05e5912ff722383c1748da86"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/content/conceitos.js",
+      "bytes": 16966,
+      "sha256": "9955722d63266b634f5e4710f0fd652b7ebdda601c9eeccd1875c967fe0dac92"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/content/parametrosScore.js",
+      "bytes": 5634,
+      "sha256": "157a62f3c964f5ad87638ccbd7baaabca78e21f5347594a368a277ac7ab4252f"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/demoData.js",
+      "bytes": 2838,
+      "sha256": "625788ad13e10980e342845fca33dbc6a0416c899363356071834d2a641832c7"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/layout/Icon.jsx",
+      "bytes": 2899,
+      "sha256": "629f481535b388ca004aa98cdfab3f7911e32788bcbefa9788af89796d061412"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/layout/PageHeader.jsx",
+      "bytes": 360,
+      "sha256": "62f5aba8ade25186b130c4d98cdcc6d3bfb4d653a248cb84793b7a6038c664a3"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/layout/Sidebar.jsx",
+      "bytes": 7939,
+      "sha256": "085332af31915719a79f0592fcdb84b5d3e1b132bde60dc69eadae247cb961fd"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/layout/Sidebar.test.jsx",
+      "bytes": 2052,
+      "sha256": "30f0d2198d3fd57fa466b556e8a0f483553ead4c3b286305e34c970618d7e97b"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/main.jsx",
+      "bytes": 375,
+      "sha256": "8862a91b8ad272a7baad23eafd72cc97fd9fdbbda4de7f9c1465097e8d3dbc90"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/pages/AlertasPage.jsx",
+      "bytes": 5640,
+      "sha256": "1f7fb09776dbb490cd4e3577e8080d229e7fb44335cf9cbbe5f7630333196ddb"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/pages/CadastroPage.jsx",
+      "bytes": 42239,
+      "sha256": "8088f39f71dc518aaf6e5519da34c99c13642951fea9c2f2045e9fbebb0b2227"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/pages/CadastroPage.test.jsx",
+      "bytes": 31305,
+      "sha256": "db923cd7335799b857bd84f6d9bfe98a2ab71409772ca8a74d823735fb8ab2b9"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/pages/ClientesPage.jsx",
+      "bytes": 19876,
+      "sha256": "3c9242dcd13ab320427578115a792479d8d7fe35a19097e1bc1c31a2d22ceccf"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/pages/ConfiguracoesPage.jsx",
+      "bytes": 3556,
+      "sha256": "91ecd81c60c0df79c1a4485e3886f8e59e6cb41dbf09ae9014a44a2b452980a9"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/pages/DadosFontesPage.jsx",
+      "bytes": 20377,
+      "sha256": "35b8e2a504b8ba22c7bd7a1b4850e2ad4399caace729f4df09536c8ec6394245"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/pages/DashboardPage.jsx",
+      "bytes": 16840,
+      "sha256": "6b24f1b716f515fc6599d033d95c986e2be9f4b908ff4b84045b8a4c2baf7dd7"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/pages/DashboardPage.test.jsx",
+      "bytes": 2687,
+      "sha256": "a690fb80c12a2c0c7ff0992b83f9304f6da9e77cdfa2da7a97be1cc7770d7e4c"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/pages/GerenciarAcessosPage.jsx",
+      "bytes": 7555,
+      "sha256": "4a6d59ae44a047dd672d9224c6da6528638f995c94bf5d5af70e40249efba3a5"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/pages/insightsCalculations.js",
+      "bytes": 12096,
+      "sha256": "ad4c3ec245676c5c6218e83642b83ed37b0ed54c4cd28117c5490c40b05a60a9"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/pages/insightsCalculations.test.js",
+      "bytes": 3945,
+      "sha256": "372b35e27ed8ac7d6f022db4814867de0813976b05874c0963dd8af7f515be97"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/pages/InsightsPage.jsx",
+      "bytes": 35549,
+      "sha256": "e329e6fbc507eebd0497d70676c74495f9401d85b32537b1c27aa047435f179d"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/pages/InsightsPage.test.jsx",
+      "bytes": 8802,
+      "sha256": "a43809ec89f93d753800e6aa641d0415bd07038968c756926ae4628fc2c31bf8"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/pages/MaquinariosPage.jsx",
+      "bytes": 21633,
+      "sha256": "4bae0afd4ab4f424742de43383aee8a8176986ead1db17082d0bd7deb541e9d7"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/pages/MaquinariosPage.test.jsx",
+      "bytes": 4054,
+      "sha256": "6f364fb0358c616b43a531c1d3284c554e93922cc8fa534da7e8aed3b2008a44"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/pages/OperacoesPage.jsx",
+      "bytes": 6701,
+      "sha256": "760c3df5b9683b93ecbc794e25b04908a18d6b5ba0464a7fa0d919beff5c57b8"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/pages/PerfilPage.jsx",
+      "bytes": 3758,
+      "sha256": "446c1582a31ef72d08a47fc7b86b4642ac17646910b5bfd7851d0ec6d67f1473"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/pages/RelatoriosPage.jsx",
+      "bytes": 3157,
+      "sha256": "c1950764169ca1487db8bb3d8af22ccda0742e015bb82db36b918157958bcba8"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/styles.css",
+      "bytes": 169614,
+      "sha256": "1b4ef0c62d02c4773ec89975d287a4c394609738747b748d64fa65833b3629ca"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/test/fixtureExposicao.js",
+      "bytes": 9137,
+      "sha256": "f88d7ca4f402faad362d9b614331e211e11c123db1505665696731546041da4b"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/test/fixtureParametrosScore.js",
+      "bytes": 1898,
+      "sha256": "c4c2160e4ea15afcef8eb705c79a25a5cdeabf040deb0b1fb540c1d3eb04544e"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/types/exposicao.ts",
+      "bytes": 7766,
+      "sha256": "f3f0954b2ed42fdda25c29bddfd1239716feaf75529bf8394f1358a5bc78231f"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/types/parametrosScore.ts",
+      "bytes": 676,
+      "sha256": "bb3a85692425ec3e730a79bb0876ef9e9ac498d0b836eac9e85c1a4b5489e0fd"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/src/utils/format.js",
+      "bytes": 720,
+      "sha256": "77d71789106850a7f67d6d4d7114ee7609fcb11c02afc4a6b4dba9152a3a61cc"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/vercel.json",
+      "bytes": 181,
+      "sha256": "5abdd28da4953870559b3b8aa1f9df5755f018183c7daec6f9347577f4125625"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/frontend/vite.config.js",
+      "bytes": 596,
+      "sha256": "f8d5b72c74d4c0fca6414af32df8e9f686cc192c3a7701865b52d0f7d548a084"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/GITHUB.md",
+      "bytes": 7586,
+      "sha256": "aea003a059e9050d03f690ca51ba36a11d6d312ebc50c92f9a70ff64bf971bb2"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/INSTALACAO_DO_ZERO.md",
+      "bytes": 8151,
+      "sha256": "084ef87aba6d1be1568b31307340bde871d0b18bebae0bf3d539433930787db1"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/maquinarios_exemplo_importacao.csv",
+      "bytes": 1244,
+      "sha256": "56ac61a6ced420ff58d3aaa2121aae2466835cd6fd779559f80614659f7ee1b5"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/output/insights-production-mobile.png",
+      "bytes": 70044,
+      "sha256": "6cffbf1f125154ae55e2b374af7f1b9517e02261af308748ac4b1b9ce41679de"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/output/pdf/relatorio_agrishield_exemplo.pdf",
+      "bytes": 3252,
+      "sha256": "dbfbde0a4c2c5bfb3400596c2a40d2395d3e9882d21c85e9dbe1f2d1c67acf6b"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/package-lock.json",
+      "bytes": 190246,
+      "sha256": "8e39a740d1a523657921d7dc4ecf3dde3749e547004b6d1a73afaf1fac60c104"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/package.json",
+      "bytes": 255,
+      "sha256": "5a61ee934ecfec6d3685408bdde53826de2dd517c49530e817dd721563a8b7f3"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/README.md",
+      "bytes": 36234,
+      "sha256": "3b247472e80f9c6292a2b291fe9c859f0f1e3ea0d94c3db9f89743c0cb225934"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/requirements.txt",
+      "bytes": 200,
+      "sha256": "be2f707ef6c65e63c57be4616c87d66c13339916c235240c89748e54bd791d1f"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/sobre_o_projeto/BACKEND.md",
+      "bytes": 47921,
+      "sha256": "3c290aeba1d103ac6849d36daeb955b9b9b9f5fc328d2b61dadba8b9a80e7302"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/sobre_o_projeto/FRONTEND.md",
+      "bytes": 38213,
+      "sha256": "5be0111dcef6f50b43f19fcdd474f8cdfe8ba0c7856170c05d8024cd82dd0535"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/sobre_o_projeto/INSIGHTS_E_LLM.md",
+      "bytes": 37136,
+      "sha256": "c69dc3eda3b56c481b69dcf63b87439861c313ddaad117e3b0f148753c58498b"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/sobre_o_projeto/README.md",
+      "bytes": 4690,
+      "sha256": "ce64bf5ebe74bc40967f55a749ebadaac1e1268a2d4b1c0278c747aad17d8cb6"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/sobre_o_projeto/SOBRE_O_PROJETO.txt",
+      "bytes": 126144,
+      "sha256": "7addcf8ce4c2f07b579e180ba005c56132f617b54a40e3927b2f82baa36fbe88"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/supabase/config.toml",
+      "bytes": 785,
+      "sha256": "e539134bbe6be5f12bd5a11c11f91bbb3599f21866ff08b984cf65ab684adc2c"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/supabase/migrations/20260928174643_add_agrishield_machinery.sql",
+      "bytes": 6110,
+      "sha256": "afc93e7551865620b5e55fb471dfceddbc295ed5090dcb77518433406e38bc00"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/supabase/migrations/20261028210032_remove_legacy_branding.sql",
+      "bytes": 626,
+      "sha256": "d93b77275a0761d4dd12ec03e8db030002221e023e8b47e2e99b504cc12239b2"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/supabase/schema.sql",
+      "bytes": 25421,
+      "sha256": "e3da5dc0950a21354e3041a53326dbd03b8d075ed66aa861380569a48f2ed840"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/supabase/templates/confirmation.html",
+      "bytes": 2796,
+      "sha256": "ad93603bf6e263741432fb596b0c80ddd87259ea4110755e21c6d5824915a875"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/supabase/templates/magic_link.html",
+      "bytes": 2932,
+      "sha256": "9b516ec6a92fa7063e6c5a4c80c9b93ea999ec564e5ddb7d0417dc8f08d0a776"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield/vercel.json",
+      "bytes": 431,
+      "sha256": "8f5b5cd0549921ec23cd6fa1d6cff0f5527663fea6d2ed1b9ce817dca83e9cde"
+    },
+    {
+      "arquivo": "codigo_fonte/agrishield_a88d792.zip",
+      "bytes": 3664673,
+      "sha256": "e82b52e5902b5c5f423b9e9b9e0f34252b78694bfa1f96cdcfc5a060165babfa"
+    },
+    {
+      "arquivo": "codigo_fonte/README.md",
+      "bytes": 1927,
+      "sha256": "142739616be8fd75fd9ffd513bf0bc0ecf2b05f0561e3c097cd4cb1e94355874"
+    },
+    {
+      "arquivo": "DOCUMENTO_FINAL.docx",
+      "bytes": 576070,
+      "sha256": "afeee77960b0c5e8c84a7687171377b431fb83f90d94c9e64e30e0f9624687b4"
+    },
+    {
+      "arquivo": "DOCUMENTO_FINAL.html",
+      "bytes": 838085,
+      "sha256": "f91b027be8e7b1ff3f9bb93a1c83e9b9cae48d3dcc0b7e1a6cc977ca0787f10f"
+    },
+    {
+      "arquivo": "DOCUMENTO_FINAL.md",
+      "bytes": 45216,
+      "sha256": "0ca2ec0ab4bc94cf4a5f51abd518621415fc94c8e7eee59078d95c98629218c2"
+    },
+    {
+      "arquivo": "DOCUMENTO_FINAL.pdf",
+      "bytes": 743579,
+      "sha256": "c4c46006579eda43d29513130b29a9d7b72883dcf0f982a86051e9b105ff0203"
+    },
+    {
+      "arquivo": "evidencias/arquivos_originais/comparacao_git.txt",
+      "bytes": 8834,
+      "sha256": "669df4bcc028eee60508c4defb7105ce79b038eec232fa70f9bfbc2125726c47"
+    },
+    {
+      "arquivo": "evidencias/arquivos_originais/fazendas.csv",
+      "bytes": 2377,
+      "sha256": "15c647694ba5a3de8022240bb264f1e4e59b2364cf30e46027ff592fc2998440"
+    },
+    {
+      "arquivo": "evidencias/arquivos_originais/fazendas_geoespaciais.csv",
+      "bytes": 18623,
+      "sha256": "61eb2c817f6995167614d2db184307cc19526a4895f29ffd70045532a8425109"
+    },
+    {
+      "arquivo": "evidencias/arquivos_originais/frontend-local.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "arquivo": "evidencias/arquivos_originais/frontend-local.stdout.log",
+      "bytes": 259,
+      "sha256": "6016e9dc1a48ee8fdff07a51f17ae2e37dd857e894c799437073ebc394d7a529"
+    },
+    {
+      "arquivo": "evidencias/arquivos_originais/historico_git.txt",
+      "bytes": 1006,
+      "sha256": "5305597dd614eb01f0e157015181d4c55a0591e216f0654cd7e2775bbe1a105d"
+    },
+    {
+      "arquivo": "evidencias/arquivos_originais/maquinarios_exemplo_importacao.csv",
+      "bytes": 1233,
+      "sha256": "e6555091d13e8b6714bf5bb71970173d740016f2b156906f682a64b20a35b382"
+    },
+    {
+      "arquivo": "evidencias/arquivos_originais/parametros_score.csv",
+      "bytes": 1920,
+      "sha256": "896fafe58bab4820538e47342b135222f4a7647469fb15f54799ee06ca6929d8"
+    },
+    {
+      "arquivo": "evidencias/arquivos_originais/procedencia_screenshots.md",
+      "bytes": 4559,
+      "sha256": "12d0f065ce3ae589b61b033ddae5009b6faf5a1ad207e7f5f5d941ddb0428f18"
+    },
+    {
+      "arquivo": "evidencias/arquivos_originais/relatorio_agrishield_exemplo.pdf",
+      "bytes": 3252,
+      "sha256": "dbfbde0a4c2c5bfb3400596c2a40d2395d3e9882d21c85e9dbe1f2d1c67acf6b"
+    },
+    {
+      "arquivo": "evidencias/diagramas/arquitetura.mmd",
+      "bytes": 411,
+      "sha256": "d6378c6da8e986b19b68411f8b52c79a295acf8186634b7cb8721e1d077bbf86"
+    },
+    {
+      "arquivo": "evidencias/diagramas/arquitetura.png",
+      "bytes": 69292,
+      "sha256": "40f882f7b5a8aa1c1b697d76b4992962e19bc0f65c68b428e7c9faa27bdc0d4d"
+    },
+    {
+      "arquivo": "evidencias/diagramas/distribuicao_dashboard.png",
+      "bytes": 50350,
+      "sha256": "913cf2f4d96e12d048e5b83acc95f60d6f4ea285ea37385119b8616c7a6757fa"
+    },
+    {
+      "arquivo": "evidencias/diagramas/relacionamentos.mmd",
+      "bytes": 435,
+      "sha256": "9f1b441b2ec9c5c16ffc2735645d8cce80f75eb5f03d272def8851e54073743a"
+    },
+    {
+      "arquivo": "evidencias/diagramas/relacionamentos.png",
+      "bytes": 90474,
+      "sha256": "cf74f75b5423cbbc1f810763dd1c890540ab517de2f1eb0b211df8cd801fd95b"
+    },
+    {
+      "arquivo": "evidencias/imagens/01-visao-geral.png",
+      "bytes": 140064,
+      "sha256": "7d1a9fd7bb492996d70ae81164298bab1739dfe3f32e17a316757d048bf17e38"
+    },
+    {
+      "arquivo": "evidencias/imagens/02-clientes-apolices.png",
+      "bytes": 105611,
+      "sha256": "a3f99905aa8bf5cbf0333e8ccaa9aba95f74b36e618edb9a0fee4cd015fae437"
+    },
+    {
+      "arquivo": "evidencias/imagens/03-maquinarios.png",
+      "bytes": 87631,
+      "sha256": "3e31694519c011ef87e290b51267f4b0294806f85fac31e644a7f9f96cef6704"
+    },
+    {
+      "arquivo": "evidencias/imagens/04-cadastro-fazenda.png",
+      "bytes": 105748,
+      "sha256": "a1beb0ad5318445959e7e6c0c780ac2f5234c8988fbc333489093bc81fc274d6"
+    },
+    {
+      "arquivo": "evidencias/imagens/05-riscos-score.png",
+      "bytes": 123790,
+      "sha256": "6cfe78216190d71a3ac5ce31fb2f492b4bb3c7c2d855de5e0626f9d3067ed12b"
+    },
+    {
+      "arquivo": "evidencias/imagens/06-insights.png",
+      "bytes": 217392,
+      "sha256": "88bf6c2d7a389239ea34f86dca7ff841cdd1d26f1747f94ba35fb296f96319f3"
+    },
+    {
+      "arquivo": "evidencias/imagens/07-insights-briefing.png",
+      "bytes": 225649,
+      "sha256": "04dec7c12bcb8cbf4ba48b7c0646d0996e5cb5bd4649db13814cf7da7bb5ff2c"
+    },
+    {
+      "arquivo": "evidencias/imagens/08-insights-mobile.png",
+      "bytes": 70044,
+      "sha256": "6cffbf1f125154ae55e2b374af7f1b9517e02261af308748ac4b1b9ce41679de"
+    },
+    {
+      "arquivo": "evidencias/imagens/09-operacoes-territorio.png",
+      "bytes": 595384,
+      "sha256": "3c4762c9d29d01ea05e62ea8b77cf74a2e10d304d003d9a79c25e3d3317d48d6"
+    },
+    {
+      "arquivo": "evidencias/imagens/10-exposicao-maquinario.png",
+      "bytes": 152817,
+      "sha256": "9abafbfae5a939f9dc9e62882242577f01029c856f1989a08b0445640cd26b5f"
+    },
+    {
+      "arquivo": "evidencias/imagens/11-login.png",
+      "bytes": 636085,
+      "sha256": "25553a182a109cf68a0118903e8ddbaab8be85206992b6c02e486b3c323ca4ad"
+    },
+    {
+      "arquivo": "evidencias/PROCEDENCIA_ARQUIVOS_RECEBIDOS.json",
+      "bytes": 1677,
+      "sha256": "91cd29237deb1e509a726424077e86358a2cea9f8c89ef517d8f2643f6c08d21"
+    },
+    {
+      "arquivo": "evidencias/PROCEDENCIA_CAPTURAS.md",
+      "bytes": 3869,
+      "sha256": "394fdb00a070e9f16cef63e4743fb341b0c4b1310d91b5103242b7d1bd533d6a"
+    },
+    {
+      "arquivo": "evidencias/README.md",
+      "bytes": 4436,
+      "sha256": "7fe93606b5ba7ac4b71fdfb8c2e9f881972ff947050aa2d9a498a32c77c9a565"
+    },
+    {
+      "arquivo": "evidencias/REFERENCIAS_HISTORICAS.md",
+      "bytes": 8081,
+      "sha256": "476e489a062431cb3ac105d11c065c9ade0f126ee6ca3eeae30e4bc47327b17d"
+    },
+    {
+      "arquivo": "evidencias/REVISAO_VISUAL.json",
+      "bytes": 5617,
+      "sha256": "1909495216a6f773accf17ce93a61a9f99429771b326fc771985fdbab6fefaa4"
+    },
+    {
+      "arquivo": "evidencias/sprint3/MANIFESTO_ORIGINAIS_SHA256.csv",
+      "bytes": 6708,
+      "sha256": "3cf6ef7cefdfbaba5a894fcd29e714e01fb8fba2377847d5c23ab7b95fe345b1"
+    },
+    {
+      "arquivo": "evidencias/sprint3/PROCEDENCIA.json",
+      "bytes": 5978,
+      "sha256": "4c26d6b80632ff274af2df3d84f078ff3938eb236effd791ad0388c19a11fb52"
+    },
+    {
+      "arquivo": "evidencias/sprint3/README.md",
+      "bytes": 9171,
+      "sha256": "7b0aa9635b1d6ebcaaacf923fb96fa0a4d5e9612278c0e5c4d793b6196c98836"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/.gitignore",
+      "bytes": 26,
+      "sha256": "4cad133d4f0a6cf4bba15f1b8bbae48d6a55f20b94f75487c51a93cc6a5af59f"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/config.py",
+      "bytes": 573,
+      "sha256": "b410be0bf32aed45a47f50d08be2feaac04e1b5e339eece4e5fd11286605d5eb"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/data/dados_iot.jsonl",
+      "bytes": 3471,
+      "sha256": "3a44263d2547d7c1ca3ec06c42b1fb5052a1e4bd958562becc2e40fa0b0290a1"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/iot_simulator.py",
+      "bytes": 2933,
+      "sha256": "9037c2dc242b9f79d5f1d47ff4a2f67ac1f005c2407414aae95d7d2eb82cac8b"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/main.py",
+      "bytes": 2234,
+      "sha256": "2bcfd74d22ac895049f2e93fe43ab4221a6a5fecf7a27580803fd5fc5556dc4f"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/participantes do grupo.txt",
+      "bytes": 250,
+      "sha256": "7a0b6f3c9fe083dbafe563a811a4b153f2e1807436f585bddd47fa2fd671c4a9"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/README.md",
+      "bytes": 6090,
+      "sha256": "3203d131c3622c92e679c5ee971462691b62f03ef8ef48db543f347e56948cc1"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/RELATORIO.md",
+      "bytes": 6993,
+      "sha256": "8b074fb706be877f2acaccbc0a0eb5239ef08d9d8fdf41ae075d5bb2678f3111"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/RELATORIO_SPRINT3.docx",
+      "bytes": 42468,
+      "sha256": "6032ae8f69c695ac48f2fc5c3a1e83e34239dad1b0d47e62f578616830fa0f08"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/reporting.py",
+      "bytes": 1859,
+      "sha256": "0f05445b2c006e9123a3e941ee12e2d07ce25be457924a5bf2b0705feb9e0b64"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/requirements.txt",
+      "bytes": 84,
+      "sha256": "b93ac1ac9f953d4083ee2393759b2855b8bb3c61831764fecddfa0ddb9b98947"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/resultados/resultado_risco.csv",
+      "bytes": 382,
+      "sha256": "76723e0ca0c289d5875efbe9c8837eda2668156b52e6ea4351977def144d0d00"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/resultados/resultado_risco.json",
+      "bytes": 1500,
+      "sha256": "76b5aba66e6e9660ee5dd2214d8027ede9b505de8dda7430863a02b6d4ee1e5e"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/resultados/resumo.txt",
+      "bytes": 109,
+      "sha256": "042d4841a4b63c4464f2a3d784ea7046b6d39f9635ac440114ca9773bd830598"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/risk_engine.py",
+      "bytes": 4210,
+      "sha256": "656f29677ffcabc7e20934bdc31e0f0b8e60b65af1c89be09d59850b7941acb9"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/run_demo.bat",
+      "bytes": 146,
+      "sha256": "88647f1e8040442eb661270280e39073767a68ba96bfc54328bf195b5ac3fb05"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/run_tests.bat",
+      "bytes": 172,
+      "sha256": "202a5797814834f6a96fa60cc51120ae954843b8c507cd70f65ae4071e1ca43f"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/server_iot.py",
+      "bytes": 3830,
+      "sha256": "3a6c4980f8d8317bb52d5f6aae7c383edc935ffcf0ab86b8fed2b87d95bec575"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/storage.py",
+      "bytes": 1354,
+      "sha256": "74a397edac20964937494a0824fa23df35ffc966d5eb700f7c9fe479c95141fa"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/tests/test_risk_engine.py",
+      "bytes": 2332,
+      "sha256": "93dcc3ebc66d237a3eb62ea3f0ab71ef2911441e800acb2acb6e2c2d649231e8"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/tests/test_server_validation.py",
+      "bytes": 1131,
+      "sha256": "3c25d2b5eb13fcafe75e020e4c1fa6f61c991a3f81cc1bb867028c5b6bd27446"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/VALIDACAO.md",
+      "bytes": 3005,
+      "sha256": "45687b9f91c8ae408eadf3eb3d9be954ace2338397daefa1396e8da33c5f2099"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3/validar_projeto.py",
+      "bytes": 2739,
+      "sha256": "769274076771ef9a2381ddfd1127a8636517cc8ce006d567e29a6293c7b49c5b"
+    },
+    {
+      "arquivo": "evidencias/sprint3/sprint3_23744adc.zip",
+      "bytes": 60222,
+      "sha256": "fe56d3763f1135a3cb0d85f17fe47a53e8857af77754aca32a9ca79a38a9db29"
+    },
+    {
+      "arquivo": "evidencias/supabase/amostras_sem_dados_pessoais.json",
+      "bytes": 3246,
+      "sha256": "b80c954f9fbad748cbcc3f08b5ac07599061695647ef13e9ef7be13421612701"
+    },
+    {
+      "arquivo": "evidencias/supabase/colunas.json",
+      "bytes": 40339,
+      "sha256": "36ce0b37834fc890a45a4da5b3269ab65c736b6b8f5278587f3c0ab07f03788b"
+    },
+    {
+      "arquivo": "evidencias/supabase/consultas_somente_leitura.sql",
+      "bytes": 7544,
+      "sha256": "13bfa9bfadfd2f9f35e33d62dc217ec64e6443a3db51e733e3b6b8854e919510"
+    },
+    {
+      "arquivo": "evidencias/supabase/contagens_exatas.json",
+      "bytes": 972,
+      "sha256": "aa4eb2959c6ee0b7934e20d8c68d83148d91240bc8bbe280068f861ed34c896a"
+    },
+    {
+      "arquivo": "evidencias/supabase/funcoes_privadas.json",
+      "bytes": 402,
+      "sha256": "2aa9ea9993a36a1ce6fabee2f4ef7482a4d53854dbbd34fd88fb8c4aae7451f6"
+    },
+    {
+      "arquivo": "evidencias/supabase/gatilhos.json",
+      "bytes": 3583,
+      "sha256": "fbe043879dae40072f6e161c0ed03d1e72f19b29bd1341ffa843255d9b8ef666"
+    },
+    {
+      "arquivo": "evidencias/supabase/indicadores_agregados.json",
+      "bytes": 6668,
+      "sha256": "143e1e3941c5f1ea83c3f9de86171e76580890a112335471df4b2fa91906533a"
+    },
+    {
+      "arquivo": "evidencias/supabase/procedencia.json",
+      "bytes": 758,
+      "sha256": "d90532d929b555698e9308be9f875d2ec4dcb779589c9cdd19adc6cba42a515e"
+    },
+    {
+      "arquivo": "evidencias/supabase/restricoes.json",
+      "bytes": 26041,
+      "sha256": "db373969d19dbb5bddaf2d8cfb2f6a6d1937a531daff004179a6414527447e1c"
+    },
+    {
+      "arquivo": "evidencias/supabase/seguranca_rls_permissoes.json",
+      "bytes": 8440,
+      "sha256": "277758951d3719c7253ffea325350e911b81a3965fca252dc090bf24d75c0c15"
+    },
+    {
+      "arquivo": "ferramentas/auditoria_documental.py",
+      "bytes": 37276,
+      "sha256": "882b5601cded44d9ab8d6a4f291fd451e30b41e28b1cbffcf1b3c914cb978c0e"
+    },
+    {
+      "arquivo": "ferramentas/empacotar_entrega.py",
+      "bytes": 5302,
+      "sha256": "3f27808bb59ee9d1df7abb8f9d19c4def50b827b6d1903f3ebce2b6d1b8e199f"
+    },
+    {
+      "arquivo": "ferramentas/gerar_documentos.py",
+      "bytes": 28486,
+      "sha256": "884190583f073ab46c336686349834373c54774250c3b2be7c8dadf50bfbecb4"
+    },
+    {
+      "arquivo": "ferramentas/requirements-documentos.txt",
+      "bytes": 112,
+      "sha256": "52b1a395e70ece736ea6809a94d13ab441aa22bb7d5f794d7f58f873e44d0427"
+    },
+    {
+      "arquivo": "ferramentas/verificar_pacote.py",
+      "bytes": 487,
+      "sha256": "6ab508d4a698472e9cabdaf95cf23a192064d41217a5bfd610ef9deae00a01db"
+    },
+    {
+      "arquivo": "README.md",
+      "bytes": 10780,
+      "sha256": "9a6a156ee6d6c459f3219bd0160d97fb92156241b1916adfd65ac2ac2f6439ee"
+    }
+  ],
+  "exclusoes_manifesto": [
+    "MANIFESTO_SHA256.csv",
+    "VERIFICACAO_PACOTE.json"
+  ],
+  "limites": [
+    "Links GitHub nos dois SHAs comparados aos snapshots; demais externos sem reconsulta geral de disponibilidade",
+    "Busca por padrões não substitui auditoria exaustiva de segredos",
+    "Fontes históricas preservadas; caminhos antigos mapeados no índice de referências",
+    "Conferência estrutural e inspeção visual dos documentos registradas separadamente",
+    "Vínculo versão/apresentação SOMPO não comprovado",
+    "ZIP final e relatório de integridade externos ao manifesto interno"
+  ],
+  "manifesto": {
+    "arquivo": "MANIFESTO_SHA256.csv",
+    "sha256": "ca32e83bd46db621b36179481f374b169b150c58a85bca383f81c4bfd98ad939",
+    "bytes": 47017,
+    "autorreferencia": false,
+    "regra": "manifesto exclui a si/relatório; relatório inclui hash do manifesto sem hash próprio"
+  }
+}

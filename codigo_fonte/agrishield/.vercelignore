@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+.vercel
+
+# Ferramentas locais de terminal
+/node_modules
+/package.json
+/package-lock.json
+
+frontend
+docs
+output
+
+backend/.venv
+backend/tests
+backend/scripts
+backend/validacao
+**/__pycache__
+**/*.pyc
+**/*.bat

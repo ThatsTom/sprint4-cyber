@@ -1,0 +1,309 @@
+{
+  "jobs": [
+    {
+      "status": "concluido",
+      "quantidade": 4,
+      "atualizado_max": "2026-10-24T18:49:24.104978+00:00",
+      "atualizado_min": "2026-09-21T00:29:54.521955+00:00"
+    }
+  ],
+  "clima": {
+    "data_max": "2026-10-21",
+    "data_min": "2026-07-31",
+    "registros": 504,
+    "fazendas_distintas": 14
+  },
+  "login": [
+    {
+      "papel": "administrador",
+      "quantidade": 1,
+      "status_acesso": "aprovado"
+    },
+    {
+      "papel": "usuario",
+      "quantidade": 5,
+      "status_acesso": "aprovado"
+    },
+    {
+      "papel": "usuario",
+      "quantidade": 1,
+      "status_acesso": "rejeitado"
+    }
+  ],
+  "fazendas": {
+    "ufs": 9,
+    "total": 17,
+    "ativas": 17,
+    "arquivadas": 0
+  },
+  "insights": [
+    {
+      "modelo": "gpt-4o-mini",
+      "gerado_max": "2026-10-28T18:07:43.944596+00:00",
+      "gerado_min": "2026-09-15T23:13:16.933916+00:00",
+      "quantidade": 12
+    }
+  ],
+  "dashboard": {
+    "data_max": "2026-10-21",
+    "data_min": "2026-08-30",
+    "registros": 14,
+    "score_max": 95,
+    "score_min": 34,
+    "score_medio": 60.64,
+    "fazendas_distintas": 14
+  },
+  "parametros": [
+    {
+      "tipo": "percentual",
+      "grupo": "EXPOSICAO_HIDRICA",
+      "indicador": "T3",
+      "parametro": "posicao_topografica",
+      "valor_atual": 0.25,
+      "valor_padrao": 0.25
+    },
+    {
+      "tipo": "percentual",
+      "grupo": "EXPOSICAO_HIDRICA",
+      "indicador": "T3",
+      "parametro": "proximidade_drenagem",
+      "valor_atual": 0.4,
+      "valor_padrao": 0.4
+    },
+    {
+      "tipo": "percentual",
+      "grupo": "EXPOSICAO_HIDRICA",
+      "indicador": "T3",
+      "parametro": "relevancia_area_montante",
+      "valor_atual": 0.35,
+      "valor_padrao": 0.35
+    },
+    {
+      "tipo": "fator",
+      "grupo": "INCENDIO",
+      "indicador": "SECURA",
+      "parametro": "0_1_dia",
+      "valor_atual": 0.9,
+      "valor_padrao": 0.9
+    },
+    {
+      "tipo": "fator",
+      "grupo": "INCENDIO",
+      "indicador": "SECURA",
+      "parametro": "2_3_dias",
+      "valor_atual": 1,
+      "valor_padrao": 1
+    },
+    {
+      "tipo": "fator",
+      "grupo": "INCENDIO",
+      "indicador": "SECURA",
+      "parametro": "4_6_dias",
+      "valor_atual": 1.05,
+      "valor_padrao": 1.05
+    },
+    {
+      "tipo": "fator",
+      "grupo": "INCENDIO",
+      "indicador": "SECURA",
+      "parametro": "7_mais_dias",
+      "valor_atual": 1.1,
+      "valor_padrao": 1.1
+    },
+    {
+      "tipo": "fator",
+      "grupo": "INSTABILIDADE",
+      "indicador": "ATIVACAO",
+      "parametro": "alerta",
+      "valor_atual": 0.65,
+      "valor_padrao": 0.65
+    },
+    {
+      "tipo": "fator",
+      "grupo": "INSTABILIDADE",
+      "indicador": "ATIVACAO",
+      "parametro": "atencao",
+      "valor_atual": 0.35,
+      "valor_padrao": 0.35
+    },
+    {
+      "tipo": "fator",
+      "grupo": "INSTABILIDADE",
+      "indicador": "ATIVACAO",
+      "parametro": "critico",
+      "valor_atual": 1,
+      "valor_padrao": 1
+    },
+    {
+      "tipo": "fator",
+      "grupo": "INSTABILIDADE",
+      "indicador": "ATIVACAO",
+      "parametro": "normal",
+      "valor_atual": 0,
+      "valor_padrao": 0
+    },
+    {
+      "tipo": "percentual",
+      "grupo": "SCORE",
+      "indicador": "EXPOSICAO_HIDRICA",
+      "parametro": "peso",
+      "valor_atual": 0.4,
+      "valor_padrao": 0.3
+    },
+    {
+      "tipo": "percentual",
+      "grupo": "SCORE",
+      "indicador": "INCENDIO",
+      "parametro": "peso",
+      "valor_atual": 0.15,
+      "valor_padrao": 0.15
+    },
+    {
+      "tipo": "percentual",
+      "grupo": "SCORE",
+      "indicador": "INSTABILIDADE",
+      "parametro": "peso",
+      "valor_atual": 0.2,
+      "valor_padrao": 0.2
+    },
+    {
+      "tipo": "percentual",
+      "grupo": "SCORE",
+      "indicador": "TEMPESTADES",
+      "parametro": "peso",
+      "valor_atual": 0.1,
+      "valor_padrao": 0.1
+    },
+    {
+      "tipo": "percentual",
+      "grupo": "SCORE",
+      "indicador": "TRAFEGABILIDADE",
+      "parametro": "peso",
+      "valor_atual": 0.15,
+      "valor_padrao": 0.25
+    },
+    {
+      "tipo": "fator",
+      "grupo": "TEMPESTADES",
+      "indicador": "VENTO_CHUVA",
+      "parametro": "base",
+      "valor_atual": 0.75,
+      "valor_padrao": 0.75
+    },
+    {
+      "tipo": "fator",
+      "grupo": "TEMPESTADES",
+      "indicador": "VENTO_CHUVA",
+      "parametro": "influencia_chuva",
+      "valor_atual": 0.25,
+      "valor_padrao": 0.25
+    },
+    {
+      "tipo": "fator",
+      "grupo": "TRAFEGABILIDADE",
+      "indicador": "AGREGACAO",
+      "parametro": "limiar_relevancia",
+      "valor_atual": 25,
+      "valor_padrao": 25
+    },
+    {
+      "tipo": "percentual",
+      "grupo": "TRAFEGABILIDADE",
+      "indicador": "COMPOSICAO",
+      "parametro": "peso_acumulado",
+      "valor_atual": 0.45,
+      "valor_padrao": 0.45
+    },
+    {
+      "tipo": "percentual",
+      "grupo": "TRAFEGABILIDADE",
+      "indicador": "COMPOSICAO",
+      "parametro": "peso_dia",
+      "valor_atual": 0.35,
+      "valor_padrao": 0.35
+    },
+    {
+      "tipo": "percentual",
+      "grupo": "TRAFEGABILIDADE",
+      "indicador": "COMPOSICAO",
+      "parametro": "peso_recuperacao",
+      "valor_atual": 0.2,
+      "valor_padrao": 0.2
+    }
+  ],
+  "geoespacial": [
+    {
+      "status": "sucesso",
+      "quantidade": 17,
+      "calculo_max": "2026-10-26T13:47:58.284062+00:00",
+      "calculo_min": "2026-08-14T23:49:51.665601+00:00"
+    }
+  ],
+  "maquinarios": {
+    "total": 10,
+    "ativos": 10,
+    "com_seguro": 6,
+    "sem_seguro": 4,
+    "fazendas_com_maquina": 3
+  },
+  "clima_classes": [
+    {
+      "quantidade": 52,
+      "condicao_operacional": "Atenção"
+    },
+    {
+      "quantidade": 17,
+      "condicao_operacional": "Ideais"
+    },
+    {
+      "quantidade": 435,
+      "condicao_operacional": "Restrição"
+    }
+  ],
+  "clima_origens": [
+    {
+      "quantidade": 504,
+      "origem_dados": "nasa_power"
+    }
+  ],
+  "capturado_em_utc": "2026-11-25T08:48:00.722+00:00",
+  "dashboard_classes": [
+    {
+      "quantidade": 7,
+      "condicao_atual": "ATENÇÃO"
+    },
+    {
+      "quantidade": 1,
+      "condicao_atual": "IDEAIS"
+    },
+    {
+      "quantidade": 6,
+      "condicao_atual": "RESTRIÇÃO"
+    }
+  ],
+  "dashboard_origens": [
+    {
+      "quantidade": 14,
+      "origem_dados": "nasa_power"
+    }
+  ],
+  "maquinarios_tipos": [
+    {
+      "quantidade": 2,
+      "tipo_equipamento": "COLHEITADEIRA"
+    },
+    {
+      "quantidade": 2,
+      "tipo_equipamento": "PLANTADEIRA"
+    },
+    {
+      "quantidade": 2,
+      "tipo_equipamento": "PULVERIZADOR_AUTOPROPELIDO"
+    },
+    {
+      "quantidade": 4,
+      "tipo_equipamento": "TRATOR"
+    }
+  ]
+}
+

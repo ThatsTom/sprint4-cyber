@@ -1,0 +1,703 @@
+[
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "constraint_name": "agrishield_clima_observacoes_dia_check",
+    "type": "c",
+    "definition": "CHECK (((dia >= 1) AND (dia <= 31)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "constraint_name": "agrishield_clima_observacoes_dias_sem_chuva_consecutivos_check",
+    "type": "c",
+    "definition": "CHECK (((dias_sem_chuva_consecutivos IS NULL) OR (dias_sem_chuva_consecutivos >= 0)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "constraint_name": "agrishield_clima_observacoes_id_fazenda_fkey",
+    "type": "f",
+    "definition": "FOREIGN KEY (id_fazenda) REFERENCES agrishield_fazendas(id_fazenda) ON DELETE CASCADE"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "constraint_name": "agrishield_clima_observacoes_mes_check",
+    "type": "c",
+    "definition": "CHECK (((mes >= 1) AND (mes <= 12)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "constraint_name": "agrishield_clima_observacoes_origem_dados_check",
+    "type": "c",
+    "definition": "CHECK ((origem_dados = ANY (ARRAY['nasa_power'::text, 'simulado'::text])))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "constraint_name": "agrishield_clima_observacoes_pkey",
+    "type": "p",
+    "definition": "PRIMARY KEY (id_fazenda, data)"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "constraint_name": "agrishield_clima_observacoes_precipitacao_mm_check",
+    "type": "c",
+    "definition": "CHECK (((precipitacao_mm IS NULL) OR (precipitacao_mm >= (0)::double precision)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "constraint_name": "agrishield_clima_observacoes_umidade_relativa_pct_check",
+    "type": "c",
+    "definition": "CHECK (((umidade_relativa_pct IS NULL) OR ((umidade_relativa_pct >= (0)::double precision) AND (umidade_relativa_pct <= (100)::double precision))))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_clima_observacoes",
+    "constraint_name": "agrishield_clima_observacoes_vento_ms_check",
+    "type": "c",
+    "definition": "CHECK (((vento_ms IS NULL) OR (vento_ms >= (0)::double precision)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_coordenadas_cep",
+    "constraint_name": "agrishield_coordenadas_cep_cep_check",
+    "type": "c",
+    "definition": "CHECK ((cep ~ '^[0-9]{8}$'::text))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_coordenadas_cep",
+    "constraint_name": "agrishield_coordenadas_cep_latitude_check",
+    "type": "c",
+    "definition": "CHECK (((latitude >= ('-90'::integer)::double precision) AND (latitude <= (90)::double precision)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_coordenadas_cep",
+    "constraint_name": "agrishield_coordenadas_cep_longitude_check",
+    "type": "c",
+    "definition": "CHECK (((longitude >= ('-180'::integer)::double precision) AND (longitude <= (180)::double precision)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_coordenadas_cep",
+    "constraint_name": "agrishield_coordenadas_cep_pkey",
+    "type": "p",
+    "definition": "PRIMARY KEY (cep)"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_coordenadas_cep",
+    "constraint_name": "agrishield_coordenadas_cep_uf_check",
+    "type": "c",
+    "definition": "CHECK ((uf ~ '^[A-Z]{2}$'::text))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_dashboard",
+    "constraint_name": "agrishield_dashboard_distribuicao_30d_check",
+    "type": "c",
+    "definition": "CHECK ((jsonb_typeof(distribuicao_30d) = 'object'::text))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_dashboard",
+    "constraint_name": "agrishield_dashboard_fatores_risco_check",
+    "type": "c",
+    "definition": "CHECK ((jsonb_typeof(fatores_risco) = 'array'::text))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_dashboard",
+    "constraint_name": "agrishield_dashboard_id_fazenda_fkey",
+    "type": "f",
+    "definition": "FOREIGN KEY (id_fazenda) REFERENCES agrishield_fazendas(id_fazenda) ON DELETE CASCADE"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_dashboard",
+    "constraint_name": "agrishield_dashboard_metricas_dia_check",
+    "type": "c",
+    "definition": "CHECK ((jsonb_typeof(metricas_dia) = 'object'::text))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_dashboard",
+    "constraint_name": "agrishield_dashboard_pkey",
+    "type": "p",
+    "definition": "PRIMARY KEY (id_fazenda)"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_dashboard",
+    "constraint_name": "agrishield_dashboard_resumo_check",
+    "type": "c",
+    "definition": "CHECK ((jsonb_typeof(resumo) = 'object'::text))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_dashboard",
+    "constraint_name": "agrishield_dashboard_score_check",
+    "type": "c",
+    "definition": "CHECK (((score >= 0) AND (score <= 100)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_fazendas",
+    "constraint_name": "agrishield_fazendas_apolices_check",
+    "type": "c",
+    "definition": "CHECK ((jsonb_typeof(apolices) = 'array'::text))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_fazendas",
+    "constraint_name": "agrishield_fazendas_area_ha_check",
+    "type": "c",
+    "definition": "CHECK (((area_ha IS NULL) OR (area_ha > (0)::double precision)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_fazendas",
+    "constraint_name": "agrishield_fazendas_cep_check",
+    "type": "c",
+    "definition": "CHECK ((cep ~ '^[0-9]{5}-?[0-9]{3}$'::text))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_fazendas",
+    "constraint_name": "agrishield_fazendas_coordenadas_pares_check",
+    "type": "c",
+    "definition": "CHECK ((((latitude IS NULL) AND (longitude IS NULL)) OR ((latitude IS NOT NULL) AND (longitude IS NOT NULL))))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_fazendas",
+    "constraint_name": "agrishield_fazendas_latitude_check",
+    "type": "c",
+    "definition": "CHECK (((latitude IS NULL) OR ((latitude >= ('-90'::integer)::double precision) AND (latitude <= (90)::double precision))))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_fazendas",
+    "constraint_name": "agrishield_fazendas_longitude_check",
+    "type": "c",
+    "definition": "CHECK (((longitude IS NULL) OR ((longitude >= ('-180'::integer)::double precision) AND (longitude <= (180)::double precision))))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_fazendas",
+    "constraint_name": "agrishield_fazendas_nome_fazenda_check",
+    "type": "c",
+    "definition": "CHECK ((char_length(btrim(nome_fazenda)) >= 2))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_fazendas",
+    "constraint_name": "agrishield_fazendas_numero_apolice_check",
+    "type": "c",
+    "definition": "CHECK ((char_length(btrim(numero_apolice)) >= 3))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_fazendas",
+    "constraint_name": "agrishield_fazendas_pkey",
+    "type": "p",
+    "definition": "PRIMARY KEY (id_fazenda)"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_fazendas",
+    "constraint_name": "agrishield_fazendas_poligono_check",
+    "type": "c",
+    "definition": "CHECK (((poligono IS NULL) OR (jsonb_typeof(poligono) = 'object'::text)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_fazendas",
+    "constraint_name": "agrishield_fazendas_tipo_operacao_check",
+    "type": "c",
+    "definition": "CHECK ((tipo_operacao = ANY (ARRAY['campo'::text, 'transporte'::text])))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_fazendas",
+    "constraint_name": "agrishield_fazendas_uf_check",
+    "type": "c",
+    "definition": "CHECK (((uf = ''::text) OR (uf ~ '^[A-Z]{2}$'::text)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_geoespacial",
+    "constraint_name": "agrishield_geoespacial_area_drenagem_montante_km2_check",
+    "type": "c",
+    "definition": "CHECK (((area_drenagem_montante_km2 IS NULL) OR (area_drenagem_montante_km2 >= (0)::double precision)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_geoespacial",
+    "constraint_name": "agrishield_geoespacial_area_ha_referencia_check",
+    "type": "c",
+    "definition": "CHECK (((area_ha_referencia IS NULL) OR (area_ha_referencia > (0)::double precision)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_geoespacial",
+    "constraint_name": "agrishield_geoespacial_distancia_drenagem_m_check",
+    "type": "c",
+    "definition": "CHECK (((distancia_drenagem_m IS NULL) OR (distancia_drenagem_m >= (0)::double precision)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_geoespacial",
+    "constraint_name": "agrishield_geoespacial_erros_json_check",
+    "type": "c",
+    "definition": "CHECK ((jsonb_typeof(erros_json) = 'array'::text))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_geoespacial",
+    "constraint_name": "agrishield_geoespacial_fontes_json_check",
+    "type": "c",
+    "definition": "CHECK ((jsonb_typeof(fontes_json) = 'array'::text))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_geoespacial",
+    "constraint_name": "agrishield_geoespacial_id_fazenda_fkey",
+    "type": "f",
+    "definition": "FOREIGN KEY (id_fazenda) REFERENCES agrishield_fazendas(id_fazenda) ON DELETE CASCADE"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_geoespacial",
+    "constraint_name": "agrishield_geoespacial_latitude_referencia_check",
+    "type": "c",
+    "definition": "CHECK (((latitude_referencia >= ('-90'::integer)::double precision) AND (latitude_referencia <= (90)::double precision)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_geoespacial",
+    "constraint_name": "agrishield_geoespacial_limiar_drenagem_km2_check",
+    "type": "c",
+    "definition": "CHECK ((limiar_drenagem_km2 >= (0)::double precision))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_geoespacial",
+    "constraint_name": "agrishield_geoespacial_longitude_referencia_check",
+    "type": "c",
+    "definition": "CHECK (((longitude_referencia >= ('-180'::integer)::double precision) AND (longitude_referencia <= (180)::double precision)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_geoespacial",
+    "constraint_name": "agrishield_geoespacial_pkey",
+    "type": "p",
+    "definition": "PRIMARY KEY (id_fazenda)"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_geoespacial",
+    "constraint_name": "agrishield_geoespacial_qualidade_json_check",
+    "type": "c",
+    "definition": "CHECK ((jsonb_typeof(qualidade_json) = 'object'::text))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_geoespacial",
+    "constraint_name": "agrishield_geoespacial_raio_analise_m_check",
+    "type": "c",
+    "definition": "CHECK ((raio_analise_m > (0)::double precision))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_geoespacial",
+    "constraint_name": "agrishield_geoespacial_raio_busca_drenagem_m_check",
+    "type": "c",
+    "definition": "CHECK ((raio_busca_drenagem_m > (0)::double precision))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_geoespacial",
+    "constraint_name": "agrishield_geoespacial_raio_equivalente_m_check",
+    "type": "c",
+    "definition": "CHECK (((raio_equivalente_m IS NULL) OR (raio_equivalente_m > (0)::double precision)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_geoespacial",
+    "constraint_name": "agrishield_geoespacial_status_check",
+    "type": "c",
+    "definition": "CHECK ((status = ANY (ARRAY['sucesso'::text, 'parcial'::text, 'erro'::text])))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_inmet",
+    "constraint_name": "agrishield_inmet_id_fazenda_fkey",
+    "type": "f",
+    "definition": "FOREIGN KEY (id_fazenda) REFERENCES agrishield_fazendas(id_fazenda) ON DELETE CASCADE"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_inmet",
+    "constraint_name": "agrishield_inmet_pkey",
+    "type": "p",
+    "definition": "PRIMARY KEY (id_fazenda)"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_inmet",
+    "constraint_name": "agrishield_inmet_resultado_check",
+    "type": "c",
+    "definition": "CHECK ((jsonb_typeof(resultado) = 'object'::text))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_insights_ia",
+    "constraint_name": "agrishield_insights_ia_contexto_hash_check",
+    "type": "c",
+    "definition": "CHECK ((contexto_hash ~ '^[0-9a-f]{64}$'::text))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_insights_ia",
+    "constraint_name": "agrishield_insights_ia_id_fazenda_fkey",
+    "type": "f",
+    "definition": "FOREIGN KEY (id_fazenda) REFERENCES agrishield_fazendas(id_fazenda) ON DELETE CASCADE"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_insights_ia",
+    "constraint_name": "agrishield_insights_ia_insight_check",
+    "type": "c",
+    "definition": "CHECK ((jsonb_typeof(insight) = 'object'::text))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_insights_ia",
+    "constraint_name": "agrishield_insights_ia_pkey",
+    "type": "p",
+    "definition": "PRIMARY KEY (id_fazenda)"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_insights_ia",
+    "constraint_name": "agrishield_insights_ia_uso_check",
+    "type": "c",
+    "definition": "CHECK ((jsonb_typeof(uso) = 'object'::text))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_jobs_climaticos",
+    "constraint_name": "agrishield_jobs_climaticos_dados_check",
+    "type": "c",
+    "definition": "CHECK ((jsonb_typeof(dados) = 'object'::text))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_jobs_climaticos",
+    "constraint_name": "agrishield_jobs_climaticos_id_fazenda_fkey",
+    "type": "f",
+    "definition": "FOREIGN KEY (id_fazenda) REFERENCES agrishield_fazendas(id_fazenda) ON DELETE CASCADE"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_jobs_climaticos",
+    "constraint_name": "agrishield_jobs_climaticos_pkey",
+    "type": "p",
+    "definition": "PRIMARY KEY (id_fazenda)"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_jobs_climaticos",
+    "constraint_name": "agrishield_jobs_climaticos_progresso_check",
+    "type": "c",
+    "definition": "CHECK (((progresso >= 0) AND (progresso <= 100)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_jobs_climaticos",
+    "constraint_name": "agrishield_jobs_climaticos_status_check",
+    "type": "c",
+    "definition": "CHECK ((status = ANY (ARRAY['aguardando'::text, 'processando'::text, 'concluido'::text, 'erro'::text])))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_login",
+    "constraint_name": "agrishield_login_admin_acesso_check",
+    "type": "c",
+    "definition": "CHECK (((email <> 'tomholanda300@gmail.com'::text) OR ((papel = 'administrador'::text) AND (status_acesso = 'aprovado'::text))))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_login",
+    "constraint_name": "agrishield_login_admin_email_check",
+    "type": "c",
+    "definition": "CHECK (((papel <> 'administrador'::text) OR (email = 'tomholanda300@gmail.com'::text)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_login",
+    "constraint_name": "agrishield_login_aprovado_por_fkey",
+    "type": "f",
+    "definition": "FOREIGN KEY (aprovado_por) REFERENCES auth.users(id) ON DELETE SET NULL"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_login",
+    "constraint_name": "agrishield_login_email_check",
+    "type": "c",
+    "definition": "CHECK (((email = lower(btrim(email))) AND (POSITION(('@'::text) IN (email)) > 1)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_login",
+    "constraint_name": "agrishield_login_email_key",
+    "type": "u",
+    "definition": "UNIQUE (email)"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_login",
+    "constraint_name": "agrishield_login_funcao_check",
+    "type": "c",
+    "definition": "CHECK (((char_length(btrim(funcao)) >= 2) AND (char_length(btrim(funcao)) <= 80)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_login",
+    "constraint_name": "agrishield_login_motivo_rejeicao_check",
+    "type": "c",
+    "definition": "CHECK ((char_length(motivo_rejeicao) <= 500))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_login",
+    "constraint_name": "agrishield_login_nome_completo_check",
+    "type": "c",
+    "definition": "CHECK (((char_length(btrim(nome_completo)) >= 2) AND (char_length(btrim(nome_completo)) <= 120)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_login",
+    "constraint_name": "agrishield_login_papel_check",
+    "type": "c",
+    "definition": "CHECK ((papel = ANY (ARRAY['usuario'::text, 'administrador'::text])))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_login",
+    "constraint_name": "agrishield_login_pkey",
+    "type": "p",
+    "definition": "PRIMARY KEY (usuario_id)"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_login",
+    "constraint_name": "agrishield_login_status_acesso_check",
+    "type": "c",
+    "definition": "CHECK ((status_acesso = ANY (ARRAY['pendente'::text, 'aprovado'::text, 'rejeitado'::text])))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_login",
+    "constraint_name": "agrishield_login_telefone_check",
+    "type": "c",
+    "definition": "CHECK ((char_length(telefone) <= 30))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_login",
+    "constraint_name": "agrishield_login_usuario_id_fkey",
+    "type": "f",
+    "definition": "FOREIGN KEY (usuario_id) REFERENCES auth.users(id) ON DELETE CASCADE"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_mapbiomas",
+    "constraint_name": "agrishield_mapbiomas_id_fazenda_fkey",
+    "type": "f",
+    "definition": "FOREIGN KEY (id_fazenda) REFERENCES agrishield_fazendas(id_fazenda) ON DELETE CASCADE"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_mapbiomas",
+    "constraint_name": "agrishield_mapbiomas_pkey",
+    "type": "p",
+    "definition": "PRIMARY KEY (id_fazenda)"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_mapbiomas",
+    "constraint_name": "agrishield_mapbiomas_resultado_check",
+    "type": "c",
+    "definition": "CHECK ((jsonb_typeof(resultado) = 'object'::text))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_ano_fabricacao_check",
+    "type": "c",
+    "definition": "CHECK (((ano_fabricacao >= 1970) AND (ano_fabricacao <= 2100)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_apelido_check",
+    "type": "c",
+    "definition": "CHECK (((apelido IS NULL) OR ((char_length(btrim(apelido)) >= 1) AND (char_length(btrim(apelido)) <= 80))))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_chassi_check",
+    "type": "c",
+    "definition": "CHECK (((chassi IS NULL) OR ((char_length(btrim(chassi)) >= 2) AND (char_length(btrim(chassi)) <= 100))))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_fazenda_chassi_key",
+    "type": "u",
+    "definition": "UNIQUE (id_fazenda, chassi)"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_hodometro_atual_check",
+    "type": "c",
+    "definition": "CHECK (((hodometro_atual IS NULL) OR (hodometro_atual >= (0)::numeric)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_horimetro_atual_check",
+    "type": "c",
+    "definition": "CHECK (((horimetro_atual IS NULL) OR (horimetro_atual >= (0)::numeric)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_horimetro_motor_check",
+    "type": "c",
+    "definition": "CHECK (((tipo_equipamento <> ALL (ARRAY['TRATOR'::text, 'COLHEITADEIRA'::text, 'PULVERIZADOR_AUTOPROPELIDO'::text, 'UTILITARIO_APOIO'::text])) OR (horimetro_atual IS NOT NULL)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_id_fazenda_fkey",
+    "type": "f",
+    "definition": "FOREIGN KEY (id_fazenda) REFERENCES agrishield_fazendas(id_fazenda) ON DELETE CASCADE"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_marca_check",
+    "type": "c",
+    "definition": "CHECK ((marca = ANY (ARRAY['JOHN_DEERE'::text, 'MASSEY_FERGUSON'::text, 'NEW_HOLLAND'::text, 'VALTRA'::text, 'CASE_IH'::text, 'JACTO'::text, 'STARA'::text, 'OUTROS'::text])))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_marca_outro_check",
+    "type": "c",
+    "definition": "CHECK (((marca_outro IS NULL) OR ((char_length(btrim(marca_outro)) >= 2) AND (char_length(btrim(marca_outro)) <= 80))))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_marca_outro_coerencia_check",
+    "type": "c",
+    "definition": "CHECK ((((marca = 'OUTROS'::text) AND (marca_outro IS NOT NULL)) OR ((marca <> 'OUTROS'::text) AND (marca_outro IS NULL))))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_media_horas_dia_check",
+    "type": "c",
+    "definition": "CHECK (((media_horas_dia IS NULL) OR ((media_horas_dia >= (0)::numeric) AND (media_horas_dia <= (24)::numeric))))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_modelo_check",
+    "type": "c",
+    "definition": "CHECK (((char_length(btrim(modelo)) >= 1) AND (char_length(btrim(modelo)) <= 100)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_origem_cadastro_check",
+    "type": "c",
+    "definition": "CHECK ((origem_cadastro = ANY (ARRAY['manual'::text, 'csv'::text, 'semente'::text])))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_pkey",
+    "type": "p",
+    "definition": "PRIMARY KEY (id_maquinario)"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_seguradora_check",
+    "type": "c",
+    "definition": "CHECK (((seguradora IS NULL) OR (seguradora = ANY (ARRAY['MAPFRE'::text, 'PORTO_SEGURO'::text, 'ALLIANZ'::text, 'OUTRA'::text]))))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_seguradora_outro_check",
+    "type": "c",
+    "definition": "CHECK (((seguradora_outro IS NULL) OR ((char_length(btrim(seguradora_outro)) >= 2) AND (char_length(btrim(seguradora_outro)) <= 80))))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_seguro_check",
+    "type": "c",
+    "definition": "CHECK ((((possui_seguro = true) AND (seguradora IS NOT NULL) AND (vencimento_apolice IS NOT NULL) AND (((seguradora = 'OUTRA'::text) AND (seguradora_outro IS NOT NULL)) OR ((seguradora <> 'OUTRA'::text) AND (seguradora_outro IS NULL)))) OR ((possui_seguro = false) AND (seguradora IS NULL) AND (seguradora_outro IS NULL) AND (vencimento_apolice IS NULL))))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_maquinarios",
+    "constraint_name": "agrishield_maquinarios_tipo_equipamento_check",
+    "type": "c",
+    "definition": "CHECK ((tipo_equipamento = ANY (ARRAY['TRATOR'::text, 'COLHEITADEIRA'::text, 'PULVERIZADOR_AUTOPROPELIDO'::text, 'PLANTADEIRA'::text, 'IMPLEMENTO_ARRASTO'::text, 'PLATAFORMA'::text, 'UTILITARIO_APOIO'::text])))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_parametros_score",
+    "constraint_name": "agrishield_parametros_score_pkey",
+    "type": "p",
+    "definition": "PRIMARY KEY (grupo, indicador, parametro)"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_parametros_score",
+    "constraint_name": "agrishield_parametros_score_tipo_check",
+    "type": "c",
+    "definition": "CHECK ((tipo = ANY (ARRAY['percentual'::text, 'fator'::text])))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_parametros_score",
+    "constraint_name": "agrishield_parametros_score_valor_atual_check",
+    "type": "c",
+    "definition": "CHECK (((valor_atual > '-Infinity'::double precision) AND (valor_atual < 'Infinity'::double precision)))"
+  },
+  {
+    "schema_name": "public",
+    "table_name": "agrishield_parametros_score",
+    "constraint_name": "agrishield_parametros_score_valor_padrao_check",
+    "type": "c",
+    "definition": "CHECK (((valor_padrao > '-Infinity'::double precision) AND (valor_padrao < 'Infinity'::double precision)))"
+  }
+]
+

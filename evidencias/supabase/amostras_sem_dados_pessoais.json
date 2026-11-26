@@ -1,0 +1,115 @@
+{
+  "jobs": [
+    {
+      "job_id": "612b5e26-5c02-422d-aa6d-17831e081702",
+      "status": "concluido",
+      "progresso": 100,
+      "created_at": "2026-10-24T18:49:21.676564+00:00",
+      "id_fazenda": 18,
+      "updated_at": "2026-10-24T18:49:24.104978+00:00"
+    },
+    {
+      "job_id": "10ac2758-4a9d-4e00-9aa7-6aaaad9a3556",
+      "status": "concluido",
+      "progresso": 100,
+      "created_at": "2026-09-23T14:26:29.51882+00:00",
+      "id_fazenda": 7,
+      "updated_at": "2026-09-23T14:26:32.855723+00:00"
+    },
+    {
+      "job_id": "580f4ec2-ced8-42e1-9a1c-cea46f84d9d7",
+      "status": "concluido",
+      "progresso": 100,
+      "created_at": "2026-09-21T00:52:29.384399+00:00",
+      "id_fazenda": 15,
+      "updated_at": "2026-09-21T01:20:03.949388+00:00"
+    },
+    {
+      "job_id": "df6bdd6b-3a3f-4ef5-aef9-059baf9415c5",
+      "status": "concluido",
+      "progresso": 100,
+      "created_at": "2026-09-21T00:29:52.325945+00:00",
+      "id_fazenda": 13,
+      "updated_at": "2026-09-21T00:29:54.521955+00:00"
+    }
+  ],
+  "clima": [
+    {
+      "data": "2026-10-21",
+      "id_fazenda": 6,
+      "origem_dados": "nasa_power",
+      "temp_media_c": 22.52,
+      "precipitacao_mm": 30.48,
+      "condicao_operacional": "Ideais",
+      "umidade_relativa_pct": 66.14,
+      "dias_sem_chuva_consecutivos": 0
+    },
+    {
+      "data": "2026-10-21",
+      "id_fazenda": 10,
+      "origem_dados": "nasa_power",
+      "temp_media_c": 17.03,
+      "precipitacao_mm": 1.66,
+      "condicao_operacional": "Restrição",
+      "umidade_relativa_pct": 84.8,
+      "dias_sem_chuva_consecutivos": 0
+    },
+    {
+      "data": "2026-10-21",
+      "id_fazenda": 18,
+      "origem_dados": "nasa_power",
+      "temp_media_c": 17.39,
+      "precipitacao_mm": 19.92,
+      "condicao_operacional": "Restrição",
+      "umidade_relativa_pct": 83.45,
+      "dias_sem_chuva_consecutivos": 0
+    }
+  ],
+  "insights": [
+    {
+      "modelo": "gpt-4o-mini",
+      "gerado_em": "2026-10-28T18:07:43.944596+00:00",
+      "id_fazenda": 8,
+      "contexto_hash": "317c336b17a71fd3d9f8e58c7d25cb75bc4e7c35947fd5205fdbe11f5cda7bc1"
+    },
+    {
+      "modelo": "gpt-4o-mini",
+      "gerado_em": "2026-10-28T15:03:52.922596+00:00",
+      "id_fazenda": 9,
+      "contexto_hash": "dcec2a781ec46332db0211df03f74b1b1cafdc341221fc6421239afdcbb2bcff"
+    },
+    {
+      "modelo": "gpt-4o-mini",
+      "gerado_em": "2026-10-27T21:33:48.243988+00:00",
+      "id_fazenda": 10,
+      "contexto_hash": "6eeddb9a583de93eb24743a65766738cbc7281d1d1311b584937255c411c334d"
+    }
+  ],
+  "geoespacial": [
+    {
+      "status": "sucesso",
+      "id_fazenda": 1,
+      "schema_version": "1",
+      "calculado_em_utc": "2026-08-14T23:49:51.665601+00:00",
+      "quantidade_erros": 0,
+      "algorithm_version": "fase1-v3"
+    },
+    {
+      "status": "sucesso",
+      "id_fazenda": 2,
+      "schema_version": "1",
+      "calculado_em_utc": "2026-08-15T15:24:57.836925+00:00",
+      "quantidade_erros": 0,
+      "algorithm_version": "fase1-v3"
+    },
+    {
+      "status": "sucesso",
+      "id_fazenda": 3,
+      "schema_version": "1",
+      "calculado_em_utc": "2026-08-15T15:25:12.50705+00:00",
+      "quantidade_erros": 0,
+      "algorithm_version": "fase1-v3"
+    }
+  ]
+}
+

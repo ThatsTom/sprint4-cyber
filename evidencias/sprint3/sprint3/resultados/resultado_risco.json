@@ -1,0 +1,66 @@
+[
+  {
+    "equipamento": "bomba_04",
+    "timestamp": "2026-08-29T18:49:44.802568+00:00",
+    "temperatura": 53.0,
+    "umidade": 25.7,
+    "score": 6,
+    "nivel": "ALTO",
+    "regras_acionadas": [
+      {
+        "regra": "temperatura_alta",
+        "pontos": 2,
+        "detalhe": "Temperatura 53.0 °C acima de 40.0 °C"
+      },
+      {
+        "regra": "umidade_baixa",
+        "pontos": 2,
+        "detalhe": "Umidade 25.7% abaixo de 30.0%"
+      },
+      {
+        "regra": "repeticao",
+        "pontos": 2,
+        "detalhe": "Temperatura e umidade repetiram exatamente a leitura anterior"
+      }
+    ]
+  },
+  {
+    "equipamento": "sensor_02",
+    "timestamp": "2026-08-29T18:49:44.802539+00:00",
+    "temperatura": 23.7,
+    "umidade": 64.6,
+    "score": 0,
+    "nivel": "BAIXO",
+    "regras_acionadas": []
+  },
+  {
+    "equipamento": "sensor_03",
+    "timestamp": "2026-08-29T18:49:44.802549+00:00",
+    "temperatura": 26.9,
+    "umidade": null,
+    "score": 3,
+    "nivel": "MÉDIO",
+    "regras_acionadas": [
+      {
+        "regra": "dados_incompletos",
+        "pontos": 3,
+        "detalhe": "Campos sem valor: umidade"
+      }
+    ]
+  },
+  {
+    "equipamento": "trator_01",
+    "timestamp": "2026-08-29T18:49:44.802544+00:00",
+    "temperatura": 40.2,
+    "umidade": 46.8,
+    "score": 2,
+    "nivel": "BAIXO",
+    "regras_acionadas": [
+      {
+        "regra": "temperatura_alta",
+        "pontos": 2,
+        "detalhe": "Temperatura 40.2 °C acima de 40.0 °C"
+      }
+    ]
+  }
+]

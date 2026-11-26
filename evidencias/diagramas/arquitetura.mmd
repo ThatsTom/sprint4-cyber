@@ -1,0 +1,13 @@
+flowchart TD
+ U[Usuário e frontend React] --> A[API FastAPI]
+ U <--> I[Supabase Auth]
+ A --> V[Validação de sessão e aprovação]
+ A <--> P[Supabase: 12 tabelas]
+ A <--> F[Fontes climáticas e territoriais]
+ F --> E[ETL e regras determinísticas]
+ E --> R[Scores, alertas e PDF]
+ R --> U
+ A --> C[Contexto selecionado]
+ C --> L[LLM: briefing estruturado]
+ L --> Q[Validação e cache]
+ Q --> U
